@@ -1,0 +1,2002 @@
+[
+ {
+  "unit_id": "T05887",
+  "category": "scenario",
+  "source_text": "00今日は退けた…だが明日はどうなるか分からん"
+ },
+ {
+  "unit_id": "T05888",
+  "category": "scenario",
+  "source_text": "00幾度時代が大波となって押し寄せようとも"
+ },
+ {
+  "unit_id": "T05889",
+  "category": "scenario",
+  "source_text": "00俺は抗い続けよう…たとえ影すら失おうとも"
+ },
+ {
+  "unit_id": "T05890",
+  "category": "scenario",
+  "source_text": "11[03%s]、発見！"
+ },
+ {
+  "unit_id": "T05891",
+  "category": "scenario",
+  "source_text": "00ここには隠密の知人がいます"
+ },
+ {
+  "unit_id": "T05892",
+  "category": "scenario",
+  "source_text": "00よほど近づかなければ、出てこないでしょう"
+ },
+ {
+  "unit_id": "T05893",
+  "category": "scenario",
+  "source_text": "00おい！　ここは俺たちの縄張りだぜ？"
+ },
+ {
+  "unit_id": "T05894",
+  "category": "scenario",
+  "source_text": "00通行料を置いていってもらおうか？"
+ },
+ {
+  "unit_id": "T05895",
+  "category": "scenario",
+  "source_text": "00ねえってんなら……"
+ },
+ {
+  "unit_id": "T05896",
+  "category": "scenario",
+  "source_text": "00命をおいてきな！"
+ },
+ {
+  "unit_id": "T05897",
+  "category": "scenario",
+  "source_text": "00やろうども！　やっちまいな！"
+ },
+ {
+  "unit_id": "T05898",
+  "category": "scenario",
+  "source_text": "00おお、助かりました！"
+ },
+ {
+  "unit_id": "T05899",
+  "category": "scenario",
+  "source_text": "00あ！　人前になんて…　恥ずかしい！"
+ },
+ {
+  "unit_id": "T05900",
+  "category": "scenario",
+  "source_text": "00いやー、すいません　お手数かけます…"
+ },
+ {
+  "unit_id": "T05901",
+  "category": "scenario",
+  "source_text": "00何！　我が忍術もまだまだということか…"
+ },
+ {
+  "unit_id": "T05902",
+  "category": "scenario",
+  "source_text": "00滅…　あ、ま、待ってください！"
+ },
+ {
+  "unit_id": "T05903",
+  "category": "scenario",
+  "source_text": "00とりあえず、あなたに着いていきます"
+ },
+ {
+  "unit_id": "T05904",
+  "category": "scenario",
+  "source_text": "00依頼を達成しても、一応守ってくださいよ…"
+ },
+ {
+  "unit_id": "T05905",
+  "category": "scenario",
+  "source_text": "00[03荷駄頭]が止まった模様！"
+ },
+ {
+  "unit_id": "T05906",
+  "category": "scenario",
+  "source_text": "00た～すけてくれ～～～っ！"
+ },
+ {
+  "unit_id": "T05907",
+  "category": "scenario",
+  "source_text": "00私の知り合いの荷駄頭が追われています！"
+ },
+ {
+  "unit_id": "T05908",
+  "category": "scenario",
+  "source_text": "00どうか一刻も早く助けてください！"
+ },
+ {
+  "unit_id": "T05909",
+  "category": "scenario",
+  "source_text": "00私たちの声が聞こえていないみたいです"
+ },
+ {
+  "unit_id": "T05910",
+  "category": "scenario",
+  "source_text": "00先に逃げ道を確保しましょう！"
+ },
+ {
+  "unit_id": "T05911",
+  "category": "scenario",
+  "source_text": "00あ、あれ？　何で逃げてたんだっけ…"
+ },
+ {
+  "unit_id": "T05912",
+  "category": "scenario",
+  "source_text": "00よくわからんが助かったよ…"
+ },
+ {
+  "unit_id": "T05913",
+  "category": "scenario",
+  "source_text": "00まったく世話焼かせやがって！"
+ },
+ {
+  "unit_id": "T05914",
+  "category": "scenario",
+  "source_text": "00ところで…"
+ },
+ {
+  "unit_id": "T05915",
+  "category": "scenario",
+  "source_text": "00[03%s]を階段まで導け！"
+ },
+ {
+  "unit_id": "T05916",
+  "category": "scenario",
+  "source_text": "00ここには[03%s]はいない！"
+ },
+ {
+  "unit_id": "T05917",
+  "category": "scenario",
+  "source_text": "00知人の荷駄頭が武将に囲まれているようです！"
+ },
+ {
+  "unit_id": "T05918",
+  "category": "scenario",
+  "source_text": "00武将のいる所を探してください！"
+ },
+ {
+  "unit_id": "T05919",
+  "category": "scenario",
+  "source_text": "00あっ、そこの人！　お助けください！"
+ },
+ {
+  "unit_id": "T05920",
+  "category": "scenario",
+  "source_text": "00彼は持って５分でしょう　急いでください！"
+ },
+ {
+  "unit_id": "T05921",
+  "category": "scenario",
+  "source_text": "00うわーっ！　やられたー！"
+ },
+ {
+  "unit_id": "T05922",
+  "category": "scenario",
+  "source_text": "00た、助かりました…"
+ },
+ {
+  "unit_id": "T05923",
+  "category": "scenario",
+  "source_text": "00とりあえず、あなたに着いて行きます"
+ },
+ {
+  "unit_id": "T05924",
+  "category": "scenario",
+  "source_text": "00しかし、あの人たち…"
+ },
+ {
+  "unit_id": "T05925",
+  "category": "scenario",
+  "source_text": "00そんなに押し競饅頭したかったのかな…"
+ },
+ {
+  "unit_id": "T05926",
+  "category": "scenario",
+  "source_text": "00…違うだろ"
+ },
+ {
+  "unit_id": "T05927",
+  "category": "scenario",
+  "source_text": "00護衛、よろしくお願いいたします"
+ },
+ {
+  "unit_id": "T05928",
+  "category": "scenario",
+  "source_text": "00それでは、私についてきてください"
+ },
+ {
+  "unit_id": "T05929",
+  "category": "scenario",
+  "source_text": "00閉じこめられました！　助けてください！"
+ },
+ {
+  "unit_id": "T05930",
+  "category": "scenario",
+  "source_text": "00助かりました　ありがとうございます！"
+ },
+ {
+  "unit_id": "T05931",
+  "category": "scenario",
+  "source_text": "00ええと…　鍵、鍵っと…"
+ },
+ {
+  "unit_id": "T05932",
+  "category": "scenario",
+  "source_text": "00てめえ！　この穀潰しが！"
+ },
+ {
+  "unit_id": "T05933",
+  "category": "scenario",
+  "source_text": "00あなたについて行けば安全なようです"
+ },
+ {
+  "unit_id": "T05934",
+  "category": "scenario",
+  "source_text": "00すみませんが、階段までお願いします"
+ },
+ {
+  "unit_id": "T05935",
+  "category": "scenario",
+  "source_text": "00ちきしょう！　この穀潰しが！"
+ },
+ {
+  "unit_id": "T05936",
+  "category": "scenario",
+  "source_text": "00あとちょっとです　よろしくお願いします"
+ },
+ {
+  "unit_id": "T05937",
+  "category": "scenario",
+  "source_text": "00門が開きません"
+ },
+ {
+  "unit_id": "T05938",
+  "category": "scenario",
+  "source_text": "00遠回りするしかないようですね"
+ },
+ {
+  "unit_id": "T05939",
+  "category": "scenario",
+  "source_text": "00また閉じこめられました！　助けてください！"
+ },
+ {
+  "unit_id": "T05940",
+  "category": "scenario",
+  "source_text": "00扉が開きました！　逃げましょう！"
+ },
+ {
+  "unit_id": "T05941",
+  "category": "scenario",
+  "source_text": "00…ここまでくれば安心です"
+ },
+ {
+  "unit_id": "T05942",
+  "category": "scenario",
+  "source_text": "00どうもありがとうございました"
+ },
+ {
+  "unit_id": "T05943",
+  "category": "scenario",
+  "source_text": "00では行きましょう！"
+ },
+ {
+  "unit_id": "T05944",
+  "category": "scenario",
+  "source_text": "00てやんでえ！　この穀潰しがっ！"
+ },
+ {
+  "unit_id": "T05945",
+  "category": "scenario",
+  "source_text": "00本当に、ありがとよ"
+ },
+ {
+  "unit_id": "T05946",
+  "category": "scenario",
+  "source_text": "00これはお礼だ　受け取ってくれ"
+ },
+ {
+  "unit_id": "T05947",
+  "category": "scenario",
+  "source_text": "00ひえー　お助けー！"
+ },
+ {
+  "unit_id": "T05948",
+  "category": "scenario",
+  "source_text": "00[01阿国]を撃破せよ！"
+ },
+ {
+  "unit_id": "T05949",
+  "category": "scenario",
+  "source_text": "00[01阿国]の撃破を断念！"
+ },
+ {
+  "unit_id": "T05950",
+  "category": "scenario",
+  "source_text": "00よう！　このケンカ、愉しもうぜ！"
+ },
+ {
+  "unit_id": "T05951",
+  "category": "scenario",
+  "source_text": "00以降猛将伝追加メッセージ"
+ },
+ {
+  "unit_id": "T05952",
+  "category": "scenario",
+  "source_text": "00あんさんなら、うちの大事なモンあげてもようおす"
+ },
+ {
+  "unit_id": "T05953",
+  "category": "scenario",
+  "source_text": "00どうぞ、その腕で、その舞で奪っておくれやす！"
+ },
+ {
+  "unit_id": "T05954",
+  "category": "scenario",
+  "source_text": "00（予備）"
+ },
+ {
+  "unit_id": "T05955",
+  "category": "scenario",
+  "source_text": "00くすっ、お強いこと　これがうちの大事なモンどす"
+ },
+ {
+  "unit_id": "T05956",
+  "category": "scenario",
+  "source_text": "00うちや思て、どうぞ大切にしておくれやす～"
+ },
+ {
+  "unit_id": "T05957",
+  "category": "scenario",
+  "source_text": "00やあ、もう往なはるのん？"
+ },
+ {
+  "unit_id": "T05958",
+  "category": "scenario",
+  "source_text": "00また来て、うちの大事なモン、奪っておくれやす～"
+ },
+ {
+  "unit_id": "T05959",
+  "category": "scenario",
+  "source_text": "00[01%s]を逃がした模様！"
+ },
+ {
+  "unit_id": "T05960",
+  "category": "scenario",
+  "source_text": "32罪人を逃がした模様！"
+ },
+ {
+  "unit_id": "T05961",
+  "category": "scenario",
+  "source_text": "00もう追ってきやがったぜ"
+ },
+ {
+  "unit_id": "T05962",
+  "category": "scenario",
+  "source_text": "00ちきしょう！　返り討ちにしてやるぜ！"
+ },
+ {
+  "unit_id": "T05963",
+  "category": "scenario",
+  "source_text": "00今のうちにずらかるぜ！"
+ },
+ {
+  "unit_id": "T05964",
+  "category": "scenario",
+  "source_text": "00[01%s]をすべて、逃がさず撃破せよ！"
+ },
+ {
+  "unit_id": "T05965",
+  "category": "scenario",
+  "source_text": "00ちっ！　しつこい野郎だぜ！"
+ },
+ {
+  "unit_id": "T05966",
+  "category": "scenario",
+  "source_text": "00貴様なんかに捕まらねーよ！　ケケケッ！"
+ },
+ {
+  "unit_id": "T05967",
+  "category": "scenario",
+  "source_text": "00ケケケッ！　先走りすぎだぜ！"
+ },
+ {
+  "unit_id": "T05968",
+  "category": "scenario",
+  "source_text": "00[01%s]の気配はあるが、姿が見えない…"
+ },
+ {
+  "unit_id": "T05969",
+  "category": "scenario",
+  "source_text": "00まだ[01%s]の気配は消えていない！"
+ },
+ {
+  "unit_id": "T05970",
+  "category": "scenario",
+  "source_text": "00[01%s]を見つけられず、取り逃がした模様！"
+ },
+ {
+  "unit_id": "T05971",
+  "category": "scenario",
+  "source_text": "00近くに[01敵]の気配！"
+ },
+ {
+  "unit_id": "T05972",
+  "category": "scenario",
+  "source_text": "00ちっ！　ばれちまったぜ！"
+ },
+ {
+  "unit_id": "T05973",
+  "category": "scenario",
+  "source_text": "00何とかばれずに済んだようだな…"
+ },
+ {
+  "unit_id": "T05974",
+  "category": "scenario",
+  "source_text": "00[01牢人]を脅して、隠れ家の場所を聞き出せ！"
+ },
+ {
+  "unit_id": "T05975",
+  "category": "scenario",
+  "source_text": "11隠れ家の場所を聞き出した！　上に向かえ！"
+ },
+ {
+  "unit_id": "T05976",
+  "category": "scenario",
+  "source_text": "00隠れ家の場所を聞き出すことができなかった！"
+ },
+ {
+  "unit_id": "T05977",
+  "category": "scenario",
+  "source_text": "00な、なんだよ…　怖くねえ、怖くねえぞ！"
+ },
+ {
+  "unit_id": "T05978",
+  "category": "scenario",
+  "source_text": "00わ、悪かった言うよ！　言うから助けてくれ！"
+ },
+ {
+  "unit_id": "T05979",
+  "category": "scenario",
+  "source_text": "00俺様の口は豆腐より固いんだ！"
+ },
+ {
+  "unit_id": "T05980",
+  "category": "scenario",
+  "source_text": "00出直してきやがれ！"
+ },
+ {
+  "unit_id": "T05981",
+  "category": "scenario",
+  "source_text": "00[01%s]を撃破し、疑いを解け！"
+ },
+ {
+  "unit_id": "T05982",
+  "category": "scenario",
+  "source_text": "00俺たちの隠れ家を見つけるたあ、やるじゃねえか！"
+ },
+ {
+  "unit_id": "T05983",
+  "category": "scenario",
+  "source_text": "00だが、来なけれりゃ死なずに済んだのにな！"
+ },
+ {
+  "unit_id": "T05984",
+  "category": "scenario",
+  "source_text": "00お頭がやられた！　逃げろーっ！"
+ },
+ {
+  "unit_id": "T05985",
+  "category": "scenario",
+  "source_text": "00見つけたよ！"
+ },
+ {
+  "unit_id": "T05986",
+  "category": "scenario",
+  "source_text": "00人様に迷惑かけちゃダメでしょ！"
+ },
+ {
+  "unit_id": "T05987",
+  "category": "scenario",
+  "source_text": "00そういう子はお仕置きだからね！　いくよ！"
+ },
+ {
+  "unit_id": "T05988",
+  "category": "scenario",
+  "source_text": "00悪い子の上に抵抗するなんて、本気で怒ったよ！"
+ },
+ {
+  "unit_id": "T05989",
+  "category": "scenario",
+  "source_text": "00えっ？　人違い？"
+ },
+ {
+  "unit_id": "T05990",
+  "category": "scenario",
+  "source_text": "00あの子、嘘ついたのね…お仕置きに行かなきゃ！"
+ },
+ {
+  "unit_id": "T05991",
+  "category": "scenario",
+  "source_text": "00疑っちゃってごめんなさい！　またね！"
+ },
+ {
+  "unit_id": "T05992",
+  "category": "scenario",
+  "source_text": "00どこかの門が開門した模様！"
+ },
+ {
+  "unit_id": "T05993",
+  "category": "scenario",
+  "source_text": "00ふん、二人いようと両方倒せばよいだけだ！"
+ },
+ {
+  "unit_id": "T05994",
+  "category": "scenario",
+  "source_text": "00フフ…　どちらかが鍵を持ってるってわけね…"
+ },
+ {
+  "unit_id": "T05995",
+  "category": "scenario",
+  "source_text": "00鍵を守る者はどちらであろう…　市…"
+ },
+ {
+  "unit_id": "T05996",
+  "category": "scenario",
+  "source_text": "00鍵持ってるやつはどっちだ？　って、無駄だな"
+ },
+ {
+  "unit_id": "T05997",
+  "category": "scenario",
+  "source_text": "00どちらかが鍵を持つ、ということだな"
+ },
+ {
+  "unit_id": "T05998",
+  "category": "scenario",
+  "source_text": "00鍵を持つ者はどちらか、そういうことだな？"
+ },
+ {
+  "unit_id": "T05999",
+  "category": "scenario",
+  "source_text": "00どちらが鍵を持っているか、義の前に現せ！"
+ },
+ {
+  "unit_id": "T06000",
+  "category": "scenario",
+  "source_text": "00二人いるね　どっちが鍵を持ってるのかな"
+ },
+ {
+  "unit_id": "T06001",
+  "category": "scenario",
+  "source_text": "00どちらが鍵を持つか、か　下らぬな"
+ },
+ {
+  "unit_id": "T06002",
+  "category": "scenario",
+  "source_text": "00どっちが鍵を持とうとこの刀で倒すのみ！"
+ },
+ {
+  "unit_id": "T06003",
+  "category": "scenario",
+  "source_text": "00ん？　妙な置物があるな…"
+ },
+ {
+  "unit_id": "T06004",
+  "category": "scenario",
+  "source_text": "00あん？　何だ、あの妙な置物は？"
+ },
+ {
+  "unit_id": "T06005",
+  "category": "scenario",
+  "source_text": "00…置物、に見せたからくり、か"
+ },
+ {
+  "unit_id": "T06006",
+  "category": "scenario",
+  "source_text": "00おや？　妙な置物がありますね…"
+ },
+ {
+  "unit_id": "T06007",
+  "category": "scenario",
+  "source_text": "00妙な置物があるな…"
+ },
+ {
+  "unit_id": "T06008",
+  "category": "scenario",
+  "source_text": "00あれは？　妙な置物があるようですが…"
+ },
+ {
+  "unit_id": "T06009",
+  "category": "scenario",
+  "source_text": "00やあ、けったいな置物…何どすやろ？"
+ },
+ {
+  "unit_id": "T06010",
+  "category": "scenario",
+  "source_text": "00ん？　妙な置物があるみたいだが…"
+ },
+ {
+  "unit_id": "T06011",
+  "category": "scenario",
+  "source_text": "00ほう！　置物、と見せたカラクリか"
+ },
+ {
+  "unit_id": "T06012",
+  "category": "scenario",
+  "source_text": "00置物にしては妙だな…"
+ },
+ {
+  "unit_id": "T06013",
+  "category": "scenario",
+  "source_text": "00フフ…　置物、ではないはずね？"
+ },
+ {
+  "unit_id": "T06014",
+  "category": "scenario",
+  "source_text": "00見えたり　置物はからくり…"
+ },
+ {
+  "unit_id": "T06015",
+  "category": "scenario",
+  "source_text": "00置物…？　妙ですね…"
+ },
+ {
+  "unit_id": "T06016",
+  "category": "scenario",
+  "source_text": "00みょーな置物があるなあ？　何じゃ？"
+ },
+ {
+  "unit_id": "T06017",
+  "category": "scenario",
+  "source_text": "00置物、だが妙だな…"
+ },
+ {
+  "unit_id": "T06018",
+  "category": "scenario",
+  "source_text": "00置物、にしては妙ですね…"
+ },
+ {
+  "unit_id": "T06019",
+  "category": "scenario",
+  "source_text": "00や、やるじゃねえか…"
+ },
+ {
+  "unit_id": "T06020",
+  "category": "scenario",
+  "source_text": "32青色の[01守備兵]が撃破可能になった模様！"
+ },
+ {
+  "unit_id": "T06021",
+  "category": "scenario",
+  "source_text": "32赤色の[01守備兵]が撃破可能になった模様！"
+ },
+ {
+  "unit_id": "T06022",
+  "category": "scenario",
+  "source_text": "32白色の[01守備兵]が撃破可能になった模様！"
+ },
+ {
+  "unit_id": "T06023",
+  "category": "scenario",
+  "source_text": "32黒色の[01守備兵]が撃破可能になった模様！"
+ },
+ {
+  "unit_id": "T06024",
+  "category": "scenario",
+  "source_text": "00そしたらきっと、仰山お金出さはりますえ？"
+ },
+ {
+  "unit_id": "T06025",
+  "category": "scenario",
+  "source_text": "11[02貴重品]発見！"
+ },
+ {
+  "unit_id": "T06026",
+  "category": "scenario",
+  "source_text": "00な？　あんさんはうちの味方やろ？"
+ },
+ {
+  "unit_id": "T06027",
+  "category": "scenario",
+  "source_text": "00おおっと、人生の岐路に立っちまったな"
+ },
+ {
+  "unit_id": "T06028",
+  "category": "scenario",
+  "source_text": "00で、どっちの味方をするんだい？"
+ },
+ {
+  "unit_id": "T06029",
+  "category": "scenario",
+  "source_text": "00そうどすか　気の毒やなあ…"
+ },
+ {
+  "unit_id": "T06030",
+  "category": "scenario",
+  "source_text": "00ほな、さいなら"
+ },
+ {
+  "unit_id": "T06031",
+  "category": "scenario",
+  "source_text": "00今度は負けんで！　"
+ },
+ {
+  "unit_id": "T06032",
+  "category": "scenario",
+  "source_text": "00あんなに訓練したのに勝てんのか！"
+ },
+ {
+  "unit_id": "T06033",
+  "category": "scenario",
+  "source_text": "00ありがとうごぜえます　命の恩人ですだ"
+ },
+ {
+  "unit_id": "T06034",
+  "category": "scenario",
+  "source_text": "00[01賊]の隠れ家に迷い込んだ模様！"
+ },
+ {
+  "unit_id": "T06035",
+  "category": "scenario",
+  "source_text": "00１分以内に[02%dコンボ]決めろ！"
+ },
+ {
+  "unit_id": "T06036",
+  "category": "scenario",
+  "source_text": "00３分で[02%d人]撃破せよ！"
+ },
+ {
+  "unit_id": "T06037",
+  "category": "scenario",
+  "source_text": "00３分で[01%s]をすべて撃破せよ！"
+ },
+ {
+  "unit_id": "T06038",
+  "category": "scenario",
+  "source_text": "00１００人撃破：残り[02%d分]！"
+ },
+ {
+  "unit_id": "T06039",
+  "category": "scenario",
+  "source_text": "%s撃破：残り[02%d分]！"
+ },
+ {
+  "unit_id": "T06040",
+  "category": "scenario",
+  "source_text": "00[01賊]を攻撃し、金を奪い取れ！"
+ },
+ {
+  "unit_id": "T06041",
+  "category": "scenario",
+  "source_text": "00[01賊]の攻撃で金を奪われる！　注意せよ！"
+ },
+ {
+  "unit_id": "T06042",
+  "category": "scenario",
+  "source_text": "00こうなったらお前の金も奪ってやる！"
+ },
+ {
+  "unit_id": "T06043",
+  "category": "scenario",
+  "source_text": "00[01賊]の隠れ家から脱出せよ！"
+ },
+ {
+  "unit_id": "T06044",
+  "category": "scenario",
+  "source_text": "11[02地図]の奪還に成功！"
+ },
+ {
+  "unit_id": "T06045",
+  "category": "scenario",
+  "source_text": "00とりあえず、全員の話を聞いてみよう"
+ },
+ {
+  "unit_id": "T06046",
+  "category": "scenario",
+  "source_text": "00正解！　[02３０秒]獲得！"
+ },
+ {
+  "unit_id": "T06047",
+  "category": "scenario",
+  "source_text": "00急ぎ脱出せよ！"
+ },
+ {
+  "unit_id": "T06048",
+  "category": "scenario",
+  "source_text": "00汝が実力、いかほどか試させてもらう"
+ },
+ {
+  "unit_id": "T06049",
+  "category": "scenario",
+  "source_text": "00我が家臣をすべて撃破してみせよ"
+ },
+ {
+  "unit_id": "T06050",
+  "category": "scenario",
+  "source_text": "00汝では我が相手は務まらぬ"
+ },
+ {
+  "unit_id": "T06051",
+  "category": "scenario",
+  "source_text": "00[03味方]を守りながら[01敵]を殲滅せよ！"
+ },
+ {
+  "unit_id": "T06052",
+  "category": "scenario",
+  "source_text": "00味方を失うことなく我が軍団を倒してみせよ"
+ },
+ {
+  "unit_id": "T06053",
+  "category": "scenario",
+  "source_text": "00我が軍の包囲網を味方と共に突破せよ"
+ },
+ {
+  "unit_id": "T06054",
+  "category": "scenario",
+  "source_text": "00[03味方]を全員救え！"
+ },
+ {
+  "unit_id": "T06055",
+  "category": "scenario",
+  "source_text": "00危地の味方を救い出してみせよ"
+ },
+ {
+  "unit_id": "T06056",
+  "category": "scenario",
+  "source_text": "00[03武田勝頼]を守りながら[01上杉謙信]を撃破せよ！"
+ },
+ {
+  "unit_id": "T06057",
+  "category": "scenario",
+  "source_text": "00ただし、貴様の味方が死ねば我の勝ちだ"
+ },
+ {
+  "unit_id": "T06058",
+  "category": "scenario",
+  "source_text": "00貴様こそ、我が宿敵にふさわしい"
+ },
+ {
+  "unit_id": "T06059",
+  "category": "scenario",
+  "source_text": "00我が宿敵になれると期待していたが…"
+ },
+ {
+  "unit_id": "T06060",
+  "category": "scenario",
+  "source_text": "00突破されれば我らの敗北である"
+ },
+ {
+  "unit_id": "T06061",
+  "category": "scenario",
+  "source_text": "00[01敵]を上の階へ行かせるな！"
+ },
+ {
+  "unit_id": "T06062",
+  "category": "scenario",
+  "source_text": "00上の階へ進まれたら我らの敗北である"
+ },
+ {
+  "unit_id": "T06063",
+  "category": "scenario",
+  "source_text": "00[03味方]が[01島津軍]に包囲されている模様！"
+ },
+ {
+  "unit_id": "T06064",
+  "category": "scenario",
+  "source_text": "00ここで[03味方]を失えば我らの敗北です"
+ },
+ {
+  "unit_id": "T06065",
+  "category": "scenario",
+  "source_text": "%00おお！　援軍に来てくれたのですね！"
+ },
+ {
+  "unit_id": "T06066",
+  "category": "scenario",
+  "source_text": "00我ら松平衆、ご恩は忘れませぬ"
+ },
+ {
+  "unit_id": "T06067",
+  "category": "scenario",
+  "source_text": "00この松平景忠、感激の涙が止まりませぬ！"
+ },
+ {
+  "unit_id": "T06068",
+  "category": "scenario",
+  "source_text": "00上の階でも松平衆が戦っています"
+ },
+ {
+  "unit_id": "T06069",
+  "category": "scenario",
+  "source_text": "00我らも島津義弘を追撃しましょう！"
+ },
+ {
+  "unit_id": "T06070",
+  "category": "scenario",
+  "source_text": "00急ぎ、この階を制圧せよ！"
+ },
+ {
+  "unit_id": "T06071",
+  "category": "scenario",
+  "source_text": "00む！　この階にも島津義弘がいない"
+ },
+ {
+  "unit_id": "T06072",
+  "category": "scenario",
+  "source_text": "00島津義弘は上の階へ到達したようですね"
+ },
+ {
+  "unit_id": "T06073",
+  "category": "scenario",
+  "source_text": "00急いでこの階を制圧して追撃しましょう！"
+ },
+ {
+  "unit_id": "T06074",
+  "category": "scenario",
+  "source_text": "00この階の制圧は完了です　"
+ },
+ {
+  "unit_id": "T06075",
+  "category": "scenario",
+  "source_text": "00ここの守りは我らに任せて、上の階へ進軍を！"
+ },
+ {
+  "unit_id": "T06076",
+  "category": "scenario",
+  "source_text": "00こんなに時間がかかっては…"
+ },
+ {
+  "unit_id": "T06077",
+  "category": "scenario",
+  "source_text": "00上の階は既に島津に制圧されているでしょうね"
+ },
+ {
+  "unit_id": "T06078",
+  "category": "scenario",
+  "source_text": "00[01島津軍]からの防衛に成功しました！"
+ },
+ {
+  "unit_id": "T06079",
+  "category": "scenario",
+  "source_text": "00遅かったな　じきに我らが制圧しようぞ！"
+ },
+ {
+  "unit_id": "T06080",
+  "category": "scenario",
+  "source_text": "00いかん　このままでは…"
+ },
+ {
+  "unit_id": "T06081",
+  "category": "scenario",
+  "source_text": "00わしがばくちに敗れるとは…　"
+ },
+ {
+  "unit_id": "T06082",
+  "category": "scenario",
+  "source_text": "00おかげで島津の侵攻を防ぐことができた"
+ },
+ {
+  "unit_id": "T06083",
+  "category": "scenario",
+  "source_text": "00お主の武勇は松平家に語り継がれるであろう"
+ },
+ {
+  "unit_id": "T06084",
+  "category": "scenario",
+  "source_text": "00制圧したぞ！　このばくちはわしの勝ちじゃ！"
+ },
+ {
+  "unit_id": "T06085",
+  "category": "scenario",
+  "source_text": "00[01%s]です！"
+ },
+ {
+  "unit_id": "T06086",
+  "category": "scenario",
+  "source_text": "00おおっと！　[03%s]、押されているか！"
+ },
+ {
+  "unit_id": "T06087",
+  "category": "scenario",
+  "source_text": "00[03%s]、ここで終わってしまうのか！"
+ },
+ {
+  "unit_id": "T06088",
+  "category": "scenario",
+  "source_text": "32[01%s]と[04%s]出現！"
+ },
+ {
+  "unit_id": "T06089",
+  "category": "scenario",
+  "source_text": "00好きな道を進め！"
+ },
+ {
+  "unit_id": "T06090",
+  "category": "scenario",
+  "source_text": "11何も起こらない　正解のようだ"
+ },
+ {
+  "unit_id": "T06091",
+  "category": "scenario",
+  "source_text": "00試練：２分間戦い続けよ！"
+ },
+ {
+  "unit_id": "T06092",
+  "category": "scenario",
+  "source_text": "00３つの扉のうち、好きなところから入れ！"
+ },
+ {
+  "unit_id": "T06093",
+  "category": "scenario",
+  "source_text": "00[01%s]を撃破せよ"
+ },
+ {
+  "unit_id": "T06094",
+  "category": "scenario",
+  "source_text": "00試練の鍵：「時を刻む」とは「時計回り」ということである！"
+ },
+ {
+  "unit_id": "T06095",
+  "category": "scenario",
+  "source_text": "00試練の鍵：「子の刻」とは、「上の部屋」ということである！"
+ },
+ {
+  "unit_id": "T06096",
+  "category": "scenario",
+  "source_text": "00[03%s]、奮戦！"
+ },
+ {
+  "unit_id": "T06097",
+  "category": "scenario",
+  "source_text": "00こんなところで負けられない！"
+ },
+ {
+  "unit_id": "T06098",
+  "category": "scenario",
+  "source_text": "00おやめなさい！　これ以上は許しませんよ！"
+ },
+ {
+  "unit_id": "T06099",
+  "category": "scenario",
+  "source_text": "00クク…許しなどいらぬ…　ただ消えよ"
+ },
+ {
+  "unit_id": "T06100",
+  "category": "scenario",
+  "source_text": "00両剣豪の撃破に成功！"
+ },
+ {
+  "unit_id": "T06101",
+  "category": "scenario",
+  "source_text": "%00お主が蘭丸の言っておった助っ人か？"
+ },
+ {
+  "unit_id": "T06102",
+  "category": "scenario",
+  "source_text": "00助かった　協力、感謝する"
+ },
+ {
+  "unit_id": "T06103",
+  "category": "scenario",
+  "source_text": "00しまった、油断した！"
+ },
+ {
+  "unit_id": "T06104",
+  "category": "scenario",
+  "source_text": "32[03%s]、敗走"
+ },
+ {
+  "unit_id": "T06105",
+  "category": "scenario",
+  "source_text": "00ぐっ…　ふ、不覚！"
+ },
+ {
+  "unit_id": "T06106",
+  "category": "scenario",
+  "source_text": "00ぐっ…無念"
+ },
+ {
+  "unit_id": "T06107",
+  "category": "scenario",
+  "source_text": "00３つの階段のうち、犯人が使った階段で上にあがれ！"
+ },
+ {
+  "unit_id": "T06108",
+  "category": "scenario",
+  "source_text": "00本物の[01明智光秀]はいったい？"
+ },
+ {
+  "unit_id": "T06109",
+  "category": "scenario",
+  "source_text": "00[01森蘭丸]を撃破せよ！"
+ },
+ {
+  "unit_id": "T06110",
+  "category": "scenario",
+  "source_text": "00[01森蘭丸]の撃破を断念！"
+ },
+ {
+  "unit_id": "T06111",
+  "category": "scenario",
+  "source_text": "00まだ、消えるわけにはいかぬ…"
+ },
+ {
+  "unit_id": "T06112",
+  "category": "scenario",
+  "source_text": "00今のは半蔵　これは、一体…？"
+ },
+ {
+  "unit_id": "T06113",
+  "category": "scenario",
+  "source_text": "00以降猛将伝で追加した台詞メッセージ"
+ },
+ {
+  "unit_id": "T06114",
+  "category": "scenario",
+  "source_text": "00お礼に蘭の秘蔵の品を差し上げましょう"
+ },
+ {
+  "unit_id": "T06115",
+  "category": "scenario",
+  "source_text": "00ただし、蘭と戦って勝てれば、の話ですが"
+ },
+ {
+  "unit_id": "T06116",
+  "category": "scenario",
+  "source_text": "00断っておきますが、手加減はいたしませんよ！"
+ },
+ {
+  "unit_id": "T06117",
+  "category": "scenario",
+  "source_text": "00お強いのですね…蘭の負けです"
+ },
+ {
+  "unit_id": "T06118",
+  "category": "scenario",
+  "source_text": "00秘蔵の品、どうぞ大切にお使いください"
+ },
+ {
+  "unit_id": "T06119",
+  "category": "scenario",
+  "source_text": "00私の秘蔵の品、今回は諦められるのですね…"
+ },
+ {
+  "unit_id": "T06120",
+  "category": "scenario",
+  "source_text": "00ご所望なら、いつでもいらして蘭に挑んでください"
+ },
+ {
+  "unit_id": "T06121",
+  "category": "scenario",
+  "source_text": "00情報の入手に成功！"
+ },
+ {
+  "unit_id": "T06122",
+  "category": "scenario",
+  "source_text": "00信長様に内緒で兵を集めておった"
+ },
+ {
+  "unit_id": "T06123",
+  "category": "scenario",
+  "source_text": "00護衛をお願いします"
+ },
+ {
+  "unit_id": "T06124",
+  "category": "scenario",
+  "source_text": "00[03%s]を置いて先には行けない！"
+ },
+ {
+  "unit_id": "T06125",
+  "category": "scenario",
+  "source_text": "00やはり、犯人は光秀様ではないのですね"
+ },
+ {
+  "unit_id": "T06126",
+  "category": "scenario",
+  "source_text": "00では、いったい誰が…"
+ },
+ {
+  "unit_id": "T06127",
+  "category": "scenario",
+  "source_text": "00たくさん斬ってあげるよ"
+ },
+ {
+  "unit_id": "T06128",
+  "category": "scenario",
+  "source_text": "00こら、叩くな！　お金がこぼれるだろ！"
+ },
+ {
+  "unit_id": "T06129",
+  "category": "scenario",
+  "source_text": "00ただでさえ金がかかるというに…"
+ },
+ {
+  "unit_id": "T06130",
+  "category": "scenario",
+  "source_text": "00十分に[01敵]を倒したら、上へ向かえ！"
+ },
+ {
+  "unit_id": "T06131",
+  "category": "scenario",
+  "source_text": "00やるじゃねえか！　俺も気合い入れるぜ！"
+ },
+ {
+  "unit_id": "T06132",
+  "category": "scenario",
+  "source_text": "00フフ…やるね　君を凄く斬りたくなってきたよ"
+ },
+ {
+  "unit_id": "T06133",
+  "category": "scenario",
+  "source_text": "00[01%s]が階段を上がっていった模様！"
+ },
+ {
+  "unit_id": "T06134",
+  "category": "scenario",
+  "source_text": "00追え！　信長様が危ない！"
+ },
+ {
+  "unit_id": "T06135",
+  "category": "scenario",
+  "source_text": "00黒幕は光秀と蘭丸以外の織田家の人間だな　"
+ },
+ {
+  "unit_id": "T06136",
+  "category": "scenario",
+  "source_text": "00お市さんか…　最近の彼女は油断ならない"
+ },
+ {
+  "unit_id": "T06137",
+  "category": "scenario",
+  "source_text": "00兄を討つなんてのも、お手の物かもな"
+ },
+ {
+  "unit_id": "T06138",
+  "category": "scenario",
+  "source_text": "00それなら、いっちょう手合わせといこうか！"
+ },
+ {
+  "unit_id": "T06139",
+  "category": "scenario",
+  "source_text": "00[01雑賀軍]、撤退！"
+ },
+ {
+  "unit_id": "T06140",
+  "category": "scenario",
+  "source_text": "00もちろん、ここから先は通しません！"
+ },
+ {
+  "unit_id": "T06141",
+  "category": "scenario",
+  "source_text": "00残念だったな　あばよ！"
+ },
+ {
+  "unit_id": "T06142",
+  "category": "scenario",
+  "source_text": "00[01阿国軍]、撤退！"
+ },
+ {
+  "unit_id": "T06143",
+  "category": "scenario",
+  "source_text": "00[04豊臣軍]、撤退！"
+ },
+ {
+  "unit_id": "T06144",
+  "category": "scenario",
+  "source_text": "00時間切れ！　[01武将][02３人]撃破を中止！"
+ },
+ {
+  "unit_id": "T06145",
+  "category": "scenario",
+  "source_text": "00時間切れ！　[01武将][02６人]撃破を中止！"
+ },
+ {
+  "unit_id": "T06146",
+  "category": "scenario",
+  "source_text": "00あなたの得点は[02%d点]です"
+ },
+ {
+  "unit_id": "T06147",
+  "category": "scenario",
+  "source_text": "00[02手がかり]を頼りに、[01犯人]に攻撃せよ！"
+ },
+ {
+  "unit_id": "T06148",
+  "category": "scenario",
+  "source_text": "00[01敵]武将をすべて、撃破せよ！"
+ },
+ {
+  "unit_id": "T06149",
+  "category": "scenario",
+  "source_text": "00[01木下藤吉郎]を満足させることに成功！"
+ },
+ {
+  "unit_id": "T06150",
+  "category": "scenario",
+  "source_text": "00まだじゃ　まだ満足しとらんよ"
+ },
+ {
+  "unit_id": "T06151",
+  "category": "scenario",
+  "source_text": "00きゅ～　や～ら～れ～た～"
+ },
+ {
+  "unit_id": "T06152",
+  "category": "scenario",
+  "source_text": "00[03%s]、すべて脱出！"
+ },
+ {
+  "unit_id": "T06153",
+  "category": "scenario",
+  "source_text": "00お～い、待ってくんろ～"
+ },
+ {
+  "unit_id": "T06154",
+  "category": "scenario",
+  "source_text": "00ぐあ～っ！　やられた～っ！"
+ },
+ {
+  "unit_id": "T06155",
+  "category": "scenario",
+  "source_text": "00大坂湾で水軍を率いているのは？"
+ },
+ {
+  "unit_id": "T06156",
+  "category": "scenario",
+  "source_text": "00徳川四天王として有名な武将は？"
+ },
+ {
+  "unit_id": "T06157",
+  "category": "scenario",
+  "source_text": "00[01柴田勝家]と名字の読みが同じなのは？"
+ },
+ {
+  "unit_id": "T06158",
+  "category": "scenario",
+  "source_text": "00[01雑賀孫市]の父と言われている武将は？"
+ },
+ {
+  "unit_id": "T06159",
+  "category": "scenario",
+  "source_text": "00「橙武者」として有名な武将は？"
+ },
+ {
+  "unit_id": "T06160",
+  "category": "scenario",
+  "source_text": "00１０分以内に[02%d]コンボ決めろ！"
+ },
+ {
+  "unit_id": "T06161",
+  "category": "scenario",
+  "source_text": "00おどりゃ！　この穀潰しが！"
+ },
+ {
+  "unit_id": "T06162",
+  "category": "scenario",
+  "source_text": "00助かりました！　ありがとうございます！"
+ },
+ {
+  "unit_id": "T06163",
+  "category": "scenario",
+  "source_text": "00[01敵]武将のいずれかが階段の鍵を持っている模様！"
+ },
+ {
+  "unit_id": "T06164",
+  "category": "scenario",
+  "source_text": "00この武将は鍵を持っていない！"
+ },
+ {
+  "unit_id": "T06165",
+  "category": "scenario",
+  "source_text": "00おいこら！　この穀潰しが！"
+ },
+ {
+  "unit_id": "T06166",
+  "category": "scenario",
+  "source_text": "00巻き添えに注意！"
+ },
+ {
+  "unit_id": "T06167",
+  "category": "scenario",
+  "source_text": "00おや、何か書いてありますよ？"
+ },
+ {
+  "unit_id": "T06168",
+  "category": "scenario",
+  "source_text": "00どういう意味でしょう？"
+ },
+ {
+  "unit_id": "T06169",
+  "category": "scenario",
+  "source_text": "00どうして私がこんなところにいるのよ…"
+ },
+ {
+  "unit_id": "T06170",
+  "category": "scenario",
+  "source_text": "00頼むよ！　この穀潰しが！"
+ },
+ {
+  "unit_id": "T06171",
+  "category": "scenario",
+  "source_text": "00おい！　この穀潰しが！"
+ },
+ {
+  "unit_id": "T06172",
+  "category": "scenario",
+  "source_text": "00ちょっと待て！　この穀潰しが！"
+ },
+ {
+  "unit_id": "T06173",
+  "category": "scenario",
+  "source_text": "00どすこ～い！　どすこ～い！"
+ },
+ {
+  "unit_id": "T06174",
+  "category": "scenario",
+  "source_text": "00お相撲さんのような声が聞こえますね"
+ },
+ {
+  "unit_id": "T06175",
+  "category": "scenario",
+  "source_text": "00わしの采配、味わってみるかい？"
+ },
+ {
+  "unit_id": "T06176",
+  "category": "scenario",
+  "source_text": "00こんなろ！　この穀潰しが！"
+ },
+ {
+  "unit_id": "T06177",
+  "category": "scenario",
+  "source_text": "00１０秒間で[02%dコンボ]達成せよ！"
+ },
+ {
+  "unit_id": "T06178",
+  "category": "scenario",
+  "source_text": "[00ここは武田の所領どすなあ…"
+ },
+ {
+  "unit_id": "T06179",
+  "category": "scenario",
+  "source_text": "00お市様には指一本触れさせぬ！"
+ },
+ {
+  "unit_id": "T06180",
+  "category": "scenario",
+  "source_text": "00[01%s]、奮戦！"
+ },
+ {
+  "unit_id": "T06181",
+  "category": "scenario",
+  "source_text": "00助けられなかったか…　無念！"
+ },
+ {
+  "unit_id": "T06182",
+  "category": "scenario",
+  "source_text": "00正解の[01敵]武将を撃破せよ！"
+ },
+ {
+  "unit_id": "T06183",
+  "category": "scenario",
+  "source_text": "00対戦開始"
+ },
+ {
+  "unit_id": "T06184",
+  "category": "scenario",
+  "source_text": "00テスト開始！"
+ },
+ {
+  "unit_id": "T06185",
+  "category": "scenario",
+  "source_text": "00テスト終了！"
+ },
+ {
+  "unit_id": "T06186",
+  "category": "scenario",
+  "source_text": "00この場所に移動すると敵がこちらに向かって移動する（３０秒間）。"
+ },
+ {
+  "unit_id": "T06187",
+  "category": "scenario",
+  "source_text": "00終了！！"
+ },
+ {
+  "unit_id": "T06188",
+  "category": "movie_caption",
+  "source_text": "叔父貴、今川が動いた！　その数、四万じゃ！"
+ },
+ {
+  "unit_id": "T06189",
+  "category": "movie_caption",
+  "source_text": "大殿の下知がくだった"
+ },
+ {
+  "unit_id": "T06190",
+  "category": "movie_caption",
+  "source_text": "我らも出るぞ"
+ },
+ {
+  "unit_id": "T06191",
+  "category": "movie_caption",
+  "source_text": "納得いかねえ…"
+ },
+ {
+  "unit_id": "T06192",
+  "category": "movie_caption",
+  "source_text": "納得いかねえぜ、叔父貴！"
+ },
+ {
+  "unit_id": "T06193",
+  "category": "movie_caption",
+  "source_text": "十倍もの敵にどう戦う！？　策は？"
+ },
+ {
+  "unit_id": "T06194",
+  "category": "movie_caption",
+  "source_text": "信長様から何も聞かされてねえのか？"
+ },
+ {
+  "unit_id": "T06195",
+  "category": "movie_caption",
+  "source_text": "ただ負けるだけの戦っていうなら…"
+ },
+ {
+  "unit_id": "T06196",
+  "category": "movie_caption",
+  "source_text": "賢しら顔で語るな！"
+ },
+ {
+  "unit_id": "T06197",
+  "category": "movie_caption",
+  "source_text": "利家…"
+ },
+ {
+  "unit_id": "T06198",
+  "category": "movie_caption",
+  "source_text": "わぬしは何者ぞ"
+ },
+ {
+  "unit_id": "T06199",
+  "category": "movie_caption",
+  "source_text": "俺は…"
+ },
+ {
+  "unit_id": "T06200",
+  "category": "movie_caption",
+  "source_text": "武士だ"
+ },
+ {
+  "unit_id": "T06201",
+  "category": "movie_caption",
+  "source_text": "なれば納得など無用"
+ },
+ {
+  "unit_id": "T06202",
+  "category": "movie_caption",
+  "source_text": "わしらの魂は…"
+ },
+ {
+  "unit_id": "T06203",
+  "category": "movie_caption",
+  "source_text": "すでに戦場ぞ"
+ },
+ {
+  "unit_id": "T06204",
+  "category": "movie_caption",
+  "source_text": "分かったぜ、叔父貴"
+ },
+ {
+  "unit_id": "T06205",
+  "category": "movie_caption",
+  "source_text": "鬼柴田が軍の魂、見せてやろうじゃねえか！"
+ },
+ {
+  "unit_id": "T06206",
+  "category": "movie_caption",
+  "source_text": "討つ！"
+ },
+ {
+  "unit_id": "T06207",
+  "category": "movie_caption",
+  "source_text": "そうか"
+ },
+ {
+  "unit_id": "T06208",
+  "category": "movie_caption",
+  "source_text": "なんで、喜んでくれねえんだ"
+ },
+ {
+  "unit_id": "T06209",
+  "category": "movie_caption",
+  "source_text": "なんで、そんな浮かねえ顔なんだ"
+ },
+ {
+  "unit_id": "T06210",
+  "category": "movie_caption",
+  "source_text": "好機だ"
+ },
+ {
+  "unit_id": "T06211",
+  "category": "movie_caption",
+  "source_text": "昇り調子の秀吉んとこで、一旗あげりゃあ"
+ },
+ {
+  "unit_id": "T06212",
+  "category": "movie_caption",
+  "source_text": "俺も出世できる"
+ },
+ {
+  "unit_id": "T06213",
+  "category": "movie_caption",
+  "source_text": "そうなりゃ叔父貴にだって恩返せるんだ！"
+ },
+ {
+  "unit_id": "T06214",
+  "category": "movie_caption",
+  "source_text": "わぬしがそう考えるならば、それでよかろう"
+ },
+ {
+  "unit_id": "T06215",
+  "category": "movie_caption",
+  "source_text": "わしは何も変える気はない"
+ },
+ {
+  "unit_id": "T06216",
+  "category": "movie_caption",
+  "source_text": "古い"
+ },
+ {
+  "unit_id": "T06217",
+  "category": "movie_caption",
+  "source_text": "古いぜ、叔父貴"
+ },
+ {
+  "unit_id": "T06218",
+  "category": "movie_caption",
+  "source_text": "そんなんだから秀吉に差つけられんだ"
+ },
+ {
+  "unit_id": "T06219",
+  "category": "movie_caption",
+  "source_text": "そうか、嫉妬か"
+ },
+ {
+  "unit_id": "T06220",
+  "category": "movie_caption",
+  "source_text": "嫉妬してんだろ"
+ },
+ {
+  "unit_id": "T06221",
+  "category": "movie_caption",
+  "source_text": "秀吉にうまいことやられて、差つけられて…"
+ },
+ {
+  "unit_id": "T06222",
+  "category": "movie_caption",
+  "source_text": "そうだよ、叔父貴は嫉妬してんだよ"
+ },
+ {
+  "unit_id": "T06223",
+  "category": "movie_caption",
+  "source_text": "叔父貴…"
+ },
+ {
+  "unit_id": "T06224",
+  "category": "movie_caption",
+  "source_text": "もう…行くぜ"
+ },
+ {
+  "unit_id": "T06225",
+  "category": "movie_caption",
+  "source_text": "時代、か…"
+ },
+ {
+  "unit_id": "T06226",
+  "category": "movie_caption",
+  "source_text": "なん…て…こった…"
+ },
+ {
+  "unit_id": "T06227",
+  "category": "movie_caption",
+  "source_text": "サル！"
+ },
+ {
+  "unit_id": "T06228",
+  "category": "movie_caption",
+  "source_text": "こんなとこで敵と構えてっ場合じゃねえぞ！"
+ },
+ {
+  "unit_id": "T06229",
+  "category": "movie_caption",
+  "source_text": "いや"
+ },
+ {
+  "unit_id": "T06230",
+  "category": "movie_caption",
+  "source_text": "即座に目ン前の敵を片付け、大返しに光秀を討つ"
+ },
+ {
+  "unit_id": "T06231",
+  "category": "movie_caption",
+  "source_text": "信長様の跡継げんのは、わししかおらん"
+ },
+ {
+  "unit_id": "T06232",
+  "category": "movie_caption",
+  "source_text": "てめえ…"
+ },
+ {
+  "unit_id": "T06233",
+  "category": "movie_caption",
+  "source_text": "何見てやがる？"
+ },
+ {
+  "unit_id": "T06234",
+  "category": "movie_caption",
+  "source_text": "見なきゃなんねえのさ"
+ },
+ {
+  "unit_id": "T06235",
+  "category": "movie_caption",
+  "source_text": "信長様の死"
+ },
+ {
+  "unit_id": "T06236",
+  "category": "movie_caption",
+  "source_text": "その訳"
+ },
+ {
+  "unit_id": "T06237",
+  "category": "movie_caption",
+  "source_text": "その先…"
+ },
+ {
+  "unit_id": "T06238",
+  "category": "movie_caption",
+  "source_text": "見たくなくても、見なきゃならん"
+ },
+ {
+  "unit_id": "T06239",
+  "category": "movie_caption",
+  "source_text": "わしも…お前もだ"
+ },
+ {
+  "unit_id": "T06240",
+  "category": "movie_caption",
+  "source_text": "俺は仁義張った"
+ },
+ {
+  "unit_id": "T06241",
+  "category": "movie_caption",
+  "source_text": "張られただけで生きてきた"
+ },
+ {
+  "unit_id": "T06242",
+  "category": "movie_caption",
+  "source_text": "てめえの言ってることは何ひとつ納得できねえ…"
+ },
+ {
+  "unit_id": "T06243",
+  "category": "movie_caption",
+  "source_text": "ただ、ひとつ言えんのは…"
+ },
+ {
+  "unit_id": "T06244",
+  "category": "movie_caption",
+  "source_text": "てめえは普通じゃねえ"
+ },
+ {
+  "unit_id": "T06245",
+  "category": "movie_caption",
+  "source_text": "だが、どうしようもねえ　時代が来た"
+ },
+ {
+  "unit_id": "T06246",
+  "category": "movie_caption",
+  "source_text": "なら"
+ },
+ {
+  "unit_id": "T06247",
+  "category": "movie_caption",
+  "source_text": "時代のため"
+ },
+ {
+  "unit_id": "T06248",
+  "category": "movie_caption",
+  "source_text": "わしは聖にも邪にもなる"
+ },
+ {
+  "unit_id": "T06249",
+  "category": "movie_caption",
+  "source_text": "俺ぁ"
+ },
+ {
+  "unit_id": "T06250",
+  "category": "movie_caption",
+  "source_text": "納得できね…"
+ },
+ {
+  "unit_id": "T06251",
+  "category": "movie_caption",
+  "source_text": "目ぇそらすな、利家"
+ },
+ {
+  "unit_id": "T06252",
+  "category": "movie_caption",
+  "source_text": "叔父貴、開けてくれ"
+ },
+ {
+  "unit_id": "T06253",
+  "category": "movie_caption",
+  "source_text": "秀吉と叔父貴どっちかってんなら"
+ },
+ {
+  "unit_id": "T06254",
+  "category": "movie_caption",
+  "source_text": "俺は叔父貴を取る"
+ },
+ {
+  "unit_id": "T06255",
+  "category": "movie_caption",
+  "source_text": "それが仁義だ"
+ },
+ {
+  "unit_id": "T06256",
+  "category": "movie_caption",
+  "source_text": "簡単な、簡単なことじゃねえか"
+ },
+ {
+  "unit_id": "T06257",
+  "category": "movie_caption",
+  "source_text": "だから俺を中に入れてくれ！"
+ },
+ {
+  "unit_id": "T06258",
+  "category": "movie_caption",
+  "source_text": "ならぬ"
+ },
+ {
+  "unit_id": "T06259",
+  "category": "movie_caption",
+  "source_text": "なんでだよ、叔父貴！　"
+ },
+ {
+  "unit_id": "T06260",
+  "category": "movie_caption",
+  "source_text": "ずっと一緒にやってきたじゃねえか"
+ },
+ {
+  "unit_id": "T06261",
+  "category": "movie_caption",
+  "source_text": "何が変わったってんだ"
+ },
+ {
+  "unit_id": "T06262",
+  "category": "movie_caption",
+  "source_text": "いったい何が違うってんだよ！"
+ },
+ {
+  "unit_id": "T06263",
+  "category": "movie_caption",
+  "source_text": "時代、だ"
+ },
+ {
+  "unit_id": "T06264",
+  "category": "movie_caption",
+  "source_text": "大殿が失われた時"
+ },
+ {
+  "unit_id": "T06265",
+  "category": "movie_caption",
+  "source_text": "一つの時代が終わった"
+ },
+ {
+  "unit_id": "T06266",
+  "category": "movie_caption",
+  "source_text": "時代が次に"
+ },
+ {
+  "unit_id": "T06267",
+  "category": "movie_caption",
+  "source_text": "わしに滅びを欲するなら"
+ },
+ {
+  "unit_id": "T06268",
+  "category": "movie_caption",
+  "source_text": "それだけの話だ"
+ },
+ {
+  "unit_id": "T06269",
+  "category": "movie_caption",
+  "source_text": "秀吉に"
+ },
+ {
+  "unit_id": "T06270",
+  "category": "movie_caption",
+  "source_text": "目ぇそらすなって言われたよ"
+ },
+ {
+  "unit_id": "T06271",
+  "category": "movie_caption",
+  "source_text": "叔父貴ンとこ飛び出したのは俺だ"
+ },
+ {
+  "unit_id": "T06272",
+  "category": "movie_caption",
+  "source_text": "俺が自分で決めたことだ"
+ },
+ {
+  "unit_id": "T06273",
+  "category": "movie_caption",
+  "source_text": "けど、俺は叔父貴に恩返したくって…"
+ },
+ {
+  "unit_id": "T06274",
+  "category": "movie_caption",
+  "source_text": "俺の成長を見て欲しくって秀吉ンとこに行ったんだ"
+ },
+ {
+  "unit_id": "T06275",
+  "category": "movie_caption",
+  "source_text": "その気持ちは今も変わらねえ"
+ },
+ {
+  "unit_id": "T06276",
+  "category": "movie_caption",
+  "source_text": "時代が変わったって"
+ },
+ {
+  "unit_id": "T06277",
+  "category": "movie_caption",
+  "source_text": "俺の気持ちは…変わらねえんだ"
+ },
+ {
+  "unit_id": "T06278",
+  "category": "movie_caption",
+  "source_text": "だから、俺は、目ぇそらしてでも、俺は…"
+ },
+ {
+  "unit_id": "T06279",
+  "category": "movie_caption",
+  "source_text": "聞いてんのか"
+ },
+ {
+  "unit_id": "T06280",
+  "category": "movie_caption",
+  "source_text": "聞いてんなら返事ぐらいしやがれ"
+ },
+ {
+  "unit_id": "T06281",
+  "category": "movie_caption",
+  "source_text": "叔父貴、なあ叔父貴"
+ },
+ {
+  "unit_id": "T06282",
+  "category": "movie_caption",
+  "source_text": "叔父貴…！"
+ },
+ {
+  "unit_id": "T06283",
+  "category": "movie_caption",
+  "source_text": "それでも、わぬしは時代から目をそむけてはならぬ"
+ },
+ {
+  "unit_id": "T06284",
+  "category": "movie_caption",
+  "source_text": "つらいな"
+ },
+ {
+  "unit_id": "T06285",
+  "category": "movie_caption",
+  "source_text": "利家"
+ },
+ {
+  "unit_id": "T06286",
+  "category": "movie_caption",
+  "source_text": "つらいな？"
+ }
+]

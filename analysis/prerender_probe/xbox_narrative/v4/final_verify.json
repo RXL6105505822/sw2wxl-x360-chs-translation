@@ -1,0 +1,27 @@
+{
+ "v4_base": {
+  "files": 112,
+  "sums": 112,
+  "bad": [],
+  "missing": [],
+  "seconds": 8.1
+ },
+ "v3_base": {
+  "files": 112,
+  "sums": 112,
+  "bad": [],
+  "missing": [],
+  "seconds": 16.0
+ },
+ "build_vs_v4": {
+  "files": 112,
+  "bad": [],
+  "missing": [],
+  "seconds": 24.8
+ },
+ "dist": {
+  "files": 3,
+  "bad": [],
+  "seconds": 28.0
+ }
+}

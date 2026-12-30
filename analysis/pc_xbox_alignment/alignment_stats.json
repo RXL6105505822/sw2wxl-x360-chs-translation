@@ -1,0 +1,52 @@
+{
+  "scenario_containers": 341,
+  "scenario_pc_strings": 15263,
+  "scenario_aligned_pc_strings": 15163,
+  "scenario_unmatched_pc_strings": 100,
+  "scenario_line_maps": 15163,
+  "sysmes_pc_strings": 541,
+  "sysmes_xbox_strings": 645,
+  "sysmes_matched": 540,
+  "base_caption_files": 71,
+  "base_caption_xbox_entries": 776,
+  "base_caption_time_max_error": 533,
+  "status_counts": {
+    "reuse_pc": 16414,
+    "translate": 7429,
+    "keep_original": 3503,
+    "reuse_tm_exact": 1545
+  },
+  "status_by_category": {
+    "dictionary": {
+      "translate": 708
+    },
+    "event_script": {
+      "translate": 2319,
+      "keep_original": 2,
+      "reuse_tm_exact": 155
+    },
+    "movie_caption": {
+      "reuse_pc": 772,
+      "translate": 320,
+      "reuse_tm_exact": 13
+    },
+    "movie_telop": {
+      "translate": 20
+    },
+    "scenario": {
+      "reuse_pc": 15102,
+      "translate": 3962,
+      "keep_original": 3501,
+      "reuse_tm_exact": 1372
+    },
+    "sysmes": {
+      "reuse_pc": 540,
+      "translate": 100,
+      "reuse_tm_exact": 5
+    }
+  },
+  "to_translate_usable": 7429,
+  "to_translate_all_rows": 7429,
+  "to_translate_chars_all_rows": 201558,
+  "to_translate_usable_chars": 201558
+}

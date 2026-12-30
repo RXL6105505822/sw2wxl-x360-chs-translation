@@ -1,0 +1,162 @@
+{
+ "batches": [
+  {
+   "batch": "batch_01.json",
+   "expected_units": 137,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 137
+  },
+  {
+   "batch": "batch_02.json",
+   "expected_units": 141,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 141
+  },
+  {
+   "batch": "batch_03.json",
+   "expected_units": 142,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 142
+  },
+  {
+   "batch": "batch_04.json",
+   "expected_units": 135,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 135
+  },
+  {
+   "batch": "batch_05.json",
+   "expected_units": 131,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 131
+  },
+  {
+   "batch": "batch_06.json",
+   "expected_units": 400,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 400
+  },
+  {
+   "batch": "batch_07.json",
+   "expected_units": 400,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 400
+  },
+  {
+   "batch": "batch_08.json",
+   "expected_units": 400,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 400
+  },
+  {
+   "batch": "batch_09.json",
+   "expected_units": 400,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 400
+  },
+  {
+   "batch": "batch_10.json",
+   "expected_units": 400,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 400
+  },
+  {
+   "batch": "batch_11.json",
+   "expected_units": 400,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 400
+  },
+  {
+   "batch": "batch_12.json",
+   "expected_units": 400,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 400
+  },
+  {
+   "batch": "batch_13.json",
+   "expected_units": 400,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 400
+  },
+  {
+   "batch": "batch_14.json",
+   "expected_units": 400,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 400
+  },
+  {
+   "batch": "batch_15.json",
+   "expected_units": 400,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 400
+  },
+  {
+   "batch": "batch_16.json",
+   "expected_units": 400,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 400
+  },
+  {
+   "batch": "batch_17.json",
+   "expected_units": 400,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 400
+  },
+  {
+   "batch": "batch_18.json",
+   "expected_units": 400,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 400
+  },
+  {
+   "batch": "batch_19.json",
+   "expected_units": 400,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 400
+  },
+  {
+   "batch": "batch_20.json",
+   "expected_units": 303,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 303
+  },
+  {
+   "batch": "batch_21.json",
+   "expected_units": 59,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 59
+  },
+  {
+   "batch": "batch_22.json",
+   "expected_units": 38,
+   "errors": [],
+   "warnings": [],
+   "translated_units": 38
+  }
+ ],
+ "errors": 0,
+ "warnings": 0,
+ "units": 6686,
+ "strict": true
+}

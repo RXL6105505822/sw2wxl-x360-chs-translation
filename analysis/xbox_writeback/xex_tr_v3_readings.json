@@ -1,0 +1,3798 @@
+[
+ {
+  "offset": 174216,
+  "final_text": "Houshou Tsukige"
+ },
+ {
+  "offset": 174248,
+  "final_text": "Kiba"
+ },
+ {
+  "offset": 174264,
+  "final_text": "Kanketsuba"
+ },
+ {
+  "offset": 174284,
+  "final_text": "Matsukaze"
+ },
+ {
+  "offset": 174304,
+  "final_text": "Shirokumo"
+ },
+ {
+  "offset": 174324,
+  "final_text": "Hyakuriguro"
+ },
+ {
+  "offset": 174348,
+  "final_text": "Hyakudan"
+ },
+ {
+  "offset": 174368,
+  "final_text": "Ashige"
+ },
+ {
+  "offset": 174384,
+  "final_text": "Mikuniguro"
+ },
+ {
+  "offset": 174404,
+  "final_text": "Onikage"
+ },
+ {
+  "offset": 174424,
+  "final_text": "Usuzumi"
+ },
+ {
+  "offset": 174444,
+  "final_text": "Kage"
+ },
+ {
+  "offset": 174460,
+  "final_text": "Sakurano"
+ },
+ {
+  "offset": 174480,
+  "final_text": "Kohibari"
+ },
+ {
+  "offset": 174500,
+  "final_text": "Kurige"
+ },
+ {
+  "offset": 174516,
+  "final_text": "Raikoubujinfu"
+ },
+ {
+  "offset": 174548,
+  "final_text": "Kongoubufu"
+ },
+ {
+  "offset": 174576,
+  "final_text": "Tenchisousei"
+ },
+ {
+  "offset": 174604,
+  "final_text": "Kokusenpuu"
+ },
+ {
+  "offset": 174628,
+  "final_text": "Nichouono"
+ },
+ {
+  "offset": 174652,
+  "final_text": "Kamumusubitou"
+ },
+ {
+  "offset": 174680,
+  "final_text": "Dajimamoritou"
+ },
+ {
+  "offset": 174708,
+  "final_text": "Monohoshizao"
+ },
+ {
+  "offset": 174732,
+  "final_text": "Anfuutou"
+ },
+ {
+  "offset": 174756,
+  "final_text": "Koyamimaru"
+ },
+ {
+  "offset": 174776,
+  "final_text": "Hougankoumyouhenjou"
+ },
+ {
+  "offset": 174824,
+  "final_text": "Ohokamuzumi"
+ },
+ {
+  "offset": 174856,
+  "final_text": "Shuuhashoukiku"
+ },
+ {
+  "offset": 174888,
+  "final_text": "Shuugakiku"
+ },
+ {
+  "offset": 174912,
+  "final_text": "Shuukiku"
+ },
+ {
+  "offset": 174924,
+  "final_text": "Izunomekushiro"
+ },
+ {
+  "offset": 174952,
+  "final_text": "Kaminahobinokushiro"
+ },
+ {
+  "offset": 174984,
+  "final_text": "Tenraishouwa"
+ },
+ {
+  "offset": 175016,
+  "final_text": "Tokitamaki"
+ },
+ {
+  "offset": 175036,
+  "final_text": "Tarawa"
+ },
+ {
+  "offset": 175052,
+  "final_text": "Henpukusharekoube"
+ },
+ {
+  "offset": 175088,
+  "final_text": "Amatsumikajamisei"
+ },
+ {
+  "offset": 175128,
+  "final_text": "Warakukousanshin"
+ },
+ {
+  "offset": 175160,
+  "final_text": "Goujabisen"
+ },
+ {
+  "offset": 175188,
+  "final_text": "Shamisen"
+ },
+ {
+  "offset": 175208,
+  "final_text": "Masakatsukachihaya"
+ },
+ {
+  "offset": 175240,
+  "final_text": "Ashiwarahoorimikoto"
+ },
+ {
+  "offset": 175280,
+  "final_text": "Tenkyouichimonji"
+ },
+ {
+  "offset": 175316,
+  "final_text": "Soujinbu"
+ },
+ {
+  "offset": 175336,
+  "final_text": "Kazuuchimono"
+ },
+ {
+  "offset": 175360,
+  "final_text": "Mihayatakehaya"
+ },
+ {
+  "offset": 175388,
+  "final_text": "Iwasakuiwatsutsu"
+ },
+ {
+  "offset": 175420,
+  "final_text": "Tenchienmeitou"
+ },
+ {
+  "offset": 175452,
+  "final_text": "Munenmusou"
+ },
+ {
+  "offset": 175480,
+  "final_text": "Souken"
+ },
+ {
+  "offset": 175500,
+  "final_text": "Fuuraisoutou"
+ },
+ {
+  "offset": 175532,
+  "final_text": "Kuramitsuha"
+ },
+ {
+  "offset": 175556,
+  "final_text": "Majintekkou"
+ },
+ {
+  "offset": 175584,
+  "final_text": "Haganegote"
+ },
+ {
+  "offset": 175608,
+  "final_text": "Tetsugote"
+ },
+ {
+  "offset": 175628,
+  "final_text": "Houchoushingandachi"
+ },
+ {
+  "offset": 175668,
+  "final_text": "Toyotamanotobikodachi"
+ },
+ {
+  "offset": 175708,
+  "final_text": "Tenshouyokujin"
+ },
+ {
+  "offset": 175740,
+  "final_text": "Soukuuga"
+ },
+ {
+  "offset": 175760,
+  "final_text": "Hitou"
+ },
+ {
+  "offset": 175776,
+  "final_text": "Shinmukeigeken"
+ },
+ {
+  "offset": 175808,
+  "final_text": "Kamunaobinomitsurugi"
+ },
+ {
+  "offset": 175844,
+  "final_text": "Fukkikanemitsu"
+ },
+ {
+  "offset": 175872,
+  "final_text": "Dokkoken"
+ },
+ {
+  "offset": 175892,
+  "final_text": "Houken"
+ },
+ {
+  "offset": 175912,
+  "final_text": "Tenraiiwanaga"
+ },
+ {
+  "offset": 175944,
+  "final_text": "Raikoususeri"
+ },
+ {
+  "offset": 175972,
+  "final_text": "Kousoujinrai"
+ },
+ {
+  "offset": 176004,
+  "final_text": "Raiteiken"
+ },
+ {
+  "offset": 176028,
+  "final_text": "Inazumatou"
+ },
+ {
+  "offset": 176052,
+  "final_text": "Takemikazuchi"
+ },
+ {
+  "offset": 176076,
+  "final_text": "Ootsuchiibuki"
+ },
+ {
+  "offset": 176104,
+  "final_text": "Goudahasai"
+ },
+ {
+  "offset": 176132,
+  "final_text": "Ootettsui"
+ },
+ {
+  "offset": 176156,
+  "final_text": "Marutatschi"
+ },
+ {
+  "offset": 176176,
+  "final_text": "Meikyuukojitou"
+ },
+ {
+  "offset": 176208,
+  "final_text": "Takeminakata"
+ },
+ {
+  "offset": 176236,
+  "final_text": "Zangouissentou"
+ },
+ {
+  "offset": 176272,
+  "final_text": "Doutanuki"
+ },
+ {
+  "offset": 176292,
+  "final_text": "Ikusabagatana"
+ },
+ {
+  "offset": 176316,
+  "final_text": "Otogikishi Ichi"
+ },
+ {
+  "offset": 176352,
+  "final_text": "Waounoyachihoko"
+ },
+ {
+  "offset": 176384,
+  "final_text": "Seisouhakuraikou"
+ },
+ {
+  "offset": 176420,
+  "final_text": "Aokishi"
+ },
+ {
+  "offset": 176440,
+  "final_text": "Kirihoko"
+ },
+ {
+  "offset": 176460,
+  "final_text": "Shinyuusen"
+ },
+ {
+  "offset": 176484,
+  "final_text": "Shinatsunoshinsen"
+ },
+ {
+  "offset": 176516,
+  "final_text": "Kazuishoufuku"
+ },
+ {
+  "offset": 176548,
+  "final_text": "Fujibuyou"
+ },
+ {
+  "offset": 176568,
+  "final_text": "Gisen"
+ },
+ {
+  "offset": 176584,
+  "final_text": "Toushouaoikasai"
+ },
+ {
+  "offset": 176620,
+  "final_text": "Koujinwakatakeru"
+ },
+ {
+  "offset": 176652,
+  "final_text": "Souhahoushin"
+ },
+ {
+  "offset": 176680,
+  "final_text": "Hourakuyari"
+ },
+ {
+  "offset": 176704,
+  "final_text": "Tsutsuyari"
+ },
+ {
+  "offset": 176724,
+  "final_text": "Seireiaikyuu"
+ },
+ {
+  "offset": 176756,
+  "final_text": "Amanomakakoyumi"
+ },
+ {
+  "offset": 176792,
+  "final_text": "Yoichiyumishigedou"
+ },
+ {
+  "offset": 176824,
+  "final_text": "Ooazusayumi"
+ },
+ {
+  "offset": 176848,
+  "final_text": "Nagayumi"
+ },
+ {
+  "offset": 176868,
+  "final_text": "Retsusougouenma"
+ },
+ {
+  "offset": 176900,
+  "final_text": "Tousenarahabaki"
+ },
+ {
+  "offset": 176932,
+  "final_text": "Ningenbukotsu"
+ },
+ {
+  "offset": 176960,
+  "final_text": "Kozansou"
+ },
+ {
+  "offset": 176980,
+  "final_text": "Gousou"
+ },
+ {
+  "offset": 177000,
+  "final_text": "Sankaikinenmonju"
+ },
+ {
+  "offset": 177044,
+  "final_text": "Mihashiranoutsumiko"
+ },
+ {
+  "offset": 177080,
+  "final_text": "Santenshouki"
+ },
+ {
+  "offset": 177112,
+  "final_text": "Santetsukon"
+ },
+ {
+  "offset": 177136,
+  "final_text": "Sansetsujou"
+ },
+ {
+  "offset": 177160,
+  "final_text": "Gohoushinai"
+ },
+ {
+  "offset": 177188,
+  "final_text": "Shinkenkamudo"
+ },
+ {
+  "offset": 177216,
+  "final_text": "Haoutomonari"
+ },
+ {
+  "offset": 177244,
+  "final_text": "Fudouyukimitsu"
+ },
+ {
+  "offset": 177272,
+  "final_text": "Nodachi"
+ },
+ {
+  "offset": 177288,
+  "final_text": "Meisenkokugyuuten"
+ },
+ {
+  "offset": 177324,
+  "final_text": "Ingayomitsu"
+ },
+ {
+  "offset": 177352,
+  "final_text": "Hiryuukosou"
+ },
+ {
+  "offset": 177380,
+  "final_text": "Kubinagigama"
+ },
+ {
+  "offset": 177404,
+  "final_text": "Kusarigama"
+ },
+ {
+  "offset": 177424,
+  "final_text": "Mamushi"
+ },
+ {
+  "offset": 177440,
+  "final_text": "Hiruko"
+ },
+ {
+  "offset": 177456,
+  "final_text": "Kochou"
+ },
+ {
+  "offset": 177476,
+  "final_text": "Mukade"
+ },
+ {
+  "offset": 177492,
+  "final_text": "Kumo"
+ },
+ {
+  "offset": 177508,
+  "final_text": "Souryuuashura"
+ },
+ {
+  "offset": 177540,
+  "final_text": "Oohakari"
+ },
+ {
+  "offset": 177560,
+  "final_text": "Watouhourai"
+ },
+ {
+  "offset": 177588,
+  "final_text": "Kurakirikagehide"
+ },
+ {
+  "offset": 177620,
+  "final_text": "Jindachi"
+ },
+ {
+  "offset": 177640,
+  "final_text": "Fushoufumetsu"
+ },
+ {
+  "offset": 177668,
+  "final_text": "Tensonkourin"
+ },
+ {
+  "offset": 177700,
+  "final_text": "Fuurinkazan"
+ },
+ {
+  "offset": 177716,
+  "final_text": "Shingenhai"
+ },
+ {
+  "offset": 177740,
+  "final_text": "Shouhai"
+ },
+ {
+  "offset": 177760,
+  "final_text": "Seiyouyatagarasu"
+ },
+ {
+  "offset": 177792,
+  "final_text": "Gokuenkagutsuchi"
+ },
+ {
+  "offset": 177824,
+  "final_text": "Gokurakuamida"
+ },
+ {
+  "offset": 177852,
+  "final_text": "Kishuukunitomo"
+ },
+ {
+  "offset": 177884,
+  "final_text": "Houzoukikkaten"
+ },
+ {
+  "offset": 177916,
+  "final_text": "Hinataamenouzume"
+ },
+ {
+  "offset": 177948,
+  "final_text": "Rusengekka"
+ },
+ {
+  "offset": 177976,
+  "final_text": "Maigasa"
+ },
+ {
+  "offset": 177996,
+  "final_text": "Bangasa"
+ },
+ {
+  "offset": 178016,
+  "final_text": "Ruribenten Naga"
+ },
+ {
+  "offset": 178052,
+  "final_text": "Konohanasakuya Kiku"
+ },
+ {
+  "offset": 178092,
+  "final_text": "Nyoihouju Sumire"
+ },
+ {
+  "offset": 178132,
+  "final_text": "Kenbidama Sakura"
+ },
+ {
+  "offset": 178164,
+  "final_text": "Kendama Ume"
+ },
+ {
+  "offset": 178192,
+  "final_text": "Enkoubishamonten"
+ },
+ {
+  "offset": 178232,
+  "final_text": "Amenomurakumo"
+ },
+ {
+  "offset": 178256,
+  "final_text": "Himezuruichimonji"
+ },
+ {
+  "offset": 178288,
+  "final_text": "Shichishireitou"
+ },
+ {
+  "offset": 178316,
+  "final_text": "Shichitsukatou"
+ },
+ {
+  "offset": 178340,
+  "final_text": "Shinkenkotomuke"
+ },
+ {
+  "offset": 178372,
+  "final_text": "Reikenfutsumitama"
+ },
+ {
+  "offset": 178408,
+  "final_text": "Juzumarutsunetsugu"
+ },
+ {
+  "offset": 178440,
+  "final_text": "Bizenchikakage"
+ },
+ {
+  "offset": 178468,
+  "final_text": "Wazamono"
+ },
+ {
+  "offset": 178488,
+  "final_text": "Dairokutenhari"
+ },
+ {
+  "offset": 178520,
+  "final_text": "Orochinoaramasa"
+ },
+ {
+  "offset": 178552,
+  "final_text": "Myouhousengomuramasa"
+ },
+ {
+  "offset": 178596,
+  "final_text": "Heshigirihasebe"
+ },
+ {
+  "offset": 178628,
+  "final_text": "Onikiri"
+ },
+ {
+  "offset": 178648,
+  "final_text": "Amanohirohoko"
+ },
+ {
+  "offset": 178676,
+  "final_text": "Amanonuboko"
+ },
+ {
+  "offset": 178704,
+  "final_text": "Goukikaishuyari"
+ },
+ {
+  "offset": 178736,
+  "final_text": "Ikusakagura"
+ },
+ {
+  "offset": 178760,
+  "final_text": "Futamataboko"
+ },
+ {
+  "offset": 178784,
+  "final_text": "Shinsouisotakeru"
+ },
+ {
+  "offset": 178820,
+  "final_text": "Ensoususanoo"
+ },
+ {
+  "offset": 178852,
+  "final_text": "Kougahien"
+ },
+ {
+  "offset": 178880,
+  "final_text": "Sekiryuusou"
+ },
+ {
+  "offset": 178904,
+  "final_text": "Juumonjiyari"
+ },
+ {
+  "offset": 178936,
+  "final_text": "Shingan"
+ },
+ {
+  "offset": 178956,
+  "final_text": "Reigen"
+ },
+ {
+  "offset": 178976,
+  "final_text": "Senkin"
+ },
+ {
+  "offset": 178996,
+  "final_text": "Mekiki"
+ },
+ {
+  "offset": 179012,
+  "final_text": "Etoku"
+ },
+ {
+  "offset": 179028,
+  "final_text": "Seiei"
+ },
+ {
+  "offset": 179048,
+  "final_text": "Sairin"
+ },
+ {
+  "offset": 179068,
+  "final_text": "Gekitei"
+ },
+ {
+  "offset": 179088,
+  "final_text": "Hachiku"
+ },
+ {
+  "offset": 179104,
+  "final_text": "Yakkatsu"
+ },
+ {
+  "offset": 179124,
+  "final_text": "Koran"
+ },
+ {
+  "offset": 179140,
+  "final_text": "Aun"
+ },
+ {
+  "offset": 179156,
+  "final_text": "Shinryuu"
+ },
+ {
+  "offset": 179176,
+  "final_text": "Tenryuu"
+ },
+ {
+  "offset": 179196,
+  "final_text": "Chiryuu"
+ },
+ {
+  "offset": 179216,
+  "final_text": "Iji"
+ },
+ {
+  "offset": 179232,
+  "final_text": "Rangeki"
+ },
+ {
+  "offset": 179252,
+  "final_text": "Dohatsu"
+ },
+ {
+  "offset": 179268,
+  "final_text": "Hiken"
+ },
+ {
+  "offset": 179284,
+  "final_text": "Iai"
+ },
+ {
+  "offset": 179300,
+  "final_text": "Risshinosai"
+ },
+ {
+  "offset": 179328,
+  "final_text": "Shinannosai"
+ },
+ {
+  "offset": 179356,
+  "final_text": "Kaiunnosai"
+ },
+ {
+  "offset": 179384,
+  "final_text": "Hitennosai"
+ },
+ {
+  "offset": 179412,
+  "final_text": "Shunsokunosai"
+ },
+ {
+  "offset": 179444,
+  "final_text": "Kisennosai"
+ },
+ {
+  "offset": 179472,
+  "final_text": "Kenshunosai"
+ },
+ {
+  "offset": 179500,
+  "final_text": "Moukounosai"
+ },
+ {
+  "offset": 179528,
+  "final_text": "Renshinnosai"
+ },
+ {
+  "offset": 179556,
+  "final_text": "Tanshinnosai"
+ },
+ {
+  "offset": 179584,
+  "final_text": "Eiketsunogi"
+ },
+ {
+  "offset": 179612,
+  "final_text": "Shinannogi"
+ },
+ {
+  "offset": 179636,
+  "final_text": "Kaiunnogi"
+ },
+ {
+  "offset": 179664,
+  "final_text": "Hitennogi"
+ },
+ {
+  "offset": 179688,
+  "final_text": "Shunsokunogi"
+ },
+ {
+  "offset": 179716,
+  "final_text": "Kisennogi"
+ },
+ {
+  "offset": 179740,
+  "final_text": "Kenshunogi"
+ },
+ {
+  "offset": 179768,
+  "final_text": "Moukounogi"
+ },
+ {
+  "offset": 179796,
+  "final_text": "Renshinnogi"
+ },
+ {
+  "offset": 179824,
+  "final_text": "Tanshinnogi"
+ },
+ {
+  "offset": 179852,
+  "final_text": "Ryou"
+ },
+ {
+  "offset": 179904,
+  "final_text": "Oozutsusha"
+ },
+ {
+  "offset": 179928,
+  "final_text": "Hajoutsui"
+ },
+ {
+  "offset": 179952,
+  "final_text": "Tenteisha"
+ },
+ {
+  "offset": 179976,
+  "final_text": "Jouun"
+ },
+ {
+  "offset": 179996,
+  "final_text": "Takahashi"
+ },
+ {
+  "offset": 180016,
+  "final_text": "Yoshiteru"
+ },
+ {
+  "offset": 180036,
+  "final_text": "Ashikaga"
+ },
+ {
+  "offset": 180056,
+  "final_text": "Hisahide"
+ },
+ {
+  "offset": 180076,
+  "final_text": "Matsunaga"
+ },
+ {
+  "offset": 180096,
+  "final_text": "Kirigakure"
+ },
+ {
+  "offset": 180116,
+  "final_text": "Danzou"
+ },
+ {
+  "offset": 180136,
+  "final_text": "Ginpachirou"
+ },
+ {
+  "offset": 180160,
+  "final_text": "Rokurou"
+ },
+ {
+  "offset": 180180,
+  "final_text": "Mochizuki"
+ },
+ {
+  "offset": 180200,
+  "final_text": "Seikai"
+ },
+ {
+  "offset": 180220,
+  "final_text": "Kumawaka"
+ },
+ {
+  "offset": 180240,
+  "final_text": "Isa"
+ },
+ {
+  "offset": 180256,
+  "final_text": "Yoemon"
+ },
+ {
+  "offset": 180280,
+  "final_text": "Aochi"
+ },
+ {
+  "offset": 180296,
+  "final_text": "Mataichirou"
+ },
+ {
+  "offset": 180320,
+  "final_text": "Namasue"
+ },
+ {
+  "offset": 180340,
+  "final_text": "Otsuu"
+ },
+ {
+  "offset": 180356,
+  "final_text": "Ayahime"
+ },
+ {
+  "offset": 180376,
+  "final_text": "Isehime"
+ },
+ {
+  "offset": 180396,
+  "final_text": "Sayurihime"
+ },
+ {
+  "offset": 180420,
+  "final_text": "Itoko"
+ },
+ {
+  "offset": 180436,
+  "final_text": "Tenkai"
+ },
+ {
+  "offset": 180456,
+  "final_text": "Nankoubou"
+ },
+ {
+  "offset": 180480,
+  "final_text": "Souhou"
+ },
+ {
+  "offset": 180500,
+  "final_text": "Takuan"
+ },
+ {
+  "offset": 180520,
+  "final_text": "Suuden"
+ },
+ {
+  "offset": 180540,
+  "final_text": "Ishin"
+ },
+ {
+  "offset": 180556,
+  "final_text": "Shouki"
+ },
+ {
+  "offset": 180576,
+  "final_text": "Kaisen"
+ },
+ {
+  "offset": 180596,
+  "final_text": "Sansa"
+ },
+ {
+  "offset": 180612,
+  "final_text": "Honinbou"
+ },
+ {
+  "offset": 180636,
+  "final_text": "Tsuruhime"
+ },
+ {
+  "offset": 180656,
+  "final_text": "Chiyo"
+ },
+ {
+  "offset": 180672,
+  "final_text": "Myourinni"
+ },
+ {
+  "offset": 180696,
+  "final_text": "Yoshioka"
+ },
+ {
+  "offset": 180716,
+  "final_text": "Tatsuko"
+ },
+ {
+  "offset": 180732,
+  "final_text": "Koshoushou"
+ },
+ {
+  "offset": 180756,
+  "final_text": "Juuzou"
+ },
+ {
+  "offset": 180776,
+  "final_text": "Kakei"
+ },
+ {
+  "offset": 180788,
+  "final_text": "Doujun"
+ },
+ {
+  "offset": 180808,
+  "final_text": "Igasaki"
+ },
+ {
+  "offset": 180828,
+  "final_text": "Zenjuubou"
+ },
+ {
+  "offset": 180852,
+  "final_text": "Sugitani"
+ },
+ {
+  "offset": 180872,
+  "final_text": "Hisatoki"
+ },
+ {
+  "offset": 180892,
+  "final_text": "Tanegashima"
+ },
+ {
+  "offset": 180912,
+  "final_text": "Sukenao"
+ },
+ {
+  "offset": 180932,
+  "final_text": "Inadome"
+ },
+ {
+  "offset": 180952,
+  "final_text": "Chiyojo"
+ },
+ {
+  "offset": 180972,
+  "final_text": "Tsune"
+ },
+ {
+  "offset": 180984,
+  "final_text": "Usuihime"
+ },
+ {
+  "offset": 181004,
+  "final_text": "Tora"
+ },
+ {
+  "offset": 181016,
+  "final_text": "Maria"
+ },
+ {
+  "offset": 181024,
+  "final_text": "Koji"
+ },
+ {
+  "offset": 181040,
+  "final_text": "Kashin"
+ },
+ {
+  "offset": 181056,
+  "final_text": "Sasuke"
+ },
+ {
+  "offset": 181072,
+  "final_text": "Sarutobi"
+ },
+ {
+  "offset": 181092,
+  "final_text": "Tanba"
+ },
+ {
+  "offset": 181108,
+  "final_text": "Momochi"
+ },
+ {
+  "offset": 181124,
+  "final_text": "Isuke"
+ },
+ {
+  "offset": 181140,
+  "final_text": "Ninokuruwa"
+ },
+ {
+  "offset": 181160,
+  "final_text": "Nagato"
+ },
+ {
+  "offset": 181176,
+  "final_text": "Fujibayashi"
+ },
+ {
+  "offset": 181196,
+  "final_text": "Kaihime"
+ },
+ {
+  "offset": 181216,
+  "final_text": "Matsu"
+ },
+ {
+  "offset": 181232,
+  "final_text": "Inu"
+ },
+ {
+  "offset": 181244,
+  "final_text": "Ooura"
+ },
+ {
+  "offset": 181264,
+  "final_text": "Nana"
+ },
+ {
+  "offset": 181280,
+  "final_text": "Komahime"
+ },
+ {
+  "offset": 181300,
+  "final_text": "Sekishuusai"
+ },
+ {
+  "offset": 181324,
+  "final_text": "Tsunashige"
+ },
+ {
+  "offset": 181344,
+  "final_text": "Moriyasu"
+ },
+ {
+  "offset": 181364,
+  "final_text": "Tozawa"
+ },
+ {
+  "offset": 181380,
+  "final_text": "Tahee"
+ },
+ {
+  "offset": 181412,
+  "final_text": "Hoshina"
+ },
+ {
+  "offset": 181428,
+  "final_text": "Shikanosuke"
+ },
+ {
+  "offset": 181448,
+  "final_text": "Yamanaka"
+ },
+ {
+  "offset": 181468,
+  "final_text": "Takada"
+ },
+ {
+  "offset": 181484,
+  "final_text": "Kosuke"
+ },
+ {
+  "offset": 181500,
+  "final_text": "Takanobu"
+ },
+ {
+  "offset": 181520,
+  "final_text": "Ryuuzouji"
+ },
+ {
+  "offset": 181544,
+  "final_text": "Zoku"
+ },
+ {
+  "offset": 181556,
+  "final_text": "Shinobi"
+ },
+ {
+  "offset": 181568,
+  "final_text": "Onmitsu"
+ },
+ {
+  "offset": 181588,
+  "final_text": "Dokkimaru"
+ },
+ {
+  "offset": 181608,
+  "final_text": "Umamawari"
+ },
+ {
+  "offset": 181628,
+  "final_text": "Tsukaiban"
+ },
+ {
+  "offset": 181648,
+  "final_text": "Monomi"
+ },
+ {
+  "offset": 181664,
+  "final_text": "Ashigaru"
+ },
+ {
+  "offset": 181684,
+  "final_text": "Hime"
+ },
+ {
+  "offset": 181696,
+  "final_text": "Kabukimono"
+ },
+ {
+  "offset": 181708,
+  "final_text": "Fukutoumoku"
+ },
+ {
+  "offset": 181732,
+  "final_text": "Rounin"
+ },
+ {
+  "offset": 181744,
+  "final_text": "Minpei"
+ },
+ {
+  "offset": 181764,
+  "final_text": "Onmitsugashira"
+ },
+ {
+  "offset": 181788,
+  "final_text": "Nidagashira"
+ },
+ {
+  "offset": 181808,
+  "final_text": "Jingashira"
+ },
+ {
+  "offset": 181828,
+  "final_text": "Shubigashira"
+ },
+ {
+  "offset": 181852,
+  "final_text": "Tsumeshogashira"
+ },
+ {
+  "offset": 181876,
+  "final_text": "Youjinbou"
+ },
+ {
+  "offset": 181900,
+  "final_text": "Toumoku"
+ },
+ {
+  "offset": 181920,
+  "final_text": "Katsutoyo"
+ },
+ {
+  "offset": 181940,
+  "final_text": "Yukikage"
+ },
+ {
+  "offset": 181960,
+  "final_text": "Motoie"
+ },
+ {
+  "offset": 181980,
+  "final_text": "Masaaki"
+ },
+ {
+  "offset": 182000,
+  "final_text": "Chikazane"
+ },
+ {
+  "offset": 182028,
+  "final_text": "Chikanao"
+ },
+ {
+  "offset": 182048,
+  "final_text": "Tadazumi"
+ },
+ {
+  "offset": 182084,
+  "final_text": "Chikayasu"
+ },
+ {
+  "offset": 182112,
+  "final_text": "Motomune"
+ },
+ {
+  "offset": 182132,
+  "final_text": "Naomori"
+ },
+ {
+  "offset": 182152,
+  "final_text": "Yasutomo"
+ },
+ {
+  "offset": 182172,
+  "final_text": "Munenobu"
+ },
+ {
+  "offset": 182192,
+  "final_text": "Nagateru"
+ },
+ {
+  "offset": 182220,
+  "final_text": "Yukimasa"
+ },
+ {
+  "offset": 182240,
+  "final_text": "Motonobu"
+ },
+ {
+  "offset": 182260,
+  "final_text": "Nobuoki"
+ },
+ {
+  "offset": 182280,
+  "final_text": "Ujitoshi"
+ },
+ {
+  "offset": 182300,
+  "final_text": "Noritsura"
+ },
+ {
+  "offset": 182320,
+  "final_text": "Kageharu"
+ },
+ {
+  "offset": 182340,
+  "final_text": "Masatoshi"
+ },
+ {
+  "offset": 182360,
+  "final_text": "Shinsuke"
+ },
+ {
+  "offset": 182380,
+  "final_text": "Koheita"
+ },
+ {
+  "offset": 182400,
+  "final_text": "Hidetaka"
+ },
+ {
+  "offset": 182420,
+  "final_text": "Hidetoshi"
+ },
+ {
+  "offset": 182448,
+  "final_text": "Yasuyuki"
+ },
+ {
+  "offset": 182468,
+  "final_text": "Iwami"
+ },
+ {
+  "offset": 182484,
+  "final_text": "Shousai"
+ },
+ {
+  "offset": 182504,
+  "final_text": "Sukejuurou"
+ },
+ {
+  "offset": 182528,
+  "final_text": "Ujiharu"
+ },
+ {
+  "offset": 182548,
+  "final_text": "Ieyoshi"
+ },
+ {
+  "offset": 182568,
+  "final_text": "Katsuyuki"
+ },
+ {
+  "offset": 182588,
+  "final_text": "Tsuratatsu"
+ },
+ {
+  "offset": 182608,
+  "final_text": "Yoshiharu"
+ },
+ {
+  "offset": 182628,
+  "final_text": "Kazumoto"
+ },
+ {
+  "offset": 182648,
+  "final_text": "Hitachinosuke"
+ },
+ {
+  "offset": 182672,
+  "final_text": "Shigeharu"
+ },
+ {
+  "offset": 182692,
+  "final_text": "Katsuteru"
+ },
+ {
+  "offset": 182712,
+  "final_text": "Rairen"
+ },
+ {
+  "offset": 182732,
+  "final_text": "Rairyuu"
+ },
+ {
+  "offset": 182752,
+  "final_text": "Yorimizu"
+ },
+ {
+  "offset": 182772,
+  "final_text": "Yorinobu"
+ },
+ {
+  "offset": 182792,
+  "final_text": "Yoritsuna"
+ },
+ {
+  "offset": 182812,
+  "final_text": "Yoritsugu"
+ },
+ {
+  "offset": 182832,
+  "final_text": "Yorichika"
+ },
+ {
+  "offset": 182852,
+  "final_text": "Yorisada"
+ },
+ {
+  "offset": 182872,
+  "final_text": "Yoshirou"
+ },
+ {
+  "offset": 182892,
+  "final_text": "Yoshiyasu"
+ },
+ {
+  "offset": 182920,
+  "final_text": "Yoshimune"
+ },
+ {
+  "offset": 182940,
+  "final_text": "Yoshimitsu"
+ },
+ {
+  "offset": 182976,
+  "final_text": "Yoshimasa"
+ },
+ {
+  "offset": 182996,
+  "final_text": "Yoshihide"
+ },
+ {
+  "offset": 183016,
+  "final_text": "Yoshihisa"
+ },
+ {
+  "offset": 183052,
+  "final_text": "Yoshinobu"
+ },
+ {
+  "offset": 183072,
+  "final_text": "Yoshinari"
+ },
+ {
+  "offset": 183092,
+  "final_text": "Yoshinaga"
+ },
+ {
+  "offset": 183112,
+  "final_text": "Yoshinao"
+ },
+ {
+  "offset": 183132,
+  "final_text": "Yoshitsugu"
+ },
+ {
+  "offset": 183152,
+  "final_text": "Yoshitada"
+ },
+ {
+  "offset": 183172,
+  "final_text": "Yoshitake"
+ },
+ {
+  "offset": 183192,
+  "final_text": "Yoshitaka"
+ },
+ {
+  "offset": 183212,
+  "final_text": "Yoshishige"
+ },
+ {
+  "offset": 183232,
+  "final_text": "Yoshikiyo"
+ },
+ {
+  "offset": 183252,
+  "final_text": "Yoshikatsu"
+ },
+ {
+  "offset": 183272,
+  "final_text": "Yoshikata"
+ },
+ {
+  "offset": 183292,
+  "final_text": "Yoshikage"
+ },
+ {
+  "offset": 183312,
+  "final_text": "Yoshiaki"
+ },
+ {
+  "offset": 183332,
+  "final_text": "Yoshiakira"
+ },
+ {
+  "offset": 183352,
+  "final_text": "Yukihiro"
+ },
+ {
+  "offset": 183372,
+  "final_text": "Yukinaga"
+ },
+ {
+  "offset": 183392,
+  "final_text": "Yukishige"
+ },
+ {
+  "offset": 183412,
+  "final_text": "Yuuunken"
+ },
+ {
+  "offset": 183436,
+  "final_text": "Yatarou"
+ },
+ {
+  "offset": 183464,
+  "final_text": "Yasumasa"
+ },
+ {
+  "offset": 183484,
+  "final_text": "Yasuhiro"
+ },
+ {
+  "offset": 183504,
+  "final_text": "Yasuharu"
+ },
+ {
+  "offset": 183524,
+  "final_text": "Yasunaga"
+ },
+ {
+  "offset": 183544,
+  "final_text": "Yasutsuna"
+ },
+ {
+  "offset": 183564,
+  "final_text": "Yasutada"
+ },
+ {
+  "offset": 183584,
+  "final_text": "Yasusato"
+ },
+ {
+  "offset": 183604,
+  "final_text": "Yasukatsu"
+ },
+ {
+  "offset": 183624,
+  "final_text": "Yasuie"
+ },
+ {
+  "offset": 183644,
+  "final_text": "Morimasa"
+ },
+ {
+  "offset": 183664,
+  "final_text": "Morinobu"
+ },
+ {
+  "offset": 183684,
+  "final_text": "Morinari"
+ },
+ {
+  "offset": 183704,
+  "final_text": "Moritomo"
+ },
+ {
+  "offset": 183724,
+  "final_text": "Moritsuna"
+ },
+ {
+  "offset": 183744,
+  "final_text": "Morichika"
+ },
+ {
+  "offset": 183764,
+  "final_text": "Morishige"
+ },
+ {
+  "offset": 183784,
+  "final_text": "Mohee"
+ },
+ {
+  "offset": 183800,
+  "final_text": "Motoyoshi"
+ },
+ {
+  "offset": 183820,
+  "final_text": "Mototsuna"
+ },
+ {
+  "offset": 183840,
+  "final_text": "Mototada"
+ },
+ {
+  "offset": 183860,
+  "final_text": "Murashige"
+ },
+ {
+  "offset": 183880,
+  "final_text": "Munenori"
+ },
+ {
+  "offset": 183900,
+  "final_text": "Munezane"
+ },
+ {
+  "offset": 183920,
+  "final_text": "Munekatsu"
+ },
+ {
+  "offset": 183940,
+  "final_text": "Minbu"
+ },
+ {
+  "offset": 183956,
+  "final_text": "Minonokami"
+ },
+ {
+  "offset": 183976,
+  "final_text": "Mitsuyasu"
+ },
+ {
+  "offset": 183996,
+  "final_text": "Mitsuharu"
+ },
+ {
+  "offset": 184016,
+  "final_text": "Mitsunaga"
+ },
+ {
+  "offset": 184036,
+  "final_text": "Mitsunao"
+ },
+ {
+  "offset": 184056,
+  "final_text": "Mitsushige"
+ },
+ {
+  "offset": 184076,
+  "final_text": "Mitsuuji"
+ },
+ {
+  "offset": 184096,
+  "final_text": "Michiyasu"
+ },
+ {
+  "offset": 184116,
+  "final_text": "Mikawanokami"
+ },
+ {
+  "offset": 184140,
+  "final_text": "Matabee"
+ },
+ {
+  "offset": 184160,
+  "final_text": "Masayori"
+ },
+ {
+  "offset": 184180,
+  "final_text": "Masayo"
+ },
+ {
+  "offset": 184196,
+  "final_text": "Masayuki"
+ },
+ {
+  "offset": 184216,
+  "final_text": "Masayasu"
+ },
+ {
+  "offset": 184236,
+  "final_text": "Masahisa"
+ },
+ {
+  "offset": 184256,
+  "final_text": "Masanori"
+ },
+ {
+  "offset": 184284,
+  "final_text": "Masanobu"
+ },
+ {
+  "offset": 184304,
+  "final_text": "Masanari"
+ },
+ {
+  "offset": 184324,
+  "final_text": "Masatoyo"
+ },
+ {
+  "offset": 184344,
+  "final_text": "Masateru"
+ },
+ {
+  "offset": 184364,
+  "final_text": "Masatsugu"
+ },
+ {
+  "offset": 184384,
+  "final_text": "Masachika"
+ },
+ {
+  "offset": 184404,
+  "final_text": "Masatane"
+ },
+ {
+  "offset": 184424,
+  "final_text": "Masataka"
+ },
+ {
+  "offset": 184444,
+  "final_text": "Masazumi"
+ },
+ {
+  "offset": 184464,
+  "final_text": "Masashige"
+ },
+ {
+  "offset": 184484,
+  "final_text": "Masakiyo"
+ },
+ {
+  "offset": 184512,
+  "final_text": "Masakage"
+ },
+ {
+  "offset": 184532,
+  "final_text": "Masaie"
+ },
+ {
+  "offset": 184552,
+  "final_text": "Magoroku"
+ },
+ {
+  "offset": 184572,
+  "final_text": "Magobee"
+ },
+ {
+  "offset": 184592,
+  "final_text": "Bokuzen"
+ },
+ {
+  "offset": 184612,
+  "final_text": "Fujitaka"
+ },
+ {
+  "offset": 184632,
+  "final_text": "Fusamoto"
+ },
+ {
+  "offset": 184652,
+  "final_text": "Hirohide"
+ },
+ {
+  "offset": 184672,
+  "final_text": "Hiroteru"
+ },
+ {
+  "offset": 184692,
+  "final_text": "Hirotaka"
+ },
+ {
+  "offset": 184712,
+  "final_text": "Hiroie"
+ },
+ {
+  "offset": 184732,
+  "final_text": "Hyoubu"
+ },
+ {
+  "offset": 184752,
+  "final_text": "Hideyori"
+ },
+ {
+  "offset": 184772,
+  "final_text": "Hideyasu"
+ },
+ {
+  "offset": 184792,
+  "final_text": "Hidemoto"
+ },
+ {
+  "offset": 184812,
+  "final_text": "Hidemune"
+ },
+ {
+  "offset": 184832,
+  "final_text": "Hidemitsu"
+ },
+ {
+  "offset": 184852,
+  "final_text": "Hidemasa"
+ },
+ {
+  "offset": 184872,
+  "final_text": "Hidehisa"
+ },
+ {
+  "offset": 184892,
+  "final_text": "Hidenori"
+ },
+ {
+  "offset": 184912,
+  "final_text": "Hidenaga"
+ },
+ {
+  "offset": 184932,
+  "final_text": "Hidetsuna"
+ },
+ {
+  "offset": 184952,
+  "final_text": "Hidetsugu"
+ },
+ {
+  "offset": 184972,
+  "final_text": "Hidetada"
+ },
+ {
+  "offset": 184992,
+  "final_text": "Hideie"
+ },
+ {
+  "offset": 185020,
+  "final_text": "Hideaki"
+ },
+ {
+  "offset": 185040,
+  "final_text": "Bitchuunokami"
+ },
+ {
+  "offset": 185068,
+  "final_text": "Bitchuu"
+ },
+ {
+  "offset": 185088,
+  "final_text": "Hisatora"
+ },
+ {
+  "offset": 185108,
+  "final_text": "Hisataka"
+ },
+ {
+  "offset": 185128,
+  "final_text": "Hanbee"
+ },
+ {
+  "offset": 185148,
+  "final_text": "Harufusa"
+ },
+ {
+  "offset": 185168,
+  "final_text": "Harunaga"
+ },
+ {
+  "offset": 185188,
+  "final_text": "Harutada"
+ },
+ {
+  "offset": 185208,
+  "final_text": "Noriyori"
+ },
+ {
+  "offset": 185228,
+  "final_text": "Norihide"
+ },
+ {
+  "offset": 185248,
+  "final_text": "Norisada"
+ },
+ {
+  "offset": 185268,
+  "final_text": "Nobuyuki"
+ },
+ {
+  "offset": 185288,
+  "final_text": "Nobuyasu"
+ },
+ {
+  "offset": 185308,
+  "final_text": "Nobumori"
+ },
+ {
+  "offset": 185328,
+  "final_text": "Nobumitsu"
+ },
+ {
+  "offset": 185348,
+  "final_text": "Nobumasa"
+ },
+ {
+  "offset": 185368,
+  "final_text": "Nobufusa"
+ },
+ {
+  "offset": 185388,
+  "final_text": "Nobuharu"
+ },
+ {
+  "offset": 185408,
+  "final_text": "Nobutoyo"
+ },
+ {
+  "offset": 185428,
+  "final_text": "Nobutomo"
+ },
+ {
+  "offset": 185448,
+  "final_text": "Nobutsuna"
+ },
+ {
+  "offset": 185468,
+  "final_text": "Nobuchika"
+ },
+ {
+  "offset": 185488,
+  "final_text": "Nobutada"
+ },
+ {
+  "offset": 185516,
+  "final_text": "Nobushige"
+ },
+ {
+  "offset": 185536,
+  "final_text": "Nobuzane"
+ },
+ {
+  "offset": 185556,
+  "final_text": "Nobukimi"
+ },
+ {
+  "offset": 185576,
+  "final_text": "Nobukado"
+ },
+ {
+  "offset": 185596,
+  "final_text": "Nobukatsu"
+ },
+ {
+  "offset": 185616,
+  "final_text": "Narimasa"
+ },
+ {
+  "offset": 185636,
+  "final_text": "Narihide"
+ },
+ {
+  "offset": 185656,
+  "final_text": "Nagayori"
+ },
+ {
+  "offset": 185676,
+  "final_text": "Nagayoshi"
+ },
+ {
+  "offset": 185696,
+  "final_text": "Nagayuki"
+ },
+ {
+  "offset": 185716,
+  "final_text": "Nagayasu"
+ },
+ {
+  "offset": 185736,
+  "final_text": "Nagamori"
+ },
+ {
+  "offset": 185756,
+  "final_text": "Nagahide"
+ },
+ {
+  "offset": 185776,
+  "final_text": "Naganori"
+ },
+ {
+  "offset": 185804,
+  "final_text": "Nagachika"
+ },
+ {
+  "offset": 185824,
+  "final_text": "Nagatada"
+ },
+ {
+  "offset": 185844,
+  "final_text": "Nagashige"
+ },
+ {
+  "offset": 185864,
+  "final_text": "Nagazane"
+ },
+ {
+  "offset": 185884,
+  "final_text": "Nagaatsu"
+ },
+ {
+  "offset": 185904,
+  "final_text": "Naoyori"
+ },
+ {
+  "offset": 185924,
+  "final_text": "Naoyasu"
+ },
+ {
+  "offset": 185944,
+  "final_text": "Naomasa"
+ },
+ {
+  "offset": 185964,
+  "final_text": "Naohide"
+ },
+ {
+  "offset": 185984,
+  "final_text": "Naonori"
+ },
+ {
+  "offset": 186004,
+  "final_text": "Naotsune"
+ },
+ {
+  "offset": 186032,
+  "final_text": "Naotaka"
+ },
+ {
+  "offset": 186052,
+  "final_text": "Naozumi"
+ },
+ {
+  "offset": 186080,
+  "final_text": "Naoshige"
+ },
+ {
+  "offset": 186100,
+  "final_text": "Naosada"
+ },
+ {
+  "offset": 186120,
+  "final_text": "Toranosuke"
+ },
+ {
+  "offset": 186140,
+  "final_text": "Toyohisa"
+ },
+ {
+  "offset": 186160,
+  "final_text": "Toyouji"
+ },
+ {
+  "offset": 186180,
+  "final_text": "Tomomichi"
+ },
+ {
+  "offset": 186200,
+  "final_text": "Tomonobu"
+ },
+ {
+  "offset": 186220,
+  "final_text": "Zushonosuke"
+ },
+ {
+  "offset": 186244,
+  "final_text": "Toshimitsu"
+ },
+ {
+  "offset": 186264,
+  "final_text": "Toshihisa"
+ },
+ {
+  "offset": 186284,
+  "final_text": "Toshinaga"
+ },
+ {
+  "offset": 186304,
+  "final_text": "Toshitsune"
+ },
+ {
+  "offset": 186324,
+  "final_text": "Doukyuu"
+ },
+ {
+  "offset": 186344,
+  "final_text": "Terumoto"
+ },
+ {
+  "offset": 186364,
+  "final_text": "Terumasa"
+ },
+ {
+  "offset": 186384,
+  "final_text": "Teruzumi"
+ },
+ {
+  "offset": 186404,
+  "final_text": "Tsunenaga"
+ },
+ {
+  "offset": 186424,
+  "final_text": "Tsuneoki"
+ },
+ {
+  "offset": 186444,
+  "final_text": "Tsunamoto"
+ },
+ {
+  "offset": 186464,
+  "final_text": "Tsunachika"
+ },
+ {
+  "offset": 186484,
+  "final_text": "Chuukou"
+ },
+ {
+  "offset": 186504,
+  "final_text": "Chikayoshi"
+ },
+ {
+  "offset": 186524,
+  "final_text": "Chikanori"
+ },
+ {
+  "offset": 186544,
+  "final_text": "Danemon"
+ },
+ {
+  "offset": 186568,
+  "final_text": "Tamehiro"
+ },
+ {
+  "offset": 186588,
+  "final_text": "Tanomo"
+ },
+ {
+  "offset": 186604,
+  "final_text": "Tanenaga"
+ },
+ {
+  "offset": 186624,
+  "final_text": "Tatsuoki"
+ },
+ {
+  "offset": 186644,
+  "final_text": "Tadayoshi"
+ },
+ {
+  "offset": 186664,
+  "final_text": "Tadayo"
+ },
+ {
+  "offset": 186680,
+  "final_text": "Tadamoto"
+ },
+ {
+  "offset": 186700,
+  "final_text": "Tadamune"
+ },
+ {
+  "offset": 186720,
+  "final_text": "Tadazane"
+ },
+ {
+  "offset": 186740,
+  "final_text": "Tadamasa"
+ },
+ {
+  "offset": 186760,
+  "final_text": "Tadanaga"
+ },
+ {
+  "offset": 186780,
+  "final_text": "Tadanao"
+ },
+ {
+  "offset": 186800,
+  "final_text": "Tadatomo"
+ },
+ {
+  "offset": 186820,
+  "final_text": "Tadatoshi"
+ },
+ {
+  "offset": 186840,
+  "final_text": "Tadateru"
+ },
+ {
+  "offset": 186860,
+  "final_text": "Tadatsune"
+ },
+ {
+  "offset": 186880,
+  "final_text": "Tadatsugu"
+ },
+ {
+  "offset": 186900,
+  "final_text": "Tadachika"
+ },
+ {
+  "offset": 186920,
+  "final_text": "Tadataka"
+ },
+ {
+  "offset": 186940,
+  "final_text": "Tadasuke"
+ },
+ {
+  "offset": 186960,
+  "final_text": "Tadashige"
+ },
+ {
+  "offset": 186980,
+  "final_text": "Tadaoki"
+ },
+ {
+  "offset": 187000,
+  "final_text": "Tadaaki"
+ },
+ {
+  "offset": 187020,
+  "final_text": "Takeyoshi"
+ },
+ {
+  "offset": 187040,
+  "final_text": "Takahiro"
+ },
+ {
+  "offset": 187060,
+  "final_text": "Takatora"
+ },
+ {
+  "offset": 187080,
+  "final_text": "Takatsugu"
+ },
+ {
+  "offset": 187100,
+  "final_text": "Sukeyasu"
+ },
+ {
+  "offset": 187120,
+  "final_text": "Suketada"
+ },
+ {
+  "offset": 187140,
+  "final_text": "Shinpachirou"
+ },
+ {
+  "offset": 187164,
+  "final_text": "Jinsuke"
+ },
+ {
+  "offset": 187184,
+  "final_text": "Shoubee"
+ },
+ {
+  "offset": 187204,
+  "final_text": "Shouju"
+ },
+ {
+  "offset": 187224,
+  "final_text": "Shougen"
+ },
+ {
+  "offset": 187244,
+  "final_text": "Junkei"
+ },
+ {
+  "offset": 187272,
+  "final_text": "Shigeyasu"
+ },
+ {
+  "offset": 187292,
+  "final_text": "Shigemoto"
+ },
+ {
+  "offset": 187312,
+  "final_text": "Shigemasa"
+ },
+ {
+  "offset": 187332,
+  "final_text": "Shigenori"
+ },
+ {
+  "offset": 187352,
+  "final_text": "Shigenari"
+ },
+ {
+  "offset": 187380,
+  "final_text": "Shigenaga"
+ },
+ {
+  "offset": 187416,
+  "final_text": "Shigetomo"
+ },
+ {
+  "offset": 187436,
+  "final_text": "Shigezane"
+ },
+ {
+  "offset": 187456,
+  "final_text": "Shigekata"
+ },
+ {
+  "offset": 187476,
+  "final_text": "Shigeie"
+ },
+ {
+  "offset": 187496,
+  "final_text": "Samanosuke"
+ },
+ {
+  "offset": 187516,
+  "final_text": "Satoie"
+ },
+ {
+  "offset": 187536,
+  "final_text": "Sadayuki"
+ },
+ {
+  "offset": 187556,
+  "final_text": "Sadayuu"
+ },
+ {
+  "offset": 187576,
+  "final_text": "Sadamitsu"
+ },
+ {
+  "offset": 187596,
+  "final_text": "Sadanaga"
+ },
+ {
+  "offset": 187616,
+  "final_text": "Sadatsugu"
+ },
+ {
+  "offset": 187636,
+  "final_text": "Sadakatsu"
+ },
+ {
+  "offset": 187656,
+  "final_text": "Sadaoki"
+ },
+ {
+  "offset": 187676,
+  "final_text": "Saizou"
+ },
+ {
+  "offset": 187696,
+  "final_text": "Koroku"
+ },
+ {
+  "offset": 187712,
+  "final_text": "Koretada"
+ },
+ {
+  "offset": 187732,
+  "final_text": "Kojuurou"
+ },
+ {
+  "offset": 187756,
+  "final_text": "Genpa"
+ },
+ {
+  "offset": 187772,
+  "final_text": "Genshirou"
+ },
+ {
+  "offset": 187792,
+  "final_text": "Keijun"
+ },
+ {
+  "offset": 187812,
+  "final_text": "Kunitsugu"
+ },
+ {
+  "offset": 187832,
+  "final_text": "Kyuuzaburou"
+ },
+ {
+  "offset": 187856,
+  "final_text": "Kiyomasa"
+ },
+ {
+  "offset": 187876,
+  "final_text": "Kiyohide"
+ },
+ {
+  "offset": 187896,
+  "final_text": "Kiyotsuna"
+ },
+ {
+  "offset": 187916,
+  "final_text": "Kanbee"
+ },
+ {
+  "offset": 187936,
+  "final_text": "Kansuke"
+ },
+ {
+  "offset": 187956,
+  "final_text": "Kamon"
+ },
+ {
+  "offset": 187972,
+  "final_text": "Kanesuke"
+ },
+ {
+  "offset": 187992,
+  "final_text": "Kaneaki"
+ },
+ {
+  "offset": 188012,
+  "final_text": "Katsuyori"
+ },
+ {
+  "offset": 188032,
+  "final_text": "Katsumoto"
+ },
+ {
+  "offset": 188052,
+  "final_text": "Katsumitsu"
+ },
+ {
+  "offset": 188072,
+  "final_text": "Katsumasa"
+ },
+ {
+  "offset": 188092,
+  "final_text": "Katsunari"
+ },
+ {
+  "offset": 188120,
+  "final_text": "Katsunaga"
+ },
+ {
+  "offset": 188140,
+  "final_text": "Katsusada"
+ },
+ {
+  "offset": 188160,
+  "final_text": "Kazumasu"
+ },
+ {
+  "offset": 188188,
+  "final_text": "Kazumasa"
+ },
+ {
+  "offset": 188208,
+  "final_text": "Kazuhide"
+ },
+ {
+  "offset": 188228,
+  "final_text": "Kazutoyo"
+ },
+ {
+  "offset": 188248,
+  "final_text": "Kazutada"
+ },
+ {
+  "offset": 188268,
+  "final_text": "Kazuaki"
+ },
+ {
+  "offset": 188288,
+  "final_text": "Kageyori"
+ },
+ {
+  "offset": 188308,
+  "final_text": "Kagemochi"
+ },
+ {
+  "offset": 188328,
+  "final_text": "Kagemune"
+ },
+ {
+  "offset": 188348,
+  "final_text": "Kagenori"
+ },
+ {
+  "offset": 188368,
+  "final_text": "Kagetsuna"
+ },
+ {
+  "offset": 188388,
+  "final_text": "Kagetsugu"
+ },
+ {
+  "offset": 188408,
+  "final_text": "Kagetada"
+ },
+ {
+  "offset": 188428,
+  "final_text": "Kagetake"
+ },
+ {
+  "offset": 188448,
+  "final_text": "Kagekatsu"
+ },
+ {
+  "offset": 188468,
+  "final_text": "Kagekata"
+ },
+ {
+  "offset": 188488,
+  "final_text": "Kageie"
+ },
+ {
+  "offset": 188508,
+  "final_text": "Kageakira"
+ },
+ {
+  "offset": 188528,
+  "final_text": "Kakuken"
+ },
+ {
+  "offset": 188548,
+  "final_text": "Ekei"
+ },
+ {
+  "offset": 188564,
+  "final_text": "Ujiyoshi"
+ },
+ {
+  "offset": 188584,
+  "final_text": "Ujimitsu"
+ },
+ {
+  "offset": 188604,
+  "final_text": "Ujimasa"
+ },
+ {
+  "offset": 188624,
+  "final_text": "Ujifusa"
+ },
+ {
+  "offset": 188644,
+  "final_text": "Ujinori"
+ },
+ {
+  "offset": 188664,
+  "final_text": "Ujinaga"
+ },
+ {
+  "offset": 188684,
+  "final_text": "Ujinao"
+ },
+ {
+  "offset": 188704,
+  "final_text": "Ujiteru"
+ },
+ {
+  "offset": 188724,
+  "final_text": "Ujitada"
+ },
+ {
+  "offset": 188744,
+  "final_text": "Ujitaka"
+ },
+ {
+  "offset": 188764,
+  "final_text": "Ujishige"
+ },
+ {
+  "offset": 188784,
+  "final_text": "Ujisato"
+ },
+ {
+  "offset": 188804,
+  "final_text": "Iyonokami"
+ },
+ {
+  "offset": 188824,
+  "final_text": "Ittetsu"
+ },
+ {
+  "offset": 188844,
+  "final_text": "Iemasa"
+ },
+ {
+  "offset": 188864,
+  "final_text": "Iehisa"
+ },
+ {
+  "offset": 188884,
+  "final_text": "Ietsugu"
+ },
+ {
+  "offset": 188904,
+  "final_text": "Ietada"
+ },
+ {
+  "offset": 188924,
+  "final_text": "Arinaga"
+ },
+ {
+  "offset": 188944,
+  "final_text": "Arinobu"
+ },
+ {
+  "offset": 188964,
+  "final_text": "Kagawa"
+ },
+ {
+  "offset": 188980,
+  "final_text": "Ojima"
+ },
+ {
+  "offset": 188996,
+  "final_text": "Kira"
+ },
+ {
+  "offset": 189012,
+  "final_text": "Kuwana"
+ },
+ {
+  "offset": 189028,
+  "final_text": "Hisatake"
+ },
+ {
+  "offset": 189048,
+  "final_text": "Tani"
+ },
+ {
+  "offset": 189060,
+  "final_text": "Fukudome"
+ },
+ {
+  "offset": 189080,
+  "final_text": "Yoshida"
+ },
+ {
+  "offset": 189096,
+  "final_text": "Kousokabe"
+ },
+ {
+  "offset": 189120,
+  "final_text": "Miura"
+ },
+ {
+  "offset": 189136,
+  "final_text": "Kuno"
+ },
+ {
+  "offset": 189152,
+  "final_text": "Yui"
+ },
+ {
+  "offset": 189168,
+  "final_text": "Udono"
+ },
+ {
+  "offset": 189184,
+  "final_text": "Kanbara"
+ },
+ {
+  "offset": 189204,
+  "final_text": "Ihara"
+ },
+ {
+  "offset": 189220,
+  "final_text": "Asahina"
+ },
+ {
+  "offset": 189240,
+  "final_text": "Sena"
+ },
+ {
+  "offset": 189256,
+  "final_text": "Iio"
+ },
+ {
+  "offset": 189272,
+  "final_text": "Kondou"
+ },
+ {
+  "offset": 189292,
+  "final_text": "Asai"
+ },
+ {
+  "offset": 189300,
+  "final_text": "Kawajiri"
+ },
+ {
+  "offset": 189320,
+  "final_text": "Kawakita"
+ },
+ {
+  "offset": 189340,
+  "final_text": "Mutou"
+ },
+ {
+  "offset": 189356,
+  "final_text": "Jinbo"
+ },
+ {
+  "offset": 189372,
+  "final_text": "Haigou"
+ },
+ {
+  "offset": 189392,
+  "final_text": "Chou"
+ },
+ {
+  "offset": 189404,
+  "final_text": "Yasui"
+ },
+ {
+  "offset": 189420,
+  "final_text": "Horio"
+ },
+ {
+  "offset": 189436,
+  "final_text": "Kuwayama"
+ },
+ {
+  "offset": 189456,
+  "final_text": "Menjou"
+ },
+ {
+  "offset": 189476,
+  "final_text": "Watanabe"
+ },
+ {
+  "offset": 189496,
+  "final_text": "Wakisaka"
+ },
+ {
+  "offset": 189516,
+  "final_text": "Rokkaku"
+ },
+ {
+  "offset": 189536,
+  "final_text": "Rusu"
+ },
+ {
+  "offset": 189552,
+  "final_text": "Yokotani"
+ },
+ {
+  "offset": 189572,
+  "final_text": "Yumoto"
+ },
+ {
+  "offset": 189588,
+  "final_text": "Yuuki"
+ },
+ {
+  "offset": 189604,
+  "final_text": "Yuasa"
+ },
+ {
+  "offset": 189620,
+  "final_text": "Yamamoto"
+ },
+ {
+  "offset": 189640,
+  "final_text": "Yamanouchi"
+ },
+ {
+  "offset": 189660,
+  "final_text": "Yamada"
+ },
+ {
+  "offset": 189676,
+  "final_text": "Yamaji"
+ },
+ {
+  "offset": 189692,
+  "final_text": "Yamazaki"
+ },
+ {
+  "offset": 189704,
+  "final_text": "Yamagami"
+ },
+ {
+  "offset": 189724,
+  "final_text": "Yamagata"
+ },
+ {
+  "offset": 189744,
+  "final_text": "Yasuda"
+ },
+ {
+  "offset": 189760,
+  "final_text": "Yashiro"
+ },
+ {
+  "offset": 189776,
+  "final_text": "Yazawa"
+ },
+ {
+  "offset": 189792,
+  "final_text": "Yagyuu"
+ },
+ {
+  "offset": 189812,
+  "final_text": "Morozumi"
+ },
+ {
+  "offset": 189832,
+  "final_text": "Mogami"
+ },
+ {
+  "offset": 189848,
+  "final_text": "Mouri"
+ },
+ {
+  "offset": 189864,
+  "final_text": "Murakami"
+ },
+ {
+  "offset": 189884,
+  "final_text": "Murai"
+ },
+ {
+  "offset": 189900,
+  "final_text": "Miyoshi"
+ },
+ {
+  "offset": 189916,
+  "final_text": "Miyabe"
+ },
+ {
+  "offset": 189932,
+  "final_text": "Mimaki"
+ },
+ {
+  "offset": 189948,
+  "final_text": "Mibu"
+ },
+ {
+  "offset": 189964,
+  "final_text": "Minagawa"
+ },
+ {
+  "offset": 189984,
+  "final_text": "Mitsui"
+ },
+ {
+  "offset": 190000,
+  "final_text": "Mizoguchi"
+ },
+ {
+  "offset": 190020,
+  "final_text": "Mizuno"
+ },
+ {
+  "offset": 190036,
+  "final_text": "Matoba"
+ },
+ {
+  "offset": 190052,
+  "final_text": "Matsudaira"
+ },
+ {
+  "offset": 190072,
+  "final_text": "Matsuda"
+ },
+ {
+  "offset": 190088,
+  "final_text": "Matsui"
+ },
+ {
+  "offset": 190104,
+  "final_text": "Magara"
+ },
+ {
+  "offset": 190120,
+  "final_text": "Makabe"
+ },
+ {
+  "offset": 190136,
+  "final_text": "Maeba"
+ },
+ {
+  "offset": 190152,
+  "final_text": "Honjou"
+ },
+ {
+  "offset": 190172,
+  "final_text": "Horinouchi"
+ },
+ {
+  "offset": 190192,
+  "final_text": "Hori"
+ },
+ {
+  "offset": 190204,
+  "final_text": "Hosokawa"
+ },
+ {
+  "offset": 190224,
+  "final_text": "Houjou"
+ },
+ {
+  "offset": 190236,
+  "final_text": "Fuwa"
+ },
+ {
+  "offset": 190252,
+  "final_text": "Fuse"
+ },
+ {
+  "offset": 190268,
+  "final_text": "Fukushima"
+ },
+ {
+  "offset": 190288,
+  "final_text": "Fukae"
+ },
+ {
+  "offset": 190304,
+  "final_text": "Hirate"
+ },
+ {
+  "offset": 190320,
+  "final_text": "Hiratsuka"
+ },
+ {
+  "offset": 190340,
+  "final_text": "Hiraiwa"
+ },
+ {
+  "offset": 190360,
+  "final_text": "Hineno"
+ },
+ {
+  "offset": 190376,
+  "final_text": "Hisaya"
+ },
+ {
+  "offset": 190392,
+  "final_text": "Ban"
+ },
+ {
+  "offset": 190404,
+  "final_text": "Hara"
+ },
+ {
+  "offset": 190416,
+  "final_text": "Baba"
+ },
+ {
+  "offset": 190432,
+  "final_text": "Hachisuka"
+ },
+ {
+  "offset": 190452,
+  "final_text": "Hasekura"
+ },
+ {
+  "offset": 190472,
+  "final_text": "Nomi"
+ },
+ {
+  "offset": 190488,
+  "final_text": "Nobesawa"
+ },
+ {
+  "offset": 190508,
+  "final_text": "Noisshiki"
+ },
+ {
+  "offset": 190528,
+  "final_text": "Niwa"
+ },
+ {
+  "offset": 190544,
+  "final_text": "Nishina"
+ },
+ {
+  "offset": 190560,
+  "final_text": "Niiro"
+ },
+ {
+  "offset": 190576,
+  "final_text": "Narita"
+ },
+ {
+  "offset": 190592,
+  "final_text": "Namikawa"
+ },
+ {
+  "offset": 190612,
+  "final_text": "Nabeshima"
+ },
+ {
+  "offset": 190632,
+  "final_text": "Natsume"
+ },
+ {
+  "offset": 190648,
+  "final_text": "Nakamura"
+ },
+ {
+  "offset": 190668,
+  "final_text": "Natsuka"
+ },
+ {
+  "offset": 190684,
+  "final_text": "Nakagawa"
+ },
+ {
+  "offset": 190704,
+  "final_text": "Naitou"
+ },
+ {
+  "offset": 190724,
+  "final_text": "Torii"
+ },
+ {
+  "offset": 190740,
+  "final_text": "Tomita"
+ },
+ {
+  "offset": 190756,
+  "final_text": "Tomizawa"
+ },
+ {
+  "offset": 190776,
+  "final_text": "Toda"
+ },
+ {
+  "offset": 190792,
+  "final_text": "Tokuyama"
+ },
+ {
+  "offset": 190812,
+  "final_text": "Toudou"
+ },
+ {
+  "offset": 190832,
+  "final_text": "Tougou"
+ },
+ {
+  "offset": 190852,
+  "final_text": "Terasawa"
+ },
+ {
+  "offset": 190872,
+  "final_text": "Tsutsui"
+ },
+ {
+  "offset": 190888,
+  "final_text": "Tsuchya"
+ },
+ {
+  "offset": 190904,
+  "final_text": "Tsuchihashi"
+ },
+ {
+  "offset": 190924,
+  "final_text": "Tsuda"
+ },
+ {
+  "offset": 190940,
+  "final_text": "Chiba"
+ },
+ {
+  "offset": 190956,
+  "final_text": "Tanaka"
+ },
+ {
+  "offset": 190972,
+  "final_text": "Tateoka"
+ },
+ {
+  "offset": 190992,
+  "final_text": "Takenaka"
+ },
+ {
+  "offset": 191012,
+  "final_text": "Takigawa"
+ },
+ {
+  "offset": 191032,
+  "final_text": "Takayama"
+ },
+ {
+  "offset": 191052,
+  "final_text": "Takanashi"
+ },
+ {
+  "offset": 191072,
+  "final_text": "Daidouji"
+ },
+ {
+  "offset": 191092,
+  "final_text": "Sogou"
+ },
+ {
+  "offset": 191108,
+  "final_text": "Sengoku"
+ },
+ {
+  "offset": 191128,
+  "final_text": "Seki"
+ },
+ {
+  "offset": 191140,
+  "final_text": "Suwa"
+ },
+ {
+  "offset": 191156,
+  "final_text": "Susukida"
+ },
+ {
+  "offset": 191176,
+  "final_text": "Suzuki"
+ },
+ {
+  "offset": 191192,
+  "final_text": "Toukichirou"
+ },
+ {
+  "offset": 191216,
+  "final_text": "Suibara"
+ },
+ {
+  "offset": 191236,
+  "final_text": "Shinjou"
+ },
+ {
+  "offset": 191256,
+  "final_text": "Shiroishi"
+ },
+ {
+  "offset": 191276,
+  "final_text": "Joujou"
+ },
+ {
+  "offset": 191300,
+  "final_text": "Shimozuma"
+ },
+ {
+  "offset": 191320,
+  "final_text": "Shimo"
+ },
+ {
+  "offset": 191332,
+  "final_text": "Shimura"
+ },
+ {
+  "offset": 191356,
+  "final_text": "Shichri"
+ },
+ {
+  "offset": 191372,
+  "final_text": "Shida"
+ },
+ {
+  "offset": 191388,
+  "final_text": "Sanponji"
+ },
+ {
+  "offset": 191408,
+  "final_text": "Saruwatari"
+ },
+ {
+  "offset": 191428,
+  "final_text": "Satomi"
+ },
+ {
+  "offset": 191444,
+  "final_text": "Sassa"
+ },
+ {
+  "offset": 191460,
+  "final_text": "Satake"
+ },
+ {
+  "offset": 191476,
+  "final_text": "Sakenobe"
+ },
+ {
+  "offset": 191496,
+  "final_text": "Sakuma"
+ },
+ {
+  "offset": 191512,
+  "final_text": "Sakakibara"
+ },
+ {
+  "offset": 191540,
+  "final_text": "Sakai"
+ },
+ {
+  "offset": 191556,
+  "final_text": "Saegusa"
+ },
+ {
+  "offset": 191576,
+  "final_text": "Saitou"
+ },
+ {
+  "offset": 191596,
+  "final_text": "Kobayakawa"
+ },
+ {
+  "offset": 191616,
+  "final_text": "Konishi"
+ },
+ {
+  "offset": 191632,
+  "final_text": "Gotou"
+ },
+ {
+  "offset": 191648,
+  "final_text": "Kodama"
+ },
+ {
+  "offset": 191664,
+  "final_text": "Kouzuki"
+ },
+ {
+  "offset": 191684,
+  "final_text": "Kousaka"
+ },
+ {
+  "offset": 191704,
+  "final_text": "Kuroda"
+ },
+ {
+  "offset": 191720,
+  "final_text": "Kurushima"
+ },
+ {
+  "offset": 191740,
+  "final_text": "Kutsuki"
+ },
+ {
+  "offset": 191756,
+  "final_text": "Kuki"
+ },
+ {
+  "offset": 191772,
+  "final_text": "Kyougoku"
+ },
+ {
+  "offset": 191792,
+  "final_text": "Kimura"
+ },
+ {
+  "offset": 191808,
+  "final_text": "Kinoshita"
+ },
+ {
+  "offset": 191828,
+  "final_text": "Kikkawa"
+ },
+ {
+  "offset": 191848,
+  "final_text": "Kitajou"
+ },
+ {
+  "offset": 191868,
+  "final_text": "Kiso"
+ },
+ {
+  "offset": 191884,
+  "final_text": "Kawada"
+ },
+ {
+  "offset": 191900,
+  "final_text": "Kawai"
+ },
+ {
+  "offset": 191916,
+  "final_text": "Karasawa"
+ },
+ {
+  "offset": 191936,
+  "final_text": "Gamou"
+ },
+ {
+  "offset": 191952,
+  "final_text": "Kamiizumi"
+ },
+ {
+  "offset": 191972,
+  "final_text": "Kabayama"
+ },
+ {
+  "offset": 191992,
+  "final_text": "Kaneko"
+ },
+ {
+  "offset": 192008,
+  "final_text": "Kani"
+ },
+ {
+  "offset": 192024,
+  "final_text": "Kanamori"
+ },
+ {
+  "offset": 192044,
+  "final_text": "Katou"
+ },
+ {
+  "offset": 192060,
+  "final_text": "Katakura"
+ },
+ {
+  "offset": 192080,
+  "final_text": "Katagiri"
+ },
+ {
+  "offset": 192100,
+  "final_text": "Kasuga"
+ },
+ {
+  "offset": 192116,
+  "final_text": "Kasahara"
+ },
+ {
+  "offset": 192136,
+  "final_text": "Kakizaki"
+ },
+ {
+  "offset": 192156,
+  "final_text": "Kaihou"
+ },
+ {
+  "offset": 192176,
+  "final_text": "Oyamada"
+ },
+ {
+  "offset": 192196,
+  "final_text": "Ono"
+ },
+ {
+  "offset": 192212,
+  "final_text": "Oniniwa"
+ },
+ {
+  "offset": 192232,
+  "final_text": "Onikojima"
+ },
+ {
+  "offset": 192252,
+  "final_text": "Ogura"
+ },
+ {
+  "offset": 192268,
+  "final_text": "Okudaira"
+ },
+ {
+  "offset": 192288,
+  "final_text": "Ogawa"
+ },
+ {
+  "offset": 192304,
+  "final_text": "Okabe"
+ },
+ {
+  "offset": 192320,
+  "final_text": "Ogasawara"
+ },
+ {
+  "offset": 192340,
+  "final_text": "Oka"
+ },
+ {
+  "offset": 192352,
+  "final_text": "Oono"
+ },
+ {
+  "offset": 192368,
+  "final_text": "Ootomo"
+ },
+ {
+  "offset": 192388,
+  "final_text": "Ootani"
+ },
+ {
+  "offset": 192408,
+  "final_text": "Ookubo"
+ },
+ {
+  "offset": 192428,
+  "final_text": "Endou"
+ },
+ {
+  "offset": 192448,
+  "final_text": "Ei"
+ },
+ {
+  "offset": 192464,
+  "final_text": "Uwai"
+ },
+ {
+  "offset": 192480,
+  "final_text": "Umezu"
+ },
+ {
+  "offset": 192496,
+  "final_text": "Ujiie"
+ },
+ {
+  "offset": 192516,
+  "final_text": "Usami"
+ },
+ {
+  "offset": 192532,
+  "final_text": "Ukita"
+ },
+ {
+  "offset": 192548,
+  "final_text": "Uozumi"
+ },
+ {
+  "offset": 192568,
+  "final_text": "Ueda"
+ },
+ {
+  "offset": 192584,
+  "final_text": "Innoshima"
+ },
+ {
+  "offset": 192604,
+  "final_text": "Iwanari"
+ },
+ {
+  "offset": 192624,
+  "final_text": "Irobe"
+ },
+ {
+  "offset": 192640,
+  "final_text": "Inoue"
+ },
+ {
+  "offset": 192660,
+  "final_text": "Inaba"
+ },
+ {
+  "offset": 192676,
+  "final_text": "Itou"
+ },
+ {
+  "offset": 192692,
+  "final_text": "Isono"
+ },
+ {
+  "offset": 192708,
+  "final_text": "Ise"
+ },
+ {
+  "offset": 192724,
+  "final_text": "Ijuuin"
+ },
+ {
+  "offset": 192748,
+  "final_text": "Ishikawa"
+ },
+ {
+  "offset": 192768,
+  "final_text": "Ikeda"
+ },
+ {
+  "offset": 192784,
+  "final_text": "Ii"
+ },
+ {
+  "offset": 192800,
+  "final_text": "Andou"
+ },
+ {
+  "offset": 192820,
+  "final_text": "Ankokuji"
+ },
+ {
+  "offset": 192840,
+  "final_text": "Arima"
+ },
+ {
+  "offset": 192856,
+  "final_text": "Araki"
+ },
+ {
+  "offset": 192872,
+  "final_text": "Amakasu"
+ },
+ {
+  "offset": 192892,
+  "final_text": "Anayama"
+ },
+ {
+  "offset": 192912,
+  "final_text": "Atsuji"
+ },
+ {
+  "offset": 192928,
+  "final_text": "Asano"
+ },
+ {
+  "offset": 192944,
+  "final_text": "Asakura"
+ },
+ {
+  "offset": 192964,
+  "final_text": "Akiyama"
+ },
+ {
+  "offset": 192984,
+  "final_text": "Akashi"
+ },
+ {
+  "offset": 193000,
+  "final_text": "Akaza"
+ },
+ {
+  "offset": 193016,
+  "final_text": "Akao"
+ },
+ {
+  "offset": 193032,
+  "final_text": "Aoyama"
+ },
+ {
+  "offset": 193052,
+  "final_text": "Katsuie"
+ },
+ {
+  "offset": 193072,
+  "final_text": "Shibata"
+ },
+ {
+  "offset": 193088,
+  "final_text": "Kojirou"
+ },
+ {
+  "offset": 193108,
+  "final_text": "Sasaki"
+ },
+ {
+  "offset": 193124,
+  "final_text": "Yoshimoto"
+ },
+ {
+  "offset": 193144,
+  "final_text": "Imagawa"
+ },
+ {
+  "offset": 193164,
+  "final_text": "Motochika"
+ },
+ {
+  "offset": 193184,
+  "final_text": "Chousokabe"
+ },
+ {
+  "offset": 193212,
+  "final_text": "Toshiie"
+ },
+ {
+  "offset": 193232,
+  "final_text": "Musashi"
+ },
+ {
+  "offset": 193248,
+  "final_text": "Miyamoto"
+ },
+ {
+  "offset": 193268,
+  "final_text": "Kotarou"
+ },
+ {
+  "offset": 193288,
+  "final_text": "Fuuma"
+ },
+ {
+  "offset": 193304,
+  "final_text": "Nene"
+ },
+ {
+  "offset": 193312,
+  "final_text": "Kanetsugu"
+ },
+ {
+  "offset": 193332,
+  "final_text": "Naoe"
+ },
+ {
+  "offset": 193348,
+  "final_text": "Ginchiyo"
+ },
+ {
+  "offset": 193368,
+  "final_text": "Tachibana"
+ },
+ {
+  "offset": 193388,
+  "final_text": "Yoshihiro"
+ },
+ {
+  "offset": 193408,
+  "final_text": "Shimazu"
+ },
+ {
+  "offset": 193424,
+  "final_text": "Sakon"
+ },
+ {
+  "offset": 193440,
+  "final_text": "Shima"
+ },
+ {
+  "offset": 193452,
+  "final_text": "Nagamasa"
+ },
+ {
+  "offset": 193472,
+  "final_text": "Azai"
+ },
+ {
+  "offset": 193488,
+  "final_text": "Mitsunari"
+ },
+ {
+  "offset": 193508,
+  "final_text": "Ishida"
+ },
+ {
+  "offset": 193524,
+  "final_text": "Ieyasu"
+ },
+ {
+  "offset": 193544,
+  "final_text": "Tokugawa"
+ },
+ {
+  "offset": 193564,
+  "final_text": "Inahime"
+ },
+ {
+  "offset": 193576,
+  "final_text": "Tadakatsu"
+ },
+ {
+  "offset": 193596,
+  "final_text": "Honda"
+ },
+ {
+  "offset": 193612,
+  "final_text": "Hideyoshi"
+ },
+ {
+  "offset": 193632,
+  "final_text": "Hashiba"
+ },
+ {
+  "offset": 193656,
+  "final_text": "Toyotomi"
+ },
+ {
+  "offset": 193680,
+  "final_text": "Ranmaru"
+ },
+ {
+  "offset": 193700,
+  "final_text": "Mori"
+ },
+ {
+  "offset": 193712,
+  "final_text": "Hanzou"
+ },
+ {
+  "offset": 193732,
+  "final_text": "Hattori"
+ },
+ {
+  "offset": 193752,
+  "final_text": "Nouhime"
+ },
+ {
+  "offset": 193764,
+  "final_text": "Masamune"
+ },
+ {
+  "offset": 193784,
+  "final_text": "Date"
+ },
+ {
+  "offset": 193800,
+  "final_text": "Shingen"
+ },
+ {
+  "offset": 193820,
+  "final_text": "Takeda"
+ },
+ {
+  "offset": 193836,
+  "final_text": "Magoichi"
+ },
+ {
+  "offset": 193856,
+  "final_text": "Saika"
+ },
+ {
+  "offset": 193872,
+  "final_text": "Okuni"
+ },
+ {
+  "offset": 193880,
+  "final_text": "Oichi"
+ },
+ {
+  "offset": 193888,
+  "final_text": "Kenshin"
+ },
+ {
+  "offset": 193908,
+  "final_text": "Uesugi"
+ },
+ {
+  "offset": 193928,
+  "final_text": "Mitsuhide"
+ },
+ {
+  "offset": 193948,
+  "final_text": "Akechi"
+ },
+ {
+  "offset": 193964,
+  "final_text": "Nobunaga"
+ },
+ {
+  "offset": 193984,
+  "final_text": "Oda"
+ },
+ {
+  "offset": 194000,
+  "final_text": "Keiji"
+ },
+ {
+  "offset": 194016,
+  "final_text": "Maeda"
+ },
+ {
+  "offset": 194032,
+  "final_text": "Yukimura"
+ },
+ {
+  "offset": 194052,
+  "final_text": "Sanada"
+ }
+]

@@ -1,0 +1,297 @@
+[
+ {
+  "unit_id": "S0039",
+  "category": "event_script",
+  "source_text": "11開錠成功！　開門！"
+ },
+ {
+  "unit_id": "S0040",
+  "category": "event_script",
+  "source_text": "11名刀[02%s]、獲得！"
+ },
+ {
+  "unit_id": "S0041",
+  "category": "event_script",
+  "source_text": "11[02玉%d個]、獲得！"
+ },
+ {
+  "unit_id": "S0042",
+  "category": "event_script",
+  "source_text": "11貴重品[02宝珠]、獲得！"
+ },
+ {
+  "unit_id": "S0043",
+  "category": "event_script",
+  "source_text": "11[02%d両]、獲得！"
+ },
+ {
+  "unit_id": "S0044",
+  "category": "event_script",
+  "source_text": "11貴重品、[02%s]獲得！"
+ },
+ {
+  "unit_id": "S0045",
+  "category": "event_script",
+  "source_text": "11[01%s]、退却！"
+ },
+ {
+  "unit_id": "S0046",
+  "category": "event_script",
+  "source_text": "11[04%s]、退却！"
+ },
+ {
+  "unit_id": "S0047",
+  "category": "event_script",
+  "source_text": "32[01敵]軍本隊、到来！"
+ },
+ {
+  "unit_id": "S0048",
+  "category": "event_script",
+  "source_text": "32[01敵]軍、進軍開始！"
+ },
+ {
+  "unit_id": "S0049",
+  "category": "event_script",
+  "source_text": "00[03味方]軍、進軍開始！"
+ },
+ {
+  "unit_id": "S0050",
+  "category": "event_script",
+  "source_text": "32[04%s]軍団、出現！"
+ },
+ {
+  "unit_id": "S0051",
+  "category": "event_script",
+  "source_text": "32[01%s]軍団、進軍開始！"
+ },
+ {
+  "unit_id": "S0052",
+  "category": "event_script",
+  "source_text": "32[04%s]軍団、進軍開始！"
+ },
+ {
+  "unit_id": "S0053",
+  "category": "event_script",
+  "source_text": "00[01%s]、発見！"
+ },
+ {
+  "unit_id": "S0054",
+  "category": "event_script",
+  "source_text": "00[01輸送]部隊、発見！"
+ },
+ {
+  "unit_id": "S0055",
+  "category": "event_script",
+  "source_text": "00[01輸送]部隊、撃破！"
+ },
+ {
+  "unit_id": "S0056",
+  "category": "event_script",
+  "source_text": "11軍資金[02%d両]、獲得！"
+ },
+ {
+  "unit_id": "S0057",
+  "category": "event_script",
+  "source_text": "00[01隠密頭]、発見！"
+ },
+ {
+  "unit_id": "S0058",
+  "category": "event_script",
+  "source_text": "00[01兵糧庫]、発見！"
+ },
+ {
+  "unit_id": "S0059",
+  "category": "event_script",
+  "source_text": "11[01兵糧庫]、制圧！　[01敵]軍、士気低下！"
+ },
+ {
+  "unit_id": "S0060",
+  "category": "event_script",
+  "source_text": "11[03味方]援軍、到来！"
+ },
+ {
+  "unit_id": "S0061",
+  "category": "event_script",
+  "source_text": "32[01騎馬隊]、出現！"
+ },
+ {
+  "unit_id": "S0062",
+  "category": "event_script",
+  "source_text": "32[01雑賀衆]、出現！"
+ },
+ {
+  "unit_id": "S0063",
+  "category": "event_script",
+  "source_text": "32[01%s]軍団、出現！"
+ },
+ {
+  "unit_id": "S0064",
+  "category": "event_script",
+  "source_text": "00[01%s]、準備完了！　一時撤退！"
+ },
+ {
+  "unit_id": "S0065",
+  "category": "event_script",
+  "source_text": "32[01敵]援軍、到来！"
+ },
+ {
+  "unit_id": "S0066",
+  "category": "event_script",
+  "source_text": "32[01%s]、再出現！"
+ },
+ {
+  "unit_id": "S0067",
+  "category": "event_script",
+  "source_text": "00[04%s]、準備完了！　一時撤退！"
+ },
+ {
+  "unit_id": "S0068",
+  "category": "event_script",
+  "source_text": "00[04敵]援軍、到来！"
+ },
+ {
+  "unit_id": "S0069",
+  "category": "event_script",
+  "source_text": "32[01%s]、奮起！"
+ },
+ {
+  "unit_id": "S0070",
+  "category": "event_script",
+  "source_text": "11[03%s]、天下統一！"
+ },
+ {
+  "unit_id": "S0071",
+  "category": "event_script",
+  "source_text": "00[01前田慶次]、撃破！"
+ },
+ {
+  "unit_id": "S0072",
+  "category": "event_script",
+  "source_text": "00[03%s]、進軍停止！"
+ },
+ {
+  "unit_id": "S0073",
+  "category": "event_script",
+  "source_text": "00[03%s]、進軍再開！"
+ },
+ {
+  "unit_id": "S0074",
+  "category": "event_script",
+  "source_text": "00[02蹴鞠]捜索、成功！"
+ },
+ {
+  "unit_id": "S0075",
+  "category": "event_script",
+  "source_text": "00[02蹴鞠]捜索、失敗！"
+ },
+ {
+  "unit_id": "S0076",
+  "category": "event_script",
+  "source_text": "11[02蹴鞠]、発見！"
+ },
+ {
+  "unit_id": "S0077",
+  "category": "event_script",
+  "source_text": "00[01%s]、士気低下！"
+ },
+ {
+  "unit_id": "S0078",
+  "category": "event_script",
+  "source_text": "11[02一揆]、沈静化！"
+ },
+ {
+  "unit_id": "S0079",
+  "category": "event_script",
+  "source_text": "32[04%s]、奮起！"
+ },
+ {
+  "unit_id": "S0080",
+  "category": "event_script",
+  "source_text": "00[01伏兵]、出現！"
+ },
+ {
+  "unit_id": "S0081",
+  "category": "event_script",
+  "source_text": "00[03%s]、進軍開始！"
+ },
+ {
+  "unit_id": "S0082",
+  "category": "event_script",
+  "source_text": "00鍵がかかっている…何とか開けられそうだな"
+ },
+ {
+  "unit_id": "S0083",
+  "category": "event_script",
+  "source_text": "00無価値"
+ },
+ {
+  "unit_id": "S0084",
+  "category": "event_script",
+  "source_text": "00進軍、開始"
+ },
+ {
+  "unit_id": "S0085",
+  "category": "event_script",
+  "source_text": "00解錠…"
+ },
+ {
+  "unit_id": "S0086",
+  "category": "event_script",
+  "source_text": "00礼…"
+ },
+ {
+  "unit_id": "S0087",
+  "category": "event_script",
+  "source_text": "00遁…"
+ },
+ {
+  "unit_id": "S0088",
+  "category": "event_script",
+  "source_text": "00喝破…"
+ },
+ {
+  "unit_id": "S0089",
+  "category": "event_script",
+  "source_text": "00共闘…"
+ },
+ {
+  "unit_id": "S0090",
+  "category": "event_script",
+  "source_text": "00進軍…"
+ },
+ {
+  "unit_id": "S0091",
+  "category": "event_script",
+  "source_text": "00誅滅…"
+ },
+ {
+  "unit_id": "S0092",
+  "category": "event_script",
+  "source_text": "00決戦…"
+ },
+ {
+  "unit_id": "S0093",
+  "category": "event_script",
+  "source_text": "00看破…見事…"
+ },
+ {
+  "unit_id": "S0094",
+  "category": "event_script",
+  "source_text": "00参上…"
+ },
+ {
+  "unit_id": "S0095",
+  "category": "event_script",
+  "source_text": "00失望…"
+ },
+ {
+  "unit_id": "S0096",
+  "category": "event_script",
+  "source_text": "00伊賀秘術…"
+ },
+ {
+  "unit_id": "S0097",
+  "category": "event_script",
+  "source_text": "00双傑、挟撃…"
+ }
+]

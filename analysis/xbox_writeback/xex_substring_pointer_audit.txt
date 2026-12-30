@@ -1,0 +1,47 @@
+distinct inside targets 23
+container 0x17ef0 (job:v3_rest) final='没有存储设备\n要进行数据的保存、读取\n必须选择存储设备' | inside@0x17f10 delta=0x20 refs=1 secs=['?'] refpos=['0xcd0954']
+    current@inside='ｹ取\n必咤刧皐存л亘較'
+container 0x1dce0 (job:v3_merc_b) final='体力较少时，攻击力\n会上升' | inside@0x1dce5 delta=0x5 refs=1 secs=['?'] refpos=['0xce1730']
+    current@inside='f少藷，攻┏力\n会上⑫'
+container 0x1fcf4 (job:conditions) final='4%s或者%s败退，\n或者%s击破%s' | inside@0x1fd00 delta=0xc refs=1 secs=['.rdata'] refpos=['0x9188']
+    current@inside='ﾞ，\n浩者%s┏破%s'
+container 0x1fe74 (job:conditions) final='3%s败退，\n或者%s抵达%s' | inside@0x1fe90 delta=0x1c refs=2 secs=['.text'] refpos=['0x46a91c', '0x46a9d0']
+    current@inside=''
+container 0x1fe94 (job:conditions) final='2%s以及%s以外的\n[03我方]全武将败退' | inside@0x1fe98 delta=0x4 refs=3 secs=['.text'] refpos=['0x46a4b4', '0x46a8bc', '0x46b3b4']
+    current@inside='ﾈ及%s以外的\n[03我方]全武将俛退'
+container 0x1fe94 (job:conditions) final='2%s以及%s以外的\n[03我方]全武将败退' | inside@0x1fea0 delta=0xc refs=1 secs=['.text'] refpos=['0x46a900']
+    current@inside='O的\n[03我方]全武将俛退'
+container 0x1fe94 (job:conditions) final='2%s以及%s以外的\n[03我方]全武将败退' | inside@0x1fea4 delta=0x10 refs=2 secs=['.text'] refpos=['0x46a8d4', '0x46a924']
+    current@inside='[03我方]全武将俛退'
+container 0x1fe94 (job:conditions) final='2%s以及%s以外的\n[03我方]全武将败退' | inside@0x1fea8 delta=0x14 refs=1 secs=['.text'] refpos=['0x46a07c']
+    current@inside='苺猤全武将俛退'
+container 0x1fe94 (job:conditions) final='2%s以及%s以外的\n[03我方]全武将败退' | inside@0x1feac delta=0x18 refs=1 secs=['.text'] refpos=['0x46a90c']
+    current@inside='全武将俛退'
+container 0x1fe94 (job:conditions) final='2%s以及%s以外的\n[03我方]全武将败退' | inside@0x1feb0 delta=0x1c refs=1 secs=['.text'] refpos=['0x46d2b4']
+    current@inside='将俛退'
+container 0x1fe94 (job:conditions) final='2%s以及%s以外的\n[03我方]全武将败退' | inside@0x1feb8 delta=0x24 refs=3 secs=['.text'] refpos=['0x46a8ec', '0x46d2f0', '0x46d770']
+    current@inside=''
+container 0x1febc (job:conditions) final='1%s以外的[03我方]全武将败退' | inside@0x1fec0 delta=0x4 refs=2 secs=['.text'] refpos=['0x46a018', '0x46bb38']
+    current@inside='ﾈ外的[03我方]全武将俛退'
+container 0x1febc (job:conditions) final='1%s以外的[03我方]全武将败退' | inside@0x1fec4 delta=0x8 refs=1 secs=['.text'] refpos=['0x46a500']
+    current@inside='I[03我方]全武将俛退'
+container 0x1febc (job:conditions) final='1%s以外的[03我方]全武将败退' | inside@0x1fec8 delta=0xc refs=1 secs=['.text'] refpos=['0x46d290']
+    current@inside='我方]全武将俛退'
+container 0x1febc (job:conditions) final='1%s以外的[03我方]全武将败退' | inside@0x1fed0 delta=0x14 refs=2 secs=['.text'] refpos=['0x45aaa8', '0x46d2cc']
+    current@inside='随ｫ俛退'
+container 0x1fedc (job:conditions) final='0[03我方]武将任何一人败退' | inside@0x1fee4 delta=0x8 refs=1 secs=['.text'] refpos=['0x46c914']
+    current@inside=']武将任何一人俛退'
+container 0x1fedc (job:conditions) final='0[03我方]武将任何一人败退' | inside@0x1feec delta=0x10 refs=1 secs=['.text'] refpos=['0x46bac4']
+    current@inside='ｽ一人俛退'
+container 0x1ff2c (job:conditions) final='2%s或者%s败退' | inside@0x1ff38 delta=0xc refs=1 secs=['.text'] refpos=['0x3899b8']
+    current@inside='ﾞ'
+container 0x20bf8 (job:help) final='\ue00d难度选择\u3000\ue000确定\u3000\ue001返回' | inside@0x20c04 delta=0xc refs=4 secs=['.reloc'] refpos=['0x5235e0', '0x5236b0', '0x523a54']
+    current@inside='\ue000瀞定\u3000\ue001返回'
+container 0x21ff8 (job:v3_skill) final='可以雇用随您出征的\n护卫武将。这里类型众多，\n请选择符合喜好的武将。' | inside@0x22000 delta=0x8 refs=1 secs=['?'] refpos=['0xcd0e84']
+    current@inside='随鹸出征的\n裟⑳武将。處里溌型Ё多，\n亰刧皐符合喜好的武将。'
+container 0x291f4 (job:terms_b) final='天命反转' | inside@0x29203 delta=0xf refs=1 secs=['.reloc'] refpos=['0x522ad0']
+    current@inside=''
+container 0x2c800 (auto:generic_names) final='信置' | inside@0x2c801 delta=0x1 refs=1 secs=['.rdata'] refpos=['0x6e2e4']
+    current@inside='M置'
+container 0x40000 (job:v3_sugo_a) final='我的剑，可是天下无双啊…' | inside@0x40010 delta=0x10 refs=1 secs=['.text'] refpos=['0x3d7a2c']
+    current@inside='薯双亥…'

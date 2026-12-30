@@ -1,0 +1,25 @@
+{
+  "checked_rows": 25628,
+  "expected_rows": 25628,
+  "counts": {
+    "unchanged_index_entries": 2769,
+    "font_entry": 1,
+    "captions": 1108,
+    "telops": 17,
+    "dictionary": 708,
+    "tables": 22850,
+    "inline": 945
+  },
+  "failures": 0,
+  "failure_details": [],
+  "index": {
+    "changed_entry_count": 579,
+    "expected_changed_entry_count": 579
+  },
+  "hashes": {
+    "xex": null,
+    "idx": "a368c0ae1069b8621edf66e3e1de3a87f17ddcca479d182fcf1e27f5552c145e",
+    "lnk": "6a338199932a496719b22354e3cf595248f2dee3436ba4600bf62cdc4407cf42",
+    "font": "0c038425061284e59e9a514017e20f0b83fd24fe40f19aaa3ad320d4873ce8cd"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "caption_base_files_rebuilt": 71,
+  "caption_base_rows_nonblank": 775,
+  "caption_base_rows_new": 0,
+  "caption_blank_rows_skipped": 1,
+  "caption_max_time_error": 28,
+  "event_table_extra_rows": 65,
+  "scenario_extra_rows": 199,
+  "sysmes_extra_rows": 0,
+  "pc_scenario_extra_rows": 25,
+  "pc_sysmes_extra_rows": 0,
+  "caption_maps_all_nonblank": true,
+  "caption_pc_extra_rows": 43,
+  "rows_total": 29158,
+  "rows_without_final_text": 100,
+  "plan_status_counts": {
+    "reuse_pc": 16560,
+    "translate": 7521,
+    "reuse_tm_exact": 1566,
+    "keep_original": 3511
+  },
+  "translate_rows_missing_final_text": 100,
+  "supplemental_unique_units": 97,
+  "supplemental_unique_chars": 1358,
+  "supplemental_by_category": {
+    "scenario": 38,
+    "event_script": 59
+  },
+  "scenario_pairs": 341,
+  "pc_unmatched_scenario_rows": 26,
+  "sysmes_aligned": 540,
+  "sysmes_pc_rows": 541,
+  "sysmes_xbox_rows": 645
+}

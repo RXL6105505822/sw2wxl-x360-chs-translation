@@ -1,0 +1,645 @@
+{
+  "title": "Sengoku Musou 2 with Moushouden (Xbox 360 JP) Simplified Chinese Patch",
+  "version": "v3",
+  "files": {
+    "default.xex": {
+      "size": 5595136,
+      "sha256": "54013de4b87a7e3ee4f0eda92b7c25835355694ab1846069b8011bcb6d4a2099"
+    },
+    "data/linkdata/LINKDATA_BNS.IDX": {
+      "size": 53584,
+      "sha256": "a368c0ae1069b8621edf66e3e1de3a87f17ddcca479d182fcf1e27f5552c145e"
+    },
+    "data/linkdata/LINKDATA_BNS.LNK": {
+      "size": 2144147456,
+      "sha256": "6a338199932a496719b22354e3cf595248f2dee3436ba4600bf62cdc4407cf42"
+    }
+  },
+  "master": {
+    "rows": 29158,
+    "active_patch_rows": 25628,
+    "skip_rows": 3530,
+    "status_counts": {
+      "reuse_pc": 16560,
+      "translate": 7521,
+      "reuse_tm_exact": 1566,
+      "keep_original": 3511
+    },
+    "writeback_counts": {
+      "patch": 25628,
+      "skip": 3530
+    },
+    "translation_units": 6686,
+    "post_qa_corrections_applied": 165,
+    "active_unique_nonascii": 2712,
+    "active_kana": [],
+    "active_ascii": [
+      "0",
+      "[",
+      "3",
+      "%",
+      "s",
+      "]",
+      "1",
+      "4",
+      "2",
+      "d",
+      "\n",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "M",
+      "o",
+      "b",
+      "i",
+      "l",
+      "e",
+      "J",
+      "O",
+      "Y",
+      "h",
+      "t",
+      "p",
+      ":",
+      "/",
+      "w",
+      ".",
+      "g",
+      "a",
+      "m",
+      "c",
+      "y",
+      "n",
+      "j",
+      "u",
+      "r",
+      "_",
+      "P",
+      "C",
+      "k",
+      "x",
+      "|",
+      " "
+    ]
+  },
+  "writeback": {
+    "captions": {
+      "rows": 1108,
+      "entries": 92,
+      "prefix_rows": 55,
+      "entries_untouched": 1,
+      "suffix_rows": 2
+    },
+    "telops": {
+      "rows": 17,
+      "prefix_rows": 12,
+      "entries": 13
+    },
+    "dictionary": {
+      "rows": 708,
+      "suffix_rows": 697,
+      "entries": 2
+    },
+    "tables": {
+      "rows": 22850,
+      "tables_rebuilt": 719,
+      "strings_appended": 30254,
+      "appended_bytes": 1827439,
+      "suffix_rows": 9997,
+      "table_entries": 369
+    },
+    "inline": {
+      "rows": 945,
+      "prefix_rows": 940,
+      "suffix_rows": 1,
+      "inline_entries": 102
+    },
+    "suffix_preserved": {},
+    "prefix_preserved": {},
+    "font": {
+      "entry_id": 17,
+      "size": 8388656,
+      "source": "analysis\\xbox_writeback\\final_font\\entry17_font22_cn.bin"
+    },
+    "unmatched_table_rows": [
+      [
+        "X27081",
+        2628,
+        "event_script",
+        78627
+      ],
+      [
+        "X27082",
+        2628,
+        "event_script",
+        78867
+      ],
+      [
+        "X27083",
+        2628,
+        "event_script",
+        79059
+      ],
+      [
+        "X27084",
+        2628,
+        "event_script",
+        79283
+      ],
+      [
+        "X27085",
+        2628,
+        "event_script",
+        79507
+      ],
+      [
+        "X27086",
+        2629,
+        "event_script",
+        85091
+      ],
+      [
+        "X27087",
+        2629,
+        "event_script",
+        85331
+      ],
+      [
+        "X27088",
+        2629,
+        "event_script",
+        85571
+      ],
+      [
+        "X27089",
+        2629,
+        "event_script",
+        85811
+      ],
+      [
+        "X27090",
+        2629,
+        "event_script",
+        86067
+      ],
+      [
+        "X27091",
+        2629,
+        "event_script",
+        86307
+      ],
+      [
+        "X27092",
+        2630,
+        "event_script",
+        49971
+      ],
+      [
+        "X27093",
+        2630,
+        "event_script",
+        50179
+      ],
+      [
+        "X27094",
+        2630,
+        "event_script",
+        50371
+      ],
+      [
+        "X27095",
+        2630,
+        "event_script",
+        50531
+      ],
+      [
+        "X27096",
+        2630,
+        "event_script",
+        50771
+      ],
+      [
+        "X27097",
+        2630,
+        "event_script",
+        50963
+      ],
+      [
+        "X27098",
+        2630,
+        "event_script",
+        51123
+      ],
+      [
+        "X27099",
+        2630,
+        "event_script",
+        51315
+      ],
+      [
+        "X27100",
+        2631,
+        "event_script",
+        45987
+      ],
+      [
+        "X27101",
+        2631,
+        "event_script",
+        46211
+      ],
+      [
+        "X27102",
+        2631,
+        "event_script",
+        46419
+      ],
+      [
+        "X27103",
+        2631,
+        "event_script",
+        46643
+      ],
+      [
+        "X27104",
+        2631,
+        "event_script",
+        46867
+      ],
+      [
+        "X27105",
+        2631,
+        "event_script",
+        47091
+      ],
+      [
+        "X27106",
+        2631,
+        "event_script",
+        47331
+      ],
+      [
+        "X27107",
+        2632,
+        "event_script",
+        66963
+      ],
+      [
+        "X27108",
+        2632,
+        "event_script",
+        67187
+      ],
+      [
+        "X27109",
+        2632,
+        "event_script",
+        67379
+      ],
+      [
+        "X27110",
+        2632,
+        "event_script",
+        67587
+      ],
+      [
+        "X27111",
+        2632,
+        "event_script",
+        67763
+      ],
+      [
+        "X27112",
+        2633,
+        "event_script",
+        38547
+      ],
+      [
+        "X27113",
+        2633,
+        "event_script",
+        38771
+      ],
+      [
+        "X27114",
+        2633,
+        "event_script",
+        38995
+      ],
+      [
+        "X27115",
+        2633,
+        "event_script",
+        39219
+      ],
+      [
+        "X27116",
+        2633,
+        "event_script",
+        39395
+      ],
+      [
+        "X27117",
+        2634,
+        "event_script",
+        69827
+      ],
+      [
+        "X27118",
+        2634,
+        "event_script",
+        70051
+      ],
+      [
+        "X27119",
+        2634,
+        "event_script",
+        70275
+      ],
+      [
+        "X27120",
+        2635,
+        "event_script",
+        62723
+      ],
+      [
+        "X27121",
+        2635,
+        "event_script",
+        62931
+      ],
+      [
+        "X27122",
+        2635,
+        "event_script",
+        63123
+      ],
+      [
+        "X27123",
+        2635,
+        "event_script",
+        63299
+      ],
+      [
+        "X27124",
+        2635,
+        "event_script",
+        63475
+      ],
+      [
+        "X27125",
+        2636,
+        "event_script",
+        55267
+      ],
+      [
+        "X27126",
+        2636,
+        "event_script",
+        55475
+      ],
+      [
+        "X27127",
+        2636,
+        "event_script",
+        55699
+      ],
+      [
+        "X27128",
+        2636,
+        "event_script",
+        55923
+      ],
+      [
+        "X27129",
+        2636,
+        "event_script",
+        56163
+      ],
+      [
+        "X27130",
+        2636,
+        "event_script",
+        56371
+      ]
+    ],
+    "errors": [],
+    "changed_entries": 579,
+    "changed_payload_bytes": 79796177
+  },
+  "font": {
+    "original_codes": 2678,
+    "active_nonascii": 2873,
+    "active_kana": [],
+    "new_chars": 1411,
+    "union_codes": 4089,
+    "capacity": 4232,
+    "spare_cells": 143,
+    "font_size": 8388656,
+    "font_path": "C:/Windows/Fonts/msyhbd.ttc",
+    "cell": 22,
+    "grid": 46,
+    "font_sha256": "0c038425061284e59e9a514017e20f0b83fd24fe40f19aaa3ad320d4873ce8cd",
+    "new_code_table_rva": "0x4d2000",
+    "new_code_table_bytes": 8178,
+    "rendered_yahei_bold": 4044,
+    "fallback_rendered": 0,
+    "preserved_original": 45,
+    "preserved_original_chars": [
+      "Å",
+      "⇒",
+      "⇔",
+      "∀",
+      "∃",
+      "∇",
+      "∋",
+      "∬",
+      "≪",
+      "≫",
+      "⊂",
+      "⊃",
+      "⊆",
+      "⊇",
+      "◯",
+      "♪",
+      "♭",
+      "♯",
+      "㌃",
+      "㌍",
+      "㌘",
+      "㌧",
+      "㌶",
+      "㍍",
+      "㍑",
+      "㍗",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "render_size_distribution": {
+      "22": 4044
+    },
+    "descriptor_after": "82 4d 20 00 00 00 0f f9 00 00 00 00 04 00 04 00 00 16 00 16 00 2e 00 2e 02 00 00 00 00 00 00 00"
+  },
+  "xex": {
+    "source_xex": "sources\\xbox360_jpn_extracted\\game\\default.xex",
+    "out_xex": "analysis\\xbox_writeback\\final_font\\default_cn.xex",
+    "source_size": 5648384,
+    "out_size": 5595136,
+    "out_sha256": "54013de4b87a7e3ee4f0eda92b7c25835355694ab1846069b8011bcb6d4a2099",
+    "verify_passed": true,
+    "basefile_roundtrip": true,
+    "original_base_size": 13697024,
+    "modified_base_size": 13697024,
+    "descriptor": "82 4d 20 00 00 00 0f f9 00 00 00 00 04 00 04 00 00 16 00 16 00 2e 00 2e 02 00 00 00 00 00 00 00"
+  },
+  "v2_baseline": {
+    "path": "dist/xbox360_cn_patch_v2_baseline",
+    "restore_doc": "RESTORE_V2.md",
+    "files": {
+      "default.xex": {
+        "size": 5595136,
+        "sha256": "663de279534d120026c0e45a9d242a92773d1464ec611a16a983bb5b77cad38a"
+      },
+      "data/linkdata/LINKDATA_BNS.IDX": {
+        "size": 53584,
+        "sha256": "a368c0ae1069b8621edf66e3e1de3a87f17ddcca479d182fcf1e27f5552c145e"
+      },
+      "data/linkdata/LINKDATA_BNS.LNK": {
+        "size": 2144147456,
+        "sha256": "8be72e3e49a4b0e510d596dcb8eb935de2af81be196e3d040ecfd3a16ceef1a7"
+      }
+    }
+  },
+  "xex_overlay": {
+    "total_translations": 4308,
+    "job_translations": 3285,
+    "main_names": 32,
+    "auto_stats": {
+      "army_horse": 60,
+      "weapons": 240,
+      "generic_names": 684,
+      "skipped_kana": 0
+    },
+    "source_counts": {
+      "auto:army_horse": 60,
+      "auto:generic_names": 684,
+      "auto:main_names": 32,
+      "auto:manual_extra": 7,
+      "auto:weapons": 240,
+      "job:conditions": 45,
+      "job:geog": 275,
+      "job:help": 100,
+      "job:terms_a": 164,
+      "job:terms_b": 259,
+      "job:titles": 220,
+      "job:ui_system": 103,
+      "job:v3_merc_a": 117,
+      "job:v3_merc_b": 175,
+      "job:v3_merc_c": 160,
+      "job:v3_misc": 11,
+      "job:v3_readings": 949,
+      "job:v3_rest": 38,
+      "job:v3_skill": 122,
+      "job:v3_sugo_a": 202,
+      "job:v3_sugo_b": 190,
+      "job:v3_sugo_c": 133,
+      "job:v3_sugo_missed": 22
+    },
+    "kana_remaining_count": 0,
+    "errors": [],
+    "applied": 4308,
+    "apply_errors": [],
+    "reading_slot_extensions": 183,
+    "reading_padding_bytes_used": 199,
+    "identical_overlaps": [
+      {
+        "first": 122872,
+        "second": 122880,
+        "bytes": 16
+      }
+    ],
+    "overlapping_string_slots": [
+      {
+        "first": 122872,
+        "second": 122880,
+        "overlap_bytes": 16
+      }
+    ],
+    "v3_readings_using_padding": 183
+  },
+  "xex_safety": {
+    "v2_xex_sha256": "663de279534d120026c0e45a9d242a92773d1464ec611a16a983bb5b77cad38a",
+    "v3_xex_sha256": "54013de4b87a7e3ee4f0eda92b7c25835355694ab1846069b8011bcb6d4a2099",
+    "v2_verify_passed": true,
+    "v3_verify_passed": true,
+    "diff_byte_count": 54107,
+    "diff_by_kind": {
+      "string": 45219,
+      "reading_slot": 8540,
+      "code_table": 347,
+      "descriptor": 1
+    },
+    "outside_allowed_count": 0,
+    "pe_header_first_4k_equal": true,
+    "overlay_string_slots": 4308,
+    "overlay_string_bytes": 77853,
+    "reading_slots": 949,
+    "reading_extensions": 183,
+    "reading_padding_bytes_used": 199,
+    "reading_problems": []
+  },
+  "verification": {
+    "checked_rows": 25628,
+    "expected_rows": 25628,
+    "failures": 0,
+    "counts": {
+      "unchanged_index_entries": 2769,
+      "font_entry": 1,
+      "captions": 1108,
+      "telops": 17,
+      "dictionary": 708,
+      "tables": 22850,
+      "inline": 945
+    },
+    "index": {
+      "changed_entry_count": 579,
+      "expected_changed_entry_count": 579
+    },
+    "hashes": {
+      "xex": null,
+      "idx": "a368c0ae1069b8621edf66e3e1de3a87f17ddcca479d182fcf1e27f5552c145e",
+      "lnk": "6a338199932a496719b22354e3cf595248f2dee3436ba4600bf62cdc4407cf42",
+      "font": "0c038425061284e59e9a514017e20f0b83fd24fe40f19aaa3ad320d4873ce8cd"
+    }
+  },
+  "post_qa_correction_rows": 165,
+  "post_qa_correction_files": [
+    "final_corrections_dict.csv",
+    "final_corrections_event_a.csv",
+    "final_corrections_event_b.csv",
+    "final_corrections_rows_a.csv",
+    "final_corrections_rows_b.csv",
+    "final_corrections_sysmes.csv",
+    "final_corrections_sysmes_a.csv",
+    "final_corrections_sysmes_b.csv"
+  ]
+}

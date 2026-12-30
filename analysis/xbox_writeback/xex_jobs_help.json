@@ -1,0 +1,602 @@
+[
+ {
+  "offset": 131204,
+  "bytes": 44,
+  "text": "選択　ストレージ機器変更　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131252,
+  "bytes": 50,
+  "text": "能力初期化　選択　技能詳細　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131304,
+  "bytes": 26,
+  "text": "選択　能力説明　決定",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131332,
+  "bytes": 18,
+  "text": "項目選択　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131352,
+  "bytes": 38,
+  "text": "武将選択　戻る　技能詳細　決定",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131392,
+  "bytes": 28,
+  "text": "視点移動　選択　決定",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131424,
+  "bytes": 42,
+  "text": "選択　能力説明　外す　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131468,
+  "bytes": 34,
+  "text": "選択　能力説明　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131504,
+  "bytes": 14,
+  "text": "選択　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131520,
+  "bytes": 34,
+  "text": "選択　秘技一覧　購入　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131556,
+  "bytes": 34,
+  "text": "選択　秘技一覧　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131592,
+  "bytes": 34,
+  "text": "技能選択　外す　装備　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131628,
+  "bytes": 14,
+  "text": "次へ　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131644,
+  "bytes": 30,
+  "text": "選択　変更　演奏　中止",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131676,
+  "bytes": 22,
+  "text": "選択　変更　中止",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131700,
+  "bytes": 22,
+  "text": "選択　決定　中止",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131724,
+  "bytes": 18,
+  "text": "前の項目　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131744,
+  "bytes": 46,
+  "text": "前の項目　次の項目　史料切り替え　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131792,
+  "bytes": 34,
+  "text": "次の項目　史料切り替え　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131828,
+  "bytes": 30,
+  "text": "前の項目　次の項目　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131860,
+  "bytes": 18,
+  "text": "次の項目　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131880,
+  "bytes": 34,
+  "text": "前の項目　史料切り替え　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131916,
+  "bytes": 46,
+  "text": "前の項目　史料切り替え　関連項目　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131964,
+  "bytes": 30,
+  "text": "ステージ選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131996,
+  "bytes": 18,
+  "text": "インストール中止",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132016,
+  "bytes": 30,
+  "text": "前の項目　関連項目　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132048,
+  "bytes": 58,
+  "text": "前の項目　次の項目　史料切り替え　関連項目　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132108,
+  "bytes": 46,
+  "text": "次の項目　史料切り替え　関連項目　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132156,
+  "bytes": 42,
+  "text": "前の項目　次の項目　関連項目　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132200,
+  "bytes": 30,
+  "text": "次の項目　関連項目　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132232,
+  "bytes": 18,
+  "text": "関連項目　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132252,
+  "bytes": 26,
+  "text": "詳細選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132280,
+  "bytes": 26,
+  "text": "項目選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132308,
+  "bytes": 18,
+  "text": "軍馬選択　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132328,
+  "bytes": 22,
+  "text": "護衛武将選択　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132352,
+  "bytes": 22,
+  "text": "ムービー選択　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132376,
+  "bytes": 18,
+  "text": "武将選択　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132396,
+  "bytes": 38,
+  "text": "武将選択　戻る　秘技詳細　決定",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132436,
+  "bytes": 42,
+  "text": "武将選択　秘技詳細　技能詳細　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132480,
+  "bytes": 18,
+  "text": "武器選択　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132500,
+  "bytes": 26,
+  "text": "武将選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132528,
+  "bytes": 42,
+  "text": "カーソル移動　文字変更　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132572,
+  "bytes": 14,
+  "text": "選択　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132588,
+  "bytes": 34,
+  "text": "キャラクター選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132624,
+  "bytes": 38,
+  "text": "項目選択　詳細選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132664,
+  "bytes": 56,
+  "text": "キャラクター選択　コントローラー設定　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132724,
+  "bytes": 22,
+  "text": "選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132748,
+  "bytes": 38,
+  "text": "能力初期化　選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132788,
+  "bytes": 50,
+  "text": "能力初期化　選択　秘技詳細　戻る　決定",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132840,
+  "bytes": 30,
+  "text": "能力初期化　選択　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132872,
+  "bytes": 60,
+  "text": "能力初期化　選択　アクション詳細　技能一覧　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132936,
+  "bytes": 30,
+  "text": "選択　変更　演奏　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132968,
+  "bytes": 22,
+  "text": "選択　変更　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 132992,
+  "bytes": 42,
+  "text": "初期設定に戻す　選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133036,
+  "bytes": 34,
+  "text": "初期設定に戻す　調整　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133072,
+  "bytes": 22,
+  "text": "選択　変更　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133096,
+  "bytes": 18,
+  "text": "依頼選択　決定",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133116,
+  "bytes": 30,
+  "text": "依頼選択　よろず屋　決定",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133148,
+  "bytes": 26,
+  "text": "階層選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133176,
+  "bytes": 30,
+  "text": "シナリオ選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133208,
+  "bytes": 42,
+  "text": "ステージ選択　よろず屋　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133252,
+  "bytes": 6,
+  "text": "確認",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133260,
+  "bytes": 14,
+  "text": "選択　破棄",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133276,
+  "bytes": 14,
+  "text": "選択　決定",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133292,
+  "bytes": 6,
+  "text": "次へ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133300,
+  "bytes": 18,
+  "text": "履歴選択　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133320,
+  "bytes": 26,
+  "text": "情報選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133348,
+  "bytes": 18,
+  "text": "技能選択　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133368,
+  "bytes": 18,
+  "text": "技能一覧　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133388,
+  "bytes": 24,
+  "text": "アクション詳細　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133416,
+  "bytes": 18,
+  "text": "操作方法　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133436,
+  "bytes": 30,
+  "text": "軍勢選択　武将選択　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133468,
+  "bytes": 20,
+  "text": "視点移動　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133492,
+  "bytes": 26,
+  "text": "軍馬選択　外す　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133520,
+  "bytes": 26,
+  "text": "軍馬選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133548,
+  "bytes": 30,
+  "text": "護衛武将選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133580,
+  "bytes": 30,
+  "text": "護衛武将選択　外す　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133612,
+  "bytes": 26,
+  "text": "技能選択　装備　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133640,
+  "bytes": 26,
+  "text": "技能選択　外す　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133668,
+  "bytes": 20,
+  "text": "技能選択　戻る　",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133692,
+  "bytes": 36,
+  "text": "武器選択　ソート　装備　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133732,
+  "bytes": 36,
+  "text": "視点移動　選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133772,
+  "bytes": 22,
+  "text": "選択　雇用　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133796,
+  "bytes": 38,
+  "text": "選択　護衛武将一覧　雇用　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133836,
+  "bytes": 22,
+  "text": "選択　解任　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133860,
+  "bytes": 22,
+  "text": "選択　購入　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133884,
+  "bytes": 34,
+  "text": "選択　軍馬一覧　購入　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133920,
+  "bytes": 26,
+  "text": "選択　武器鍛工　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133948,
+  "bytes": 14,
+  "text": "選択　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 133964,
+  "bytes": 34,
+  "text": "選択　技能一覧　購入　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 134000,
+  "bytes": 34,
+  "text": "選択　技能一覧　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 134036,
+  "bytes": 22,
+  "text": "選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 134060,
+  "bytes": 30,
+  "text": "シナリオ選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 134092,
+  "bytes": 42,
+  "text": "シナリオ選択　よろず屋　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 134136,
+  "bytes": 28,
+  "text": "難易度選択　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 134168,
+  "bytes": 46,
+  "text": "キャラクター選択　武将情報　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 134216,
+  "bytes": 65,
+  "text": "キャラクター選択　モデル切替 アクション紹介　決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 134284,
+  "bytes": 14,
+  "text": "決定　戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 134300,
+  "bytes": 6,
+  "text": "戻る",
+  "direct_ptr": true
+ },
+ {
+  "offset": 134308,
+  "bytes": 6,
+  "text": "決定",
+  "direct_ptr": true
+ }
+]

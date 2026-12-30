@@ -1,0 +1,106 @@
+{
+ "batches": [
+  {
+   "batch": "batch_01.json",
+   "units": 137,
+   "chars": 14961
+  },
+  {
+   "batch": "batch_02.json",
+   "units": 141,
+   "chars": 14938
+  },
+  {
+   "batch": "batch_03.json",
+   "units": 142,
+   "chars": 14897
+  },
+  {
+   "batch": "batch_04.json",
+   "units": 135,
+   "chars": 14790
+  },
+  {
+   "batch": "batch_05.json",
+   "units": 131,
+   "chars": 14962
+  },
+  {
+   "batch": "batch_06.json",
+   "units": 400,
+   "chars": 10526
+  },
+  {
+   "batch": "batch_07.json",
+   "units": 400,
+   "chars": 8055
+  },
+  {
+   "batch": "batch_08.json",
+   "units": 400,
+   "chars": 8059
+  },
+  {
+   "batch": "batch_09.json",
+   "units": 400,
+   "chars": 6002
+  },
+  {
+   "batch": "batch_10.json",
+   "units": 400,
+   "chars": 7245
+  },
+  {
+   "batch": "batch_11.json",
+   "units": 400,
+   "chars": 7958
+  },
+  {
+   "batch": "batch_12.json",
+   "units": 400,
+   "chars": 7977
+  },
+  {
+   "batch": "batch_13.json",
+   "units": 400,
+   "chars": 8020
+  },
+  {
+   "batch": "batch_14.json",
+   "units": 400,
+   "chars": 8375
+  },
+  {
+   "batch": "batch_15.json",
+   "units": 400,
+   "chars": 8171
+  },
+  {
+   "batch": "batch_16.json",
+   "units": 400,
+   "chars": 8106
+  },
+  {
+   "batch": "batch_17.json",
+   "units": 400,
+   "chars": 7854
+  },
+  {
+   "batch": "batch_18.json",
+   "units": 400,
+   "chars": 8000
+  },
+  {
+   "batch": "batch_19.json",
+   "units": 400,
+   "chars": 6329
+  },
+  {
+   "batch": "batch_20.json",
+   "units": 303,
+   "chars": 3739
+  }
+ ],
+ "units": 6589,
+ "chars": 188964
+}

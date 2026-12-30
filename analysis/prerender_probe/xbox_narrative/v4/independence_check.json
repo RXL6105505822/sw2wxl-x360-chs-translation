@@ -1,0 +1,130 @@
+{
+ "v3_full_game": {
+  "dirs": 7,
+  "files": 117,
+  "bytes": 6492652122,
+  "reparse": [],
+  "nlink_hist": {
+   "1": 117
+  }
+ },
+ "v4_full_game": {
+  "dirs": 7,
+  "files": 117,
+  "bytes": 7919356560,
+  "reparse": [],
+  "nlink_hist": {
+   "1": 117
+  }
+ },
+ "build_final_stage_game": {
+  "dirs": 6,
+  "files": 112,
+  "bytes": 7919301944,
+  "reparse": [],
+  "nlink_hist": {
+   "1": 2,
+   "4": 1,
+   "5": 109
+  }
+ },
+ "dist_patch": {
+  "dirs": 4,
+  "files": 31,
+  "bytes": 3609668799,
+  "reparse": [],
+  "nlink_hist": {
+   "1": 31
+  }
+ },
+ "dist_v2_baseline": {
+  "dirs": 4,
+  "files": 16,
+  "bytes": 2160623450,
+  "reparse": [],
+  "nlink_hist": {
+   "1": 16
+  }
+ },
+ "sources_xbox_game": {
+  "dirs": 6,
+  "files": 112,
+  "bytes": 6412188984,
+  "reparse": [],
+  "nlink_hist": {
+   "1": 3,
+   "5": 109
+  }
+ },
+ "exp_v4_game": {
+  "dirs": 6,
+  "files": 112,
+  "bytes": 7919301944,
+  "reparse": [],
+  "nlink_hist": {
+   "1": 2,
+   "4": 1,
+   "5": 109
+  }
+ },
+ "exp_batch_game": {
+  "dirs": 6,
+  "files": 112,
+  "bytes": 7627355448,
+  "reparse": [],
+  "nlink_hist": {
+   "1": 2,
+   "4": 1,
+   "5": 109
+  }
+ },
+ "exp_probe_game": {
+  "dirs": 6,
+  "files": 112,
+  "bytes": 6500631864,
+  "reparse": [],
+  "nlink_hist": {
+   "1": 2,
+   "4": 1,
+   "5": 109
+  }
+ },
+ "cross_tree_shared": {
+  "v3_full_game <-> v4_full_game": 0,
+  "v3_full_game <-> build_final_stage_game": 0,
+  "v3_full_game <-> dist_patch": 0,
+  "v3_full_game <-> dist_v2_baseline": 0,
+  "v3_full_game <-> sources_xbox_game": 0,
+  "v3_full_game <-> exp_v4_game": 0,
+  "v3_full_game <-> exp_batch_game": 0,
+  "v3_full_game <-> exp_probe_game": 0,
+  "v4_full_game <-> build_final_stage_game": 0,
+  "v4_full_game <-> dist_patch": 0,
+  "v4_full_game <-> dist_v2_baseline": 0,
+  "v4_full_game <-> sources_xbox_game": 0,
+  "v4_full_game <-> exp_v4_game": 0,
+  "v4_full_game <-> exp_batch_game": 0,
+  "v4_full_game <-> exp_probe_game": 0,
+  "build_final_stage_game <-> dist_patch": 0,
+  "build_final_stage_game <-> dist_v2_baseline": 0,
+  "build_final_stage_game <-> sources_xbox_game": 109,
+  "build_final_stage_game <-> exp_v4_game": 110,
+  "build_final_stage_game <-> exp_batch_game": 110,
+  "build_final_stage_game <-> exp_probe_game": 110,
+  "dist_patch <-> dist_v2_baseline": 0,
+  "dist_patch <-> sources_xbox_game": 0,
+  "dist_patch <-> exp_v4_game": 0,
+  "dist_patch <-> exp_batch_game": 0,
+  "dist_patch <-> exp_probe_game": 0,
+  "dist_v2_baseline <-> sources_xbox_game": 0,
+  "dist_v2_baseline <-> exp_v4_game": 0,
+  "dist_v2_baseline <-> exp_batch_game": 0,
+  "dist_v2_baseline <-> exp_probe_game": 0,
+  "sources_xbox_game <-> exp_v4_game": 109,
+  "sources_xbox_game <-> exp_batch_game": 109,
+  "sources_xbox_game <-> exp_probe_game": 109,
+  "exp_v4_game <-> exp_batch_game": 110,
+  "exp_v4_game <-> exp_probe_game": 110,
+  "exp_batch_game <-> exp_probe_game": 110
+ }
+}

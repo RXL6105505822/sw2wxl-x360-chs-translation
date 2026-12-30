@@ -1,0 +1,2002 @@
+[
+ {
+  "unit_id": "T01487",
+  "category": "event_script",
+  "source_text": "00今日の相手も弱すぎだね　ま、次に期待しますかい"
+ },
+ {
+  "unit_id": "T01488",
+  "category": "event_script",
+  "source_text": "00なかなかやるじゃないですか…面白いね"
+ },
+ {
+  "unit_id": "T01489",
+  "category": "event_script",
+  "source_text": "00明らかに怪しい奴がいるね…捕まえとくか"
+ },
+ {
+  "unit_id": "T01490",
+  "category": "event_script",
+  "source_text": "00ご苦労さん　密書配達の礼を受け取ってくれ"
+ },
+ {
+  "unit_id": "T01491",
+  "category": "event_script",
+  "source_text": "00あんたの力、見せてもらいましょうかい"
+ },
+ {
+  "unit_id": "T01492",
+  "category": "event_script",
+  "source_text": "00義に殉じる…ってのも、悪くありませんかね"
+ },
+ {
+  "unit_id": "T01493",
+  "category": "event_script",
+  "source_text": "00じゃ、ここは腕っぷしの勝負といきますか"
+ },
+ {
+  "unit_id": "T01494",
+  "category": "event_script",
+  "source_text": "00冴えた軍略で助けに来ましたよ"
+ },
+ {
+  "unit_id": "T01495",
+  "category": "event_script",
+  "source_text": "00残念な結果に終わっちまいましたねえ"
+ },
+ {
+  "unit_id": "T01496",
+  "category": "event_script",
+  "source_text": "00こいつをどうぞ　ま、俺の気持ちです"
+ },
+ {
+  "unit_id": "T01497",
+  "category": "event_script",
+  "source_text": "00俺の軍略が冴えてるとこ、見てもらいましょうか"
+ },
+ {
+  "unit_id": "T01498",
+  "category": "event_script",
+  "source_text": "00やるね　ふ、こりゃ遠慮する必要はなさそうだ"
+ },
+ {
+  "unit_id": "T01499",
+  "category": "event_script",
+  "source_text": "00これで俺の軍略も無用の世だ…楽できそうだね"
+ },
+ {
+  "unit_id": "T01500",
+  "category": "event_script",
+  "source_text": "00あんたの武、天下の隅々まで轟き渡ってますぜ"
+ },
+ {
+  "unit_id": "T01501",
+  "category": "event_script",
+  "source_text": "00ま、やられて黙って引き下がるのも、何なんでねえ"
+ },
+ {
+  "unit_id": "T01502",
+  "category": "event_script",
+  "source_text": "00俺らに勝てますかね…ま、いいとこ見せてください"
+ },
+ {
+  "unit_id": "T01503",
+  "category": "event_script",
+  "source_text": "00まずは礼よ　受け取ってくれ"
+ },
+ {
+  "unit_id": "T01504",
+  "category": "event_script",
+  "source_text": "00ここが退き際か"
+ },
+ {
+  "unit_id": "T01505",
+  "category": "event_script",
+  "source_text": "00どうだ、ともに敵を討たぬか"
+ },
+ {
+  "unit_id": "T01506",
+  "category": "event_script",
+  "source_text": "00進軍だ　進めえ！"
+ },
+ {
+  "unit_id": "T01507",
+  "category": "event_script",
+  "source_text": "00現れるのを待っていた　鬼島津が相手になろう"
+ },
+ {
+  "unit_id": "T01508",
+  "category": "event_script",
+  "source_text": "00鬼が抜かせぬよ"
+ },
+ {
+  "unit_id": "T01509",
+  "category": "event_script",
+  "source_text": "00さてさて、懐かしい顔にでくわしたものよ"
+ },
+ {
+  "unit_id": "T01510",
+  "category": "event_script",
+  "source_text": "00この情勢…　げに乱世とは面白きものよ"
+ },
+ {
+  "unit_id": "T01511",
+  "category": "event_script",
+  "source_text": "00さて、天下を取りに参ろうか"
+ },
+ {
+  "unit_id": "T01512",
+  "category": "event_script",
+  "source_text": "00我らの力を見せ付けてやるか"
+ },
+ {
+  "unit_id": "T01513",
+  "category": "event_script",
+  "source_text": "00手強い敵ほど、戦は面白いというもの"
+ },
+ {
+  "unit_id": "T01514",
+  "category": "event_script",
+  "source_text": "00わしは影よ　だまされたようじゃな"
+ },
+ {
+  "unit_id": "T01515",
+  "category": "event_script",
+  "source_text": "00よくぞ見破った　まずは褒めおこう"
+ },
+ {
+  "unit_id": "T01516",
+  "category": "event_script",
+  "source_text": "00民をいじめる鬼を、鬼島津が退治に参ったぞ"
+ },
+ {
+  "unit_id": "T01517",
+  "category": "event_script",
+  "source_text": "00不埒者めが…チェストオオオオ！"
+ },
+ {
+  "unit_id": "T01518",
+  "category": "event_script",
+  "source_text": "00間者か？　敵地を通り抜けようとは、いい度胸よ"
+ },
+ {
+  "unit_id": "T01519",
+  "category": "event_script",
+  "source_text": "00単騎、敵中央を突破する…覚悟はよいか？"
+ },
+ {
+  "unit_id": "T01520",
+  "category": "event_script",
+  "source_text": "00ふふ、やるではないか　どんどんいくぞ"
+ },
+ {
+  "unit_id": "T01521",
+  "category": "event_script",
+  "source_text": "00圧倒的劣勢を覆すは戦の醍醐味　まずは満足…"
+ },
+ {
+  "unit_id": "T01522",
+  "category": "event_script",
+  "source_text": "00鬼島津が戦ぶり、とくと味わうがよい"
+ },
+ {
+  "unit_id": "T01523",
+  "category": "event_script",
+  "source_text": "00骨のある武士に出会えたわ　まずは満足"
+ },
+ {
+  "unit_id": "T01524",
+  "category": "event_script",
+  "source_text": "00密書か…よく届けてくれた　褒美をやろう"
+ },
+ {
+  "unit_id": "T01525",
+  "category": "event_script",
+  "source_text": "00厄介な奴がおるわ…　かの者を討ち取れい！"
+ },
+ {
+  "unit_id": "T01526",
+  "category": "event_script",
+  "source_text": "00天下を賭けた大戦、黙って見ているなどできぬわ"
+ },
+ {
+  "unit_id": "T01527",
+  "category": "event_script",
+  "source_text": "00わしは鬼よ　見事、退治してみせい"
+ },
+ {
+  "unit_id": "T01528",
+  "category": "event_script",
+  "source_text": "00お主とやりおうて、せめて戦に興を添えようか"
+ },
+ {
+  "unit_id": "T01529",
+  "category": "event_script",
+  "source_text": "00鬼島津、援軍に推参"
+ },
+ {
+  "unit_id": "T01530",
+  "category": "event_script",
+  "source_text": "00さてさて、笑止なことよ…"
+ },
+ {
+  "unit_id": "T01531",
+  "category": "event_script",
+  "source_text": "00まずは見事　これをやろうぞ"
+ },
+ {
+  "unit_id": "T01532",
+  "category": "event_script",
+  "source_text": "00さて、この計、通るかな？"
+ },
+ {
+  "unit_id": "T01533",
+  "category": "event_script",
+  "source_text": "00まごう事なき難敵よ…　悦びに体が震えてきおるわ"
+ },
+ {
+  "unit_id": "T01534",
+  "category": "event_script",
+  "source_text": "00戦屋が泰平の世の主となるか…面白きことよ"
+ },
+ {
+  "unit_id": "T01535",
+  "category": "event_script",
+  "source_text": "00問題はわしが泰平の世に安穏とできるか、じゃな"
+ },
+ {
+  "unit_id": "T01536",
+  "category": "event_script",
+  "source_text": "00やれやれ、手強い敵はあらかた討ち尽くしたか"
+ },
+ {
+  "unit_id": "T01537",
+  "category": "event_script",
+  "source_text": "00難敵に当たるも戦の愉しみ…わしと戦ってくれぬか"
+ },
+ {
+  "unit_id": "T01538",
+  "category": "event_script",
+  "source_text": "00これでは満足できぬな…"
+ },
+ {
+  "unit_id": "T01539",
+  "category": "event_script",
+  "source_text": "00ふふ、まずは参れ…不利な戦も愉しきものぞ？"
+ },
+ {
+  "unit_id": "T01540",
+  "category": "event_script",
+  "source_text": "00ここは退かせてもらう"
+ },
+ {
+  "unit_id": "T01541",
+  "category": "event_script",
+  "source_text": "00計略など効かぬ　立花をなめるな！"
+ },
+ {
+  "unit_id": "T01542",
+  "category": "event_script",
+  "source_text": "00待て！"
+ },
+ {
+  "unit_id": "T01543",
+  "category": "event_script",
+  "source_text": "00いかに立花とて無敵ではない　合力を頼む"
+ },
+ {
+  "unit_id": "T01544",
+  "category": "event_script",
+  "source_text": "00立花は強い　討たれるとも恥じることはない"
+ },
+ {
+  "unit_id": "T01545",
+  "category": "event_script",
+  "source_text": "00甘い！　これ以上は進ませぬ！"
+ },
+ {
+  "unit_id": "T01546",
+  "category": "event_script",
+  "source_text": "00戦場でまみえたからには、覚悟はよいな？"
+ },
+ {
+  "unit_id": "T01547",
+  "category": "event_script",
+  "source_text": "00これが最後だ！　我らに誇り高き勝利を！"
+ },
+ {
+  "unit_id": "T01548",
+  "category": "event_script",
+  "source_text": "00極めるべきは眼前にある武の頂のみ…ゆくぞ！"
+ },
+ {
+  "unit_id": "T01549",
+  "category": "event_script",
+  "source_text": "00か弱き民を虐げる外道、立花が許さん！"
+ },
+ {
+  "unit_id": "T01550",
+  "category": "event_script",
+  "source_text": "00悪公家への賄賂を守ることを、立花はゲスとする！"
+ },
+ {
+  "unit_id": "T01551",
+  "category": "event_script",
+  "source_text": "00面妖な奴…　討ち取れ！"
+ },
+ {
+  "unit_id": "T01552",
+  "category": "event_script",
+  "source_text": "00来い、そして示せ、立花についてくる力があると！"
+ },
+ {
+  "unit_id": "T01553",
+  "category": "event_script",
+  "source_text": "00ついてきておるようだな　いいぞ"
+ },
+ {
+  "unit_id": "T01554",
+  "category": "event_script",
+  "source_text": "00ふっ、やるな　だが、このまま終わっては興が薄い"
+ },
+ {
+  "unit_id": "T01555",
+  "category": "event_script",
+  "source_text": "00戦屋に負けていようか！　立花も参る！"
+ },
+ {
+  "unit_id": "T01556",
+  "category": "event_script",
+  "source_text": "00立花も貴様と戦えて、戦屋に負けず満足だぞ！"
+ },
+ {
+  "unit_id": "T01557",
+  "category": "event_script",
+  "source_text": "00武士の誇りをこの戦場に示す！　立花に続け！"
+ },
+ {
+  "unit_id": "T01558",
+  "category": "event_script",
+  "source_text": "00貴様がどれほどの器か、見せてもらう"
+ },
+ {
+  "unit_id": "T01559",
+  "category": "event_script",
+  "source_text": "00貴様らの天下など、立花の誇りにかけて許さぬ！"
+ },
+ {
+  "unit_id": "T01560",
+  "category": "event_script",
+  "source_text": "00貴様は強いようだ　しかし、立花も強い！"
+ },
+ {
+  "unit_id": "T01561",
+  "category": "event_script",
+  "source_text": "00そうだな、少し貴様を鍛えてやろう　来るがいい"
+ },
+ {
+  "unit_id": "T01562",
+  "category": "event_script",
+  "source_text": "00立花が援軍に来たぞ…完全なる勝利を！"
+ },
+ {
+  "unit_id": "T01563",
+  "category": "event_script",
+  "source_text": "00貴様は失敗者だ　その事実を受け止めよ"
+ },
+ {
+  "unit_id": "T01564",
+  "category": "event_script",
+  "source_text": "00見事だ　これをやろう"
+ },
+ {
+  "unit_id": "T01565",
+  "category": "event_script",
+  "source_text": "00策を仕掛けよう"
+ },
+ {
+  "unit_id": "T01566",
+  "category": "event_script",
+  "source_text": "00立花家当主として、負けるわけには…いかない！"
+ },
+ {
+  "unit_id": "T01567",
+  "category": "event_script",
+  "source_text": "00乱世が果てたか　明日よりは泰平を戦い抜かねばな"
+ },
+ {
+  "unit_id": "T01568",
+  "category": "event_script",
+  "source_text": "00いいな…　何かを極めた者の瞳はよいものだ"
+ },
+ {
+  "unit_id": "T01569",
+  "category": "event_script",
+  "source_text": "00貴様の腕に興味が湧いた…立花と立ち合え！"
+ },
+ {
+  "unit_id": "T01570",
+  "category": "event_script",
+  "source_text": "00無念だろうが、立花についてこれずとも気に病むな"
+ },
+ {
+  "unit_id": "T01571",
+  "category": "event_script",
+  "source_text": "00貴様が数の上で劣ろうと立花に容赦はない…覚悟！"
+ },
+ {
+  "unit_id": "T01572",
+  "category": "event_script",
+  "source_text": "00感謝している　私の義の証を受け取ってくれ"
+ },
+ {
+  "unit_id": "T01573",
+  "category": "event_script",
+  "source_text": "00く…撤退する！　不甲斐ない私を許してくれ！"
+ },
+ {
+  "unit_id": "T01574",
+  "category": "event_script",
+  "source_text": "00無駄だ！　私は謙信公軍略を継いでいるのだからな"
+ },
+ {
+  "unit_id": "T01575",
+  "category": "event_script",
+  "source_text": "00おお！　そなたを義士と見込んで頼みがある！"
+ },
+ {
+  "unit_id": "T01576",
+  "category": "event_script",
+  "source_text": "00私とともに、不義の輩を討ってくれないか？"
+ },
+ {
+  "unit_id": "T01577",
+  "category": "event_script",
+  "source_text": "00愛する兵士諸君！　進軍を開始してくれ！"
+ },
+ {
+  "unit_id": "T01578",
+  "category": "event_script",
+  "source_text": "00義と愛を欠いた者に、負けるわけにはいかぬ！"
+ },
+ {
+  "unit_id": "T01579",
+  "category": "event_script",
+  "source_text": "00ふっ、いたずら者め、コソコソと何をしている？"
+ },
+ {
+  "unit_id": "T01580",
+  "category": "event_script",
+  "source_text": "00くっ…私がお前の目を覚まさせるしかないのだな！"
+ },
+ {
+  "unit_id": "T01581",
+  "category": "event_script",
+  "source_text": "00これに勝てば義の世が訪れる…勝利を！　勝利を！"
+ },
+ {
+  "unit_id": "T01582",
+  "category": "event_script",
+  "source_text": "00お前の武と私の義を、天下に知らしめる一戦だな"
+ },
+ {
+  "unit_id": "T01583",
+  "category": "event_script",
+  "source_text": "00助かった！　そなたらの義心、決して忘れぬ！"
+ },
+ {
+  "unit_id": "T01584",
+  "category": "event_script",
+  "source_text": "00まだ敵が残っているようだ　手分けして当たろう！"
+ },
+ {
+  "unit_id": "T01585",
+  "category": "event_script",
+  "source_text": "00愛すべき民を迫害するとは…　許さん！"
+ },
+ {
+  "unit_id": "T01586",
+  "category": "event_script",
+  "source_text": "00その荷は不義の財…届けさせるわけにはいかぬ！"
+ },
+ {
+  "unit_id": "T01587",
+  "category": "event_script",
+  "source_text": "00ふっ、この無法者め　改心させてやろう"
+ },
+ {
+  "unit_id": "T01588",
+  "category": "event_script",
+  "source_text": "00不義の気配…　あの者を捕らえよ！"
+ },
+ {
+  "unit_id": "T01589",
+  "category": "event_script",
+  "source_text": "00不義の輩を、義の鉄槌で砕くのだ！"
+ },
+ {
+  "unit_id": "T01590",
+  "category": "event_script",
+  "source_text": "00直江兼続、見参！　敵よ、悔い改めるがいい！"
+ },
+ {
+  "unit_id": "T01591",
+  "category": "event_script",
+  "source_text": "00この失敗の原因は、まだ義の心が足りぬせいだろう"
+ },
+ {
+  "unit_id": "T01592",
+  "category": "event_script",
+  "source_text": "00その義心を賞し、これを授けよう！　受け取れ！"
+ },
+ {
+  "unit_id": "T01593",
+  "category": "event_script",
+  "source_text": "00謙信公の薫陶を受けし我が計略、受けよ！"
+ },
+ {
+  "unit_id": "T01594",
+  "category": "event_script",
+  "source_text": "00私の内なる愛の心よ、私に力を授けたまえ！"
+ },
+ {
+  "unit_id": "T01595",
+  "category": "event_script",
+  "source_text": "00おお！　これで天下に義と愛があふれるだろう！"
+ },
+ {
+  "unit_id": "T01596",
+  "category": "event_script",
+  "source_text": "00日本一の兵という言葉がある…すなわち、お前だ"
+ },
+ {
+  "unit_id": "T01597",
+  "category": "event_script",
+  "source_text": "00我ら二人に勝って、その愛と義を天下に示すのだ！"
+ },
+ {
+  "unit_id": "T01598",
+  "category": "event_script",
+  "source_text": "00鍵？　ねね忍法で、ちょちょいのちょい、だよ！"
+ },
+ {
+  "unit_id": "T01599",
+  "category": "event_script",
+  "source_text": "00はい！　これはお礼だよ！　取っといてね"
+ },
+ {
+  "unit_id": "T01600",
+  "category": "event_script",
+  "source_text": "00これ以上はキツいね…退散するよ！"
+ },
+ {
+  "unit_id": "T01601",
+  "category": "event_script",
+  "source_text": "00こら、そんないたずら、お見通しだよ！"
+ },
+ {
+  "unit_id": "T01602",
+  "category": "event_script",
+  "source_text": "00うん、ちょっといい？"
+ },
+ {
+  "unit_id": "T01603",
+  "category": "event_script",
+  "source_text": "00あたしと一緒に、悪い子たちを懲らしめてくれる？"
+ },
+ {
+  "unit_id": "T01604",
+  "category": "event_script",
+  "source_text": "00ほら、進軍だよ！"
+ },
+ {
+  "unit_id": "T01605",
+  "category": "event_script",
+  "source_text": "00悪い子だね　きつーくお仕置きしてあげるよ！"
+ },
+ {
+  "unit_id": "T01606",
+  "category": "event_script",
+  "source_text": "00悪いこと企んでる顔だね…　お説教だよ！"
+ },
+ {
+  "unit_id": "T01607",
+  "category": "event_script",
+  "source_text": "00こんなとこで敵将やってるだなんて…困った子だね"
+ },
+ {
+  "unit_id": "T01608",
+  "category": "event_script",
+  "source_text": "00いよいよだね　あたしもガンバるよ！"
+ },
+ {
+  "unit_id": "T01609",
+  "category": "event_script",
+  "source_text": "00これに勝てたら、天下一、カッコいいよ！"
+ },
+ {
+  "unit_id": "T01610",
+  "category": "event_script",
+  "source_text": "00見つかっちゃったよ…　この密書は渡さないよ！"
+ },
+ {
+  "unit_id": "T01611",
+  "category": "event_script",
+  "source_text": "00あたしは偽物だよ　残念だったね"
+ },
+ {
+  "unit_id": "T01612",
+  "category": "event_script",
+  "source_text": "00見つかっちゃったよ…　よくガンバったね"
+ },
+ {
+  "unit_id": "T01613",
+  "category": "event_script",
+  "source_text": "00弱い者いじめなんてダメ！　お仕置きだよ！"
+ },
+ {
+  "unit_id": "T01614",
+  "category": "event_script",
+  "source_text": "00悪い子、見いつけた　それ、懲らしめにいくよ！"
+ },
+ {
+  "unit_id": "T01615",
+  "category": "event_script",
+  "source_text": "00またケンカしてるね　お説教だよ！"
+ },
+ {
+  "unit_id": "T01616",
+  "category": "event_script",
+  "source_text": "00悪い子は、あたしが懲らしめてあげるよ！"
+ },
+ {
+  "unit_id": "T01617",
+  "category": "event_script",
+  "source_text": "00ねね忍法で助けにきたよ！"
+ },
+ {
+  "unit_id": "T01618",
+  "category": "event_script",
+  "source_text": "00こら！　ちゃんとガンバらないとダメでしょ！"
+ },
+ {
+  "unit_id": "T01619",
+  "category": "event_script",
+  "source_text": "00よくガンバったね、はい、これ！"
+ },
+ {
+  "unit_id": "T01620",
+  "category": "event_script",
+  "source_text": "00ねね忍法、いくよ！"
+ },
+ {
+  "unit_id": "T01621",
+  "category": "event_script",
+  "source_text": "00もう、逆らっちゃダメでしょ！　本気でお説教だよ"
+ },
+ {
+  "unit_id": "T01622",
+  "category": "event_script",
+  "source_text": "00ふふ、みんながガンバったかいがあったね"
+ },
+ {
+  "unit_id": "T01623",
+  "category": "event_script",
+  "source_text": "00よくガンバったいい子だね！　天下一カッコいいよ"
+ },
+ {
+  "unit_id": "T01624",
+  "category": "event_script",
+  "source_text": "00あたしたち二人が相手だよ！　ガンバってね！"
+ },
+ {
+  "unit_id": "T01625",
+  "category": "event_script",
+  "source_text": "00鍵か…　風魔が術で壊してやろう"
+ },
+ {
+  "unit_id": "T01626",
+  "category": "event_script",
+  "source_text": "00ほれ…受け取るがいい…クク…"
+ },
+ {
+  "unit_id": "T01627",
+  "category": "event_script",
+  "source_text": "00愉しめたぞ…クク"
+ },
+ {
+  "unit_id": "T01628",
+  "category": "event_script",
+  "source_text": "00クク…混沌に計など効かぬ…"
+ },
+ {
+  "unit_id": "T01629",
+  "category": "event_script",
+  "source_text": "00クク…我の声、聞こえているか…？"
+ },
+ {
+  "unit_id": "T01630",
+  "category": "event_script",
+  "source_text": "00この座興、うぬも愉しむがいい"
+ },
+ {
+  "unit_id": "T01631",
+  "category": "event_script",
+  "source_text": "00進軍だ…浸食せよ…"
+ },
+ {
+  "unit_id": "T01632",
+  "category": "event_script",
+  "source_text": "00自ら壊されに来たか…クク"
+ },
+ {
+  "unit_id": "T01633",
+  "category": "event_script",
+  "source_text": "00うぬを討ち、戦場に混沌を呼び込むとしよう"
+ },
+ {
+  "unit_id": "T01634",
+  "category": "event_script",
+  "source_text": "00クク…うぬが心の混沌、暴いてみるとしよう"
+ },
+ {
+  "unit_id": "T01635",
+  "category": "event_script",
+  "source_text": "00長き座興も、この戦で終わるか…"
+ },
+ {
+  "unit_id": "T01636",
+  "category": "event_script",
+  "source_text": "00クク…戦国乱世の混沌の果て、武の頂を見るか"
+ },
+ {
+  "unit_id": "T01637",
+  "category": "event_script",
+  "source_text": "00密書が欲しいか…　力づくで取り返すがいい…"
+ },
+ {
+  "unit_id": "T01638",
+  "category": "event_script",
+  "source_text": "00終わりの時が来るか…その前に本物を捜し出せるか"
+ },
+ {
+  "unit_id": "T01639",
+  "category": "event_script",
+  "source_text": "00ふ、見事…真なるものを見抜く目があるようだな"
+ },
+ {
+  "unit_id": "T01640",
+  "category": "event_script",
+  "source_text": "00密使か…クク、しばしの座興となろう"
+ },
+ {
+  "unit_id": "T01641",
+  "category": "event_script",
+  "source_text": "00そして影が侵す…クク、我らの名は「絶望」よ"
+ },
+ {
+  "unit_id": "T01642",
+  "category": "event_script",
+  "source_text": "00闇と混沌を退けたその武、磨くとよい…クク…"
+ },
+ {
+  "unit_id": "T01643",
+  "category": "event_script",
+  "source_text": "00クク…うぬに終末に導こう…"
+ },
+ {
+  "unit_id": "T01644",
+  "category": "event_script",
+  "source_text": "00うぬの慢心、我が恐怖に変えてやろう…"
+ },
+ {
+  "unit_id": "T01645",
+  "category": "event_script",
+  "source_text": "00戦乱に強者は無用だ…ただ混沌があればよい…"
+ },
+ {
+  "unit_id": "T01646",
+  "category": "event_script",
+  "source_text": "00混沌より手を貸しに参った…クク…"
+ },
+ {
+  "unit_id": "T01647",
+  "category": "event_script",
+  "source_text": "00クク…ダメだったな"
+ },
+ {
+  "unit_id": "T01648",
+  "category": "event_script",
+  "source_text": "00クク…よい犬だ　褒美を受けるがい"
+ },
+ {
+  "unit_id": "T01649",
+  "category": "event_script",
+  "source_text": "00相州乱破が計、ご覧じよ"
+ },
+ {
+  "unit_id": "T01650",
+  "category": "event_script",
+  "source_text": "00脆き人の子にしてはやる…風魔が秘術で参るぞ…"
+ },
+ {
+  "unit_id": "T01651",
+  "category": "event_script",
+  "source_text": "00乱世という座興が果て、泰平という茶番が始まるか"
+ },
+ {
+  "unit_id": "T01652",
+  "category": "event_script",
+  "source_text": "00日本一の兵…乱世に生まれしうたかたの夢よ…"
+ },
+ {
+  "unit_id": "T01653",
+  "category": "event_script",
+  "source_text": "00クク、暇つぶしにちょうどよい…　我が手にかかれ"
+ },
+ {
+  "unit_id": "T01654",
+  "category": "event_script",
+  "source_text": "00クク、さて、どうする…？"
+ },
+ {
+  "unit_id": "T01655",
+  "category": "event_script",
+  "source_text": "00なんつか…ありがとよ　受け取ってくれ！"
+ },
+ {
+  "unit_id": "T01656",
+  "category": "event_script",
+  "source_text": "00今は退く…だが次は絶対負けねえ！"
+ },
+ {
+  "unit_id": "T01657",
+  "category": "event_script",
+  "source_text": "00おい！"
+ },
+ {
+  "unit_id": "T01658",
+  "category": "event_script",
+  "source_text": "00助太刀頼む！　俺だけじゃ抑えきれねえ！"
+ },
+ {
+  "unit_id": "T01659",
+  "category": "event_script",
+  "source_text": "00よし、進軍だぜ！"
+ },
+ {
+  "unit_id": "T01660",
+  "category": "event_script",
+  "source_text": "00やる気か？　言っとくが怪我だけじゃ済まねえぜ！"
+ },
+ {
+  "unit_id": "T01661",
+  "category": "event_script",
+  "source_text": "00無双の剣が抜かせはしねえ！"
+ },
+ {
+  "unit_id": "T01662",
+  "category": "event_script",
+  "source_text": "00昔の仲間でも…斬り合わなきゃいけねえのかよ！"
+ },
+ {
+  "unit_id": "T01663",
+  "category": "event_script",
+  "source_text": "00人を活かす剣…この戦で手に入れてやるぜ！"
+ },
+ {
+  "unit_id": "T01664",
+  "category": "event_script",
+  "source_text": "00この戦に勝ちゃ、無双の名が天下に轟くぜ！"
+ },
+ {
+  "unit_id": "T01665",
+  "category": "event_script",
+  "source_text": "00早く本物を捜し出さねえと…間に合わねえぜ！"
+ },
+ {
+  "unit_id": "T01666",
+  "category": "event_script",
+  "source_text": "00お前、やるな！　おかげで本物を倒せたぜ！"
+ },
+ {
+  "unit_id": "T01667",
+  "category": "event_script",
+  "source_text": "00許せねえ…　俺の剣で叩っ斬ってやるぜ！"
+ },
+ {
+  "unit_id": "T01668",
+  "category": "event_script",
+  "source_text": "00偉そうにしてるわりに、弱い奴ばっかりだぜ！"
+ },
+ {
+  "unit_id": "T01669",
+  "category": "event_script",
+  "source_text": "00てめえ、強ええな　だが、次は負けねえぜ！"
+ },
+ {
+  "unit_id": "T01670",
+  "category": "event_script",
+  "source_text": "00コソ泥か　無双の剣で懲らしめてやるぜ！"
+ },
+ {
+  "unit_id": "T01671",
+  "category": "event_script",
+  "source_text": "00ヘンな奴が走ってんな　俺が相手になるぜ！"
+ },
+ {
+  "unit_id": "T01672",
+  "category": "event_script",
+  "source_text": "00無双の剣についてこれるか？　いくぜ、単騎駆け！"
+ },
+ {
+  "unit_id": "T01673",
+  "category": "event_script",
+  "source_text": "00へへ…やるじゃねえか　もっと飛ばそうぜ！"
+ },
+ {
+  "unit_id": "T01674",
+  "category": "event_script",
+  "source_text": "00へへ、やるな…　俺の天下無双の座も危ないぜ"
+ },
+ {
+  "unit_id": "T01675",
+  "category": "event_script",
+  "source_text": "00諦めんじゃねえ！　無双の剣が助太刀してやるぜ！"
+ },
+ {
+  "unit_id": "T01676",
+  "category": "event_script",
+  "source_text": "00腕に自身があんなら、無双の剣をを超えてみろ！"
+ },
+ {
+  "unit_id": "T01677",
+  "category": "event_script",
+  "source_text": "00お前も鍛えりゃいい線いくぜ？　相手してやらあ！"
+ },
+ {
+  "unit_id": "T01678",
+  "category": "event_script",
+  "source_text": "00無双の剣が助太刀に来たぜ！"
+ },
+ {
+  "unit_id": "T01679",
+  "category": "event_script",
+  "source_text": "00くっ、ダメなのかよ！"
+ },
+ {
+  "unit_id": "T01680",
+  "category": "event_script",
+  "source_text": "00よし、あんたにこれをやるぜ！"
+ },
+ {
+  "unit_id": "T01681",
+  "category": "event_script",
+  "source_text": "00俺の頭で一生懸命考えた策だ！　いくぜ！"
+ },
+ {
+  "unit_id": "T01682",
+  "category": "event_script",
+  "source_text": "00俺は無双だ！　負けや…しねえ！"
+ },
+ {
+  "unit_id": "T01683",
+  "category": "event_script",
+  "source_text": "00泰平の世になっても、剣の道は終わらねえ"
+ },
+ {
+  "unit_id": "T01684",
+  "category": "event_script",
+  "source_text": "00へへっ、天下無双の名、奪われちまったかな？"
+ },
+ {
+  "unit_id": "T01685",
+  "category": "event_script",
+  "source_text": "00俺に刃を向ける奴は、無双の剣で叩っ斬るぜ！"
+ },
+ {
+  "unit_id": "T01686",
+  "category": "event_script",
+  "source_text": "00さあ、もう一勝負だ！　極めるぜ、無双の剣の道！"
+ },
+ {
+  "unit_id": "T01687",
+  "category": "event_script",
+  "source_text": "00よし、いっそ、ここでどっちが無双か決めようぜ！"
+ },
+ {
+  "unit_id": "T01688",
+  "category": "event_script",
+  "source_text": "00やっぱ、天下無双の強者は俺一人ってことか…"
+ },
+ {
+  "unit_id": "T01689",
+  "category": "event_script",
+  "source_text": "00ちっ、二人がかりとか、好きじゃねえのによ…"
+ },
+ {
+  "unit_id": "T01690",
+  "category": "event_script",
+  "source_text": "00礼だ　取っといてくれ"
+ },
+ {
+  "unit_id": "T01691",
+  "category": "event_script",
+  "source_text": "00ちっ…　悪いが撤退させてもらうぜ！"
+ },
+ {
+  "unit_id": "T01692",
+  "category": "event_script",
+  "source_text": "00おい、待ちな！"
+ },
+ {
+  "unit_id": "T01693",
+  "category": "event_script",
+  "source_text": "00目ン前の敵を討つ…手伝ってくンねえか"
+ },
+ {
+  "unit_id": "T01694",
+  "category": "event_script",
+  "source_text": "00いけえっ！　進軍だ！"
+ },
+ {
+  "unit_id": "T01695",
+  "category": "event_script",
+  "source_text": "00ケリつけるときが来たようだな…覚悟はいいか！"
+ },
+ {
+  "unit_id": "T01696",
+  "category": "event_script",
+  "source_text": "00おう、仁義切ってってもらおうか！"
+ },
+ {
+  "unit_id": "T01697",
+  "category": "event_script",
+  "source_text": "00義理と人情じゃ義理が重てえ武士の仁義…いくぜ！"
+ },
+ {
+  "unit_id": "T01698",
+  "category": "event_script",
+  "source_text": "00俺たちの時代、すぐそこに見えてんぜ！"
+ },
+ {
+  "unit_id": "T01699",
+  "category": "event_script",
+  "source_text": "00お前が武を極める…俺はその肥やしになってやらあ"
+ },
+ {
+  "unit_id": "T01700",
+  "category": "event_script",
+  "source_text": "00こんなやり方…　俺には納得できねえ！"
+ },
+ {
+  "unit_id": "T01701",
+  "category": "event_script",
+  "source_text": "00民が苦しんでンのに、贅沢をする仁義はねえぜ！"
+ },
+ {
+  "unit_id": "T01702",
+  "category": "event_script",
+  "source_text": "00仁義も立たねえ、腕も立たねえ…話になンねえぜ！"
+ },
+ {
+  "unit_id": "T01703",
+  "category": "event_script",
+  "source_text": "00へっ、俺に勝ったのはてめえが初めてだぜ"
+ },
+ {
+  "unit_id": "T01704",
+  "category": "event_script",
+  "source_text": "00…ったく、仁義も何もあったもんじゃねえぜ"
+ },
+ {
+  "unit_id": "T01705",
+  "category": "event_script",
+  "source_text": "00密書か！　よくやった、褒美をやんぜ"
+ },
+ {
+  "unit_id": "T01706",
+  "category": "event_script",
+  "source_text": "00こいつらに味方すンのが俺の仁義だ！　いくぜ！"
+ },
+ {
+  "unit_id": "T01707",
+  "category": "event_script",
+  "source_text": "00あがいてやンぜ　それが俺の、仁義の通し方だ！"
+ },
+ {
+  "unit_id": "T01708",
+  "category": "event_script",
+  "source_text": "00お前がどんだけのモンか…俺が確かめてやらあ！"
+ },
+ {
+  "unit_id": "T01709",
+  "category": "event_script",
+  "source_text": "00前田利家、見参！　目ン前の敵は俺に任せとけ！"
+ },
+ {
+  "unit_id": "T01710",
+  "category": "event_script",
+  "source_text": "00ちっ、この落とし前、どうつけてくれンだよ…"
+ },
+ {
+  "unit_id": "T01711",
+  "category": "event_script",
+  "source_text": "00やるじゃねえか　受け取ってくんな"
+ },
+ {
+  "unit_id": "T01712",
+  "category": "event_script",
+  "source_text": "00仕掛けンなら、今っきゃねえぜ！"
+ },
+ {
+  "unit_id": "T01713",
+  "category": "event_script",
+  "source_text": "00へっ、ちったあやるな…んじゃ、これでどうだ！"
+ },
+ {
+  "unit_id": "T01714",
+  "category": "event_script",
+  "source_text": "00泰平を夢見てた亡者どもに、やっと顔向けできらあ"
+ },
+ {
+  "unit_id": "T01715",
+  "category": "event_script",
+  "source_text": "00嬉しいぜ、お前を日本一の兵に押し上げられてよ"
+ },
+ {
+  "unit_id": "T01716",
+  "category": "event_script",
+  "source_text": "00やってくれたじゃねえか！　もう一度、勝負だ！"
+ },
+ {
+  "unit_id": "T01717",
+  "category": "event_script",
+  "source_text": "00不利だ何だと吼えてねえで、早くかかってきな！"
+ },
+ {
+  "unit_id": "T01718",
+  "category": "event_script",
+  "source_text": "00鍵が阻むか…ふっ、だったら俺が開くまでだ"
+ },
+ {
+  "unit_id": "T01719",
+  "category": "event_script",
+  "source_text": "00これは礼だ　受け取ってもらおう"
+ },
+ {
+  "unit_id": "T01720",
+  "category": "event_script",
+  "source_text": "00退却する…凄絶にな"
+ },
+ {
+  "unit_id": "T01721",
+  "category": "event_script",
+  "source_text": "00貴様の計に乗ることを、反骨の魂が許さない"
+ },
+ {
+  "unit_id": "T01722",
+  "category": "event_script",
+  "source_text": "00抗いがいのある敵だ…貴様もともに抗え"
+ },
+ {
+  "unit_id": "T01723",
+  "category": "event_script",
+  "source_text": "00兵たちよ、進め…凄絶にな"
+ },
+ {
+  "unit_id": "T01724",
+  "category": "event_script",
+  "source_text": "00俺を討ちに来たか　…上等"
+ },
+ {
+  "unit_id": "T01725",
+  "category": "event_script",
+  "source_text": "00俺の相手は貴様か　…上等"
+ },
+ {
+  "unit_id": "T01726",
+  "category": "event_script",
+  "source_text": "00いい機会だ　貴様の覚悟を試させてもらう"
+ },
+ {
+  "unit_id": "T01727",
+  "category": "event_script",
+  "source_text": "00我らの天下は見えた　この一戦で決着をつける"
+ },
+ {
+  "unit_id": "T01728",
+  "category": "event_script",
+  "source_text": "00この一戦に勝ち、あんたが新たな時代を築くんだ"
+ },
+ {
+  "unit_id": "T01729",
+  "category": "event_script",
+  "source_text": "00蝙蝠の牙で、時代に挑んでやるさ"
+ },
+ {
+  "unit_id": "T01730",
+  "category": "event_script",
+  "source_text": "00この戦、凄絶に時代に記憶されることになる"
+ },
+ {
+  "unit_id": "T01731",
+  "category": "event_script",
+  "source_text": "00刻限が迫るか…上等　その前に必ず本物を斬る…"
+ },
+ {
+  "unit_id": "T01732",
+  "category": "event_script",
+  "source_text": "00上等…　本物を倒せたのも貴様のおかげ…だな"
+ },
+ {
+  "unit_id": "T01733",
+  "category": "event_script",
+  "source_text": "00抗う者すべて排除する気か　…上等"
+ },
+ {
+  "unit_id": "T01734",
+  "category": "event_script",
+  "source_text": "00俺の財宝が欲しいか　ならばなおさら渡せぬな"
+ },
+ {
+  "unit_id": "T01735",
+  "category": "event_script",
+  "source_text": "00敵中突破したいと言うなら、俺が阻止するだけだ"
+ },
+ {
+  "unit_id": "T01736",
+  "category": "event_script",
+  "source_text": "00単騎、敵中に文字通り血路を開くぞ…凄絶にな"
+ },
+ {
+  "unit_id": "T01737",
+  "category": "event_script",
+  "source_text": "00ついてきているか…ふっ、上等"
+ },
+ {
+  "unit_id": "T01738",
+  "category": "event_script",
+  "source_text": "00千を超す敵に抗い、ねじ伏せたか…ふふ、上等"
+ },
+ {
+  "unit_id": "T01739",
+  "category": "event_script",
+  "source_text": "00密書、受け取った　貴様にも礼をせねばな"
+ },
+ {
+  "unit_id": "T01740",
+  "category": "event_script",
+  "source_text": "00あの敵は強そうだ…なればこそ、奴から討って取れ"
+ },
+ {
+  "unit_id": "T01741",
+  "category": "event_script",
+  "source_text": "00俺は抗い続けよう　この戦場を血で染めても…"
+ },
+ {
+  "unit_id": "T01742",
+  "category": "event_script",
+  "source_text": "00貴様の牙で俺に噛みつけ…その深さ、計ろう"
+ },
+ {
+  "unit_id": "T01743",
+  "category": "event_script",
+  "source_text": "00貴様にその責任を取ってもらおう…凄絶にな"
+ },
+ {
+  "unit_id": "T01744",
+  "category": "event_script",
+  "source_text": "00長宗我部元親、凄絶に抗うため、推参"
+ },
+ {
+  "unit_id": "T01745",
+  "category": "event_script",
+  "source_text": "00無様だ"
+ },
+ {
+  "unit_id": "T01746",
+  "category": "event_script",
+  "source_text": "00これをやる　貴様の武にふさわしかろう"
+ },
+ {
+  "unit_id": "T01747",
+  "category": "event_script",
+  "source_text": "00蝙蝠の牙に、計略という名の毒を塗ろう"
+ },
+ {
+  "unit_id": "T01748",
+  "category": "event_script",
+  "source_text": "00このままやられることを、俺の反骨の魂が許さない"
+ },
+ {
+  "unit_id": "T01749",
+  "category": "event_script",
+  "source_text": "00俺たちの時代、凄絶に奏でよう…乱世への鎮魂歌だ"
+ },
+ {
+  "unit_id": "T01750",
+  "category": "event_script",
+  "source_text": "00乱世に散った者の思い、次の時代に繋がるといいな"
+ },
+ {
+  "unit_id": "T01751",
+  "category": "event_script",
+  "source_text": "00見事だ…　あんたのため、一つ奏でよう"
+ },
+ {
+  "unit_id": "T01752",
+  "category": "event_script",
+  "source_text": "00ふっ、俺に逆らうか？　上等だ、許さねえぜ"
+ },
+ {
+  "unit_id": "T01753",
+  "category": "event_script",
+  "source_text": "00反骨の魂がそんな貴様と戦いたがっている　いくぞ"
+ },
+ {
+  "unit_id": "T01754",
+  "category": "event_script",
+  "source_text": "00ダメだな　これでは俺の反骨の魂が満足しない…"
+ },
+ {
+  "unit_id": "T01755",
+  "category": "event_script",
+  "source_text": "00数の上では貴様が逆境　それでなお抗うか…上等"
+ },
+ {
+  "unit_id": "T01756",
+  "category": "event_script",
+  "source_text": "00礼じゃ！　遠慮は無用ぞ"
+ },
+ {
+  "unit_id": "T01757",
+  "category": "event_script",
+  "source_text": "00むむ…しょんぼりじゃが、撤退なのじゃ！"
+ },
+ {
+  "unit_id": "T01758",
+  "category": "event_script",
+  "source_text": "00この計略の攻略法は、学んで知っておったのじゃ！"
+ },
+ {
+  "unit_id": "T01759",
+  "category": "event_script",
+  "source_text": "00これ、待つのじゃ！"
+ },
+ {
+  "unit_id": "T01760",
+  "category": "event_script",
+  "source_text": "00わらわとともに戦うのじゃ！　よいな？"
+ },
+ {
+  "unit_id": "T01761",
+  "category": "event_script",
+  "source_text": "00皆の者、進軍してたまわれ！"
+ },
+ {
+  "unit_id": "T01762",
+  "category": "event_script",
+  "source_text": "00この戦の大将はわらわじゃ　負けるわけにはいかぬ"
+ },
+ {
+  "unit_id": "T01763",
+  "category": "event_script",
+  "source_text": "00そちを止めるのが、わらわの役割なのじゃ"
+ },
+ {
+  "unit_id": "T01764",
+  "category": "event_script",
+  "source_text": "00むむ？　この戦、そちは敵か？　どうしてじゃ？"
+ },
+ {
+  "unit_id": "T01765",
+  "category": "event_script",
+  "source_text": "00この戦が、最後の戦になるとよいな"
+ },
+ {
+  "unit_id": "T01766",
+  "category": "event_script",
+  "source_text": "00なるほど、これに勝たば天下に武名が轟くのじゃな"
+ },
+ {
+  "unit_id": "T01767",
+  "category": "event_script",
+  "source_text": "00むむ！　なぜ密書を欲しがるのじゃ？　教えよ！"
+ },
+ {
+  "unit_id": "T01768",
+  "category": "event_script",
+  "source_text": "00ハズレじゃ　本物は他におるぞ"
+ },
+ {
+  "unit_id": "T01769",
+  "category": "event_script",
+  "source_text": "00むむ！　何故わらわが本物だと分かったのじゃ？"
+ },
+ {
+  "unit_id": "T01770",
+  "category": "event_script",
+  "source_text": "00なぜじゃ？　なぜ民を襲うのじゃ？　教えよ！"
+ },
+ {
+  "unit_id": "T01771",
+  "category": "event_script",
+  "source_text": "00むむっ、怪しい奴！　何者じゃ？　教えよ！"
+ },
+ {
+  "unit_id": "T01772",
+  "category": "event_script",
+  "source_text": "00む！　わらわの出番か？　それ、参るぞ！"
+ },
+ {
+  "unit_id": "T01773",
+  "category": "event_script",
+  "source_text": "00援軍参上なのじゃ！　で、何をすればよいのじゃ？"
+ },
+ {
+  "unit_id": "T01774",
+  "category": "event_script",
+  "source_text": "00むむ…しょんぼりな結果なのじゃ…"
+ },
+ {
+  "unit_id": "T01775",
+  "category": "event_script",
+  "source_text": "00やるのう！　これを取らすぞ！"
+ },
+ {
+  "unit_id": "T01776",
+  "category": "event_script",
+  "source_text": "00この前学んだ策、さっそく使うのじゃ！"
+ },
+ {
+  "unit_id": "T01777",
+  "category": "event_script",
+  "source_text": "00強いのう…　じゃが負けるわけにはゆかぬのじゃ！"
+ },
+ {
+  "unit_id": "T01778",
+  "category": "event_script",
+  "source_text": "00泰平の世が何よりじゃ！　わらわはそう思うのじゃ"
+ },
+ {
+  "unit_id": "T01779",
+  "category": "event_script",
+  "source_text": "00おお、そちから日本一の貫禄と落ち着きを感じるぞ"
+ },
+ {
+  "unit_id": "T01780",
+  "category": "event_script",
+  "source_text": "00教えよ！　そちとわらわたち、どちらが強い？"
+ },
+ {
+  "unit_id": "T01781",
+  "category": "event_script",
+  "source_text": "00ほれ、褒美を取らすの"
+ },
+ {
+  "unit_id": "T01782",
+  "category": "event_script",
+  "source_text": "00やられちゃったの"
+ },
+ {
+  "unit_id": "T01783",
+  "category": "event_script",
+  "source_text": "00その程度の計略、まろにも見破れるの"
+ },
+ {
+  "unit_id": "T01784",
+  "category": "event_script",
+  "source_text": "00の、の、こっち向いてほしいの！"
+ },
+ {
+  "unit_id": "T01785",
+  "category": "event_script",
+  "source_text": "00まろを助けてほしいの、の！"
+ },
+ {
+  "unit_id": "T01786",
+  "category": "event_script",
+  "source_text": "00進軍、開始じゃの"
+ },
+ {
+  "unit_id": "T01787",
+  "category": "event_script",
+  "source_text": "00まろが極めし蹴鞠の妙技、見たいかの？"
+ },
+ {
+  "unit_id": "T01788",
+  "category": "event_script",
+  "source_text": "00怖い顔して、こっちに来ないでほしいの"
+ },
+ {
+  "unit_id": "T01789",
+  "category": "event_script",
+  "source_text": "00よいところで会うたの　ささ、蹴鞠ろうかの？"
+ },
+ {
+  "unit_id": "T01790",
+  "category": "event_script",
+  "source_text": "00皆で蹴鞠れる世…まろの手で築くの！"
+ },
+ {
+  "unit_id": "T01791",
+  "category": "event_script",
+  "source_text": "00皆で蹴鞠れる世…もうすぐじゃの！"
+ },
+ {
+  "unit_id": "T01792",
+  "category": "event_script",
+  "source_text": "00早う戦に勝って、皆で蹴鞠ろうの！"
+ },
+ {
+  "unit_id": "T01793",
+  "category": "event_script",
+  "source_text": "00まろもこの戦で、さらに蹴鞠の道を極めるの"
+ },
+ {
+  "unit_id": "T01794",
+  "category": "event_script",
+  "source_text": "00大事な毬が見つかって、嬉しいの！"
+ },
+ {
+  "unit_id": "T01795",
+  "category": "event_script",
+  "source_text": "00時間がないの！　時間がないの、の、の、の～！"
+ },
+ {
+  "unit_id": "T01796",
+  "category": "event_script",
+  "source_text": "00本物を倒せて嬉しいの　そちには感謝しておるの"
+ },
+ {
+  "unit_id": "T01797",
+  "category": "event_script",
+  "source_text": "00一揆か…困ったの…　とりあえず討ってほしいの！"
+ },
+ {
+  "unit_id": "T01798",
+  "category": "event_script",
+  "source_text": "00おかげで助かったの！　将軍もお喜びじゃの！"
+ },
+ {
+  "unit_id": "T01799",
+  "category": "event_script",
+  "source_text": "00まろに届けものかの？　遠慮のう頂戴するの、の"
+ },
+ {
+  "unit_id": "T01800",
+  "category": "event_script",
+  "source_text": "00何者かの？　まろと蹴鞠りに来たのかの？"
+ },
+ {
+  "unit_id": "T01801",
+  "category": "event_script",
+  "source_text": "00誰かいるのかの？　一緒に蹴鞠ってくれぬかの！？"
+ },
+ {
+  "unit_id": "T01802",
+  "category": "event_script",
+  "source_text": "00戦場にて単騎駆けをなさば、まろも真の武士じゃの"
+ },
+ {
+  "unit_id": "T01803",
+  "category": "event_script",
+  "source_text": "00や、やせるの…でも、そちと一緒で愉しいの！"
+ },
+ {
+  "unit_id": "T01804",
+  "category": "event_script",
+  "source_text": "00す、すごいの！　そちこそ真の武士じゃの！"
+ },
+ {
+  "unit_id": "T01805",
+  "category": "event_script",
+  "source_text": "00まろにお手紙かの？　褒美を取らすの！"
+ },
+ {
+  "unit_id": "T01806",
+  "category": "event_script",
+  "source_text": "00蹴鞠の素質、試してしんぜようの"
+ },
+ {
+  "unit_id": "T01807",
+  "category": "event_script",
+  "source_text": "00あの者を倒し、まろの蹴鞠の相手にしてほしいの"
+ },
+ {
+  "unit_id": "T01808",
+  "category": "event_script",
+  "source_text": "00刀など捨てて、まろと蹴鞠に生きぬかの？"
+ },
+ {
+  "unit_id": "T01809",
+  "category": "event_script",
+  "source_text": "00せめてそちを倒し、真の武士に一歩でも近づくの！"
+ },
+ {
+  "unit_id": "T01810",
+  "category": "event_script",
+  "source_text": "00助太刀するゆえ、あとで一緒に蹴鞠ろうの"
+ },
+ {
+  "unit_id": "T01811",
+  "category": "event_script",
+  "source_text": "00失敗じゃの！　まろもしょっちゅう失敗するの！"
+ },
+ {
+  "unit_id": "T01812",
+  "category": "event_script",
+  "source_text": "00見事じゃの！　これを受け取ってほしいの！"
+ },
+ {
+  "unit_id": "T01813",
+  "category": "event_script",
+  "source_text": "00の、の、計略じゃの！"
+ },
+ {
+  "unit_id": "T01814",
+  "category": "event_script",
+  "source_text": "00蹴鞠の神髄、見せるときが来たようじゃの"
+ },
+ {
+  "unit_id": "T01815",
+  "category": "event_script",
+  "source_text": "00ささ、日本全土で一斉に蹴鞠じゃの！"
+ },
+ {
+  "unit_id": "T01816",
+  "category": "event_script",
+  "source_text": "00天下統一を祝して、皆でパーッと蹴鞠ろうの！"
+ },
+ {
+  "unit_id": "T01817",
+  "category": "event_script",
+  "source_text": "00日本一の兵殿と蹴鞠ってみたいものじゃの！"
+ },
+ {
+  "unit_id": "T01818",
+  "category": "event_script",
+  "source_text": "00ま、ま、まろと戦う気でおじゃるか～！！"
+ },
+ {
+  "unit_id": "T01819",
+  "category": "event_script",
+  "source_text": "00そのそちを倒して、まろも真の武士になるの！"
+ },
+ {
+  "unit_id": "T01820",
+  "category": "event_script",
+  "source_text": "00困ったの、困ったの　これでは真の武士になれぬの"
+ },
+ {
+  "unit_id": "T01821",
+  "category": "event_script",
+  "source_text": "00見てほしいの！　まろの友達は毬だけではないの！"
+ },
+ {
+  "unit_id": "T01822",
+  "category": "event_script",
+  "source_text": "00お礼…僕の気持ちだよ　受け取って！"
+ },
+ {
+  "unit_id": "T01823",
+  "category": "event_script",
+  "source_text": "00もう斬り飽きたかな…僕、帰るよ"
+ },
+ {
+  "unit_id": "T01824",
+  "category": "event_script",
+  "source_text": "00ねえ、いいかな"
+ },
+ {
+  "unit_id": "T01825",
+  "category": "event_script",
+  "source_text": "00彼らをきれいに斬ってあげなきゃ…手伝って？"
+ },
+ {
+  "unit_id": "T01826",
+  "category": "event_script",
+  "source_text": "00兵を進めようかな"
+ },
+ {
+  "unit_id": "T01827",
+  "category": "event_script",
+  "source_text": "00相手は君か…　さあ斬り合おう？"
+ },
+ {
+  "unit_id": "T01828",
+  "category": "event_script",
+  "source_text": "00ふふっ、近づいたら、斬るよ？"
+ },
+ {
+  "unit_id": "T01829",
+  "category": "event_script",
+  "source_text": "00君か…くすっ、斬ってあげたいと思ってたんだ"
+ },
+ {
+  "unit_id": "T01830",
+  "category": "event_script",
+  "source_text": "00この戦が終わったら、何か変わるのかな？"
+ },
+ {
+  "unit_id": "T01831",
+  "category": "event_script",
+  "source_text": "00これに勝ったら天下一の武士だね…斬り合いたいな"
+ },
+ {
+  "unit_id": "T01832",
+  "category": "event_script",
+  "source_text": "00悲しすぎるほど弱い…　他に誰かいないのかな？"
+ },
+ {
+  "unit_id": "T01833",
+  "category": "event_script",
+  "source_text": "00君は強いんだね　また斬り合おうよ"
+ },
+ {
+  "unit_id": "T01834",
+  "category": "event_script",
+  "source_text": "00強者の臭いがするね　僕が斬ってあげなくちゃ…"
+ },
+ {
+  "unit_id": "T01835",
+  "category": "event_script",
+  "source_text": "00君は強いね　もう一度僕と斬り合ってくれるかい？"
+ },
+ {
+  "unit_id": "T01836",
+  "category": "event_script",
+  "source_text": "00君たちが見ている夢、僕が終わらせてあげる…"
+ },
+ {
+  "unit_id": "T01837",
+  "category": "event_script",
+  "source_text": "00弱い人は見飽きたよ　君が強い人だといいんだけど"
+ },
+ {
+  "unit_id": "T01838",
+  "category": "event_script",
+  "source_text": "00君が持ってる業物、僕にくれないかなあ"
+ },
+ {
+  "unit_id": "T01839",
+  "category": "event_script",
+  "source_text": "00ねえ、僕が斬る分、残ってる？"
+ },
+ {
+  "unit_id": "T01840",
+  "category": "event_script",
+  "source_text": "00なんだか、がっかりだよ…"
+ },
+ {
+  "unit_id": "T01841",
+  "category": "event_script",
+  "source_text": "00くすっ、見事だね　これをあげるよ"
+ },
+ {
+  "unit_id": "T01842",
+  "category": "event_script",
+  "source_text": "00ふふ、策を仕掛けてみるのも面白いかもね"
+ },
+ {
+  "unit_id": "T01843",
+  "category": "event_script",
+  "source_text": "00くすっ、君は斬りがいがある…　愉しめそうだ…"
+ },
+ {
+  "unit_id": "T01844",
+  "category": "event_script",
+  "source_text": "00みんなの悲しみが、これで少なくなるといいね…"
+ },
+ {
+  "unit_id": "T01845",
+  "category": "event_script",
+  "source_text": "00さ、天下無双の強者さん、あとで僕と斬り合ってね"
+ },
+ {
+  "unit_id": "T01846",
+  "category": "event_script",
+  "source_text": "00倒されて燃えてきちゃった…君を斬りたいなあって"
+ },
+ {
+  "unit_id": "T01847",
+  "category": "event_script",
+  "source_text": "00ふふ、この人より君のほうが斬りがいがありそうだ"
+ },
+ {
+  "unit_id": "T01848",
+  "category": "event_script",
+  "source_text": "00何も言わず、受け取れ！"
+ },
+ {
+  "unit_id": "T01849",
+  "category": "event_script",
+  "source_text": "00ぬかったわ…　撤退じゃ！"
+ },
+ {
+  "unit_id": "T01850",
+  "category": "event_script",
+  "source_text": "00頼もう！"
+ },
+ {
+  "unit_id": "T01851",
+  "category": "event_script",
+  "source_text": "00目の前の敵、ともに討て！"
+ },
+ {
+  "unit_id": "T01852",
+  "category": "event_script",
+  "source_text": "00進軍を開始せい！"
+ },
+ {
+  "unit_id": "T01853",
+  "category": "event_script",
+  "source_text": "00柴田が意地、通させてもらう！"
+ },
+ {
+  "unit_id": "T01854",
+  "category": "event_script",
+  "source_text": "00鬼柴田が前に現れしこと、悔いよ！"
+ },
+ {
+  "unit_id": "T01855",
+  "category": "event_script",
+  "source_text": "00何も言うな…ただ柴田の屍、越えてゆけい！"
+ },
+ {
+  "unit_id": "T01856",
+  "category": "event_script",
+  "source_text": "00時代の求めに応じ、ついにここまで来たか…"
+ },
+ {
+  "unit_id": "T01857",
+  "category": "event_script",
+  "source_text": "00常の戦と変わりござらん…目の前の敵を討つのみ"
+ },
+ {
+  "unit_id": "T01858",
+  "category": "event_script",
+  "source_text": "00時間が残り少ない…急がねば…"
+ },
+ {
+  "unit_id": "T01859",
+  "category": "event_script",
+  "source_text": "00わぬしのかげで本物を倒せたわ…礼は言わぬぞ"
+ },
+ {
+  "unit_id": "T01860",
+  "category": "event_script",
+  "source_text": "00御免…柴田が勝手な意地にて、民に味方いたす"
+ },
+ {
+  "unit_id": "T01861",
+  "category": "event_script",
+  "source_text": "00盗人は許さぬ"
+ },
+ {
+  "unit_id": "T01862",
+  "category": "event_script",
+  "source_text": "00騒々しいわ…討つ！"
+ },
+ {
+  "unit_id": "T01863",
+  "category": "event_script",
+  "source_text": "00黙して目の前の敵を討て…単騎駆け、参るぞ！"
+ },
+ {
+  "unit_id": "T01864",
+  "category": "event_script",
+  "source_text": "00さえずるな！　最後まで、油断無用ぞ！"
+ },
+ {
+  "unit_id": "T01865",
+  "category": "event_script",
+  "source_text": "00少しはやる…いや、さすがはわしが見込んだ武士よ"
+ },
+ {
+  "unit_id": "T01866",
+  "category": "event_script",
+  "source_text": "00サル、うるさいわ！　黙して目の前の敵を討て！"
+ },
+ {
+  "unit_id": "T01867",
+  "category": "event_script",
+  "source_text": "00我らを倒すとは、まこと見事な腕前よ"
+ },
+ {
+  "unit_id": "T01868",
+  "category": "event_script",
+  "source_text": "00わぬしらの時代、柴田を超えて築けい！"
+ },
+ {
+  "unit_id": "T01869",
+  "category": "event_script",
+  "source_text": "00鬼柴田が直々に鍛え直そう！　参れい！"
+ },
+ {
+  "unit_id": "T01870",
+  "category": "event_script",
+  "source_text": "00鬼柴田、推参つかまつった"
+ },
+ {
+  "unit_id": "T01871",
+  "category": "event_script",
+  "source_text": "00ふん、この程度か"
+ },
+ {
+  "unit_id": "T01872",
+  "category": "event_script",
+  "source_text": "00とにかく、受け取れい"
+ },
+ {
+  "unit_id": "T01873",
+  "category": "event_script",
+  "source_text": "00策を仕掛ける"
+ },
+ {
+  "unit_id": "T01874",
+  "category": "event_script",
+  "source_text": "00越えるべき壁は高くのうてはならぬ…ぬおおお！"
+ },
+ {
+  "unit_id": "T01875",
+  "category": "event_script",
+  "source_text": "00乱世が…一つの時代が、終わるか"
+ },
+ {
+  "unit_id": "T01876",
+  "category": "event_script",
+  "source_text": "00精進を怠るな…次の日本一が現れる時のために"
+ },
+ {
+  "unit_id": "T01877",
+  "category": "event_script",
+  "source_text": "00わしに刃向かうことの意味、体に叩き込んでやるわ"
+ },
+ {
+  "unit_id": "T01878",
+  "category": "event_script",
+  "source_text": "00なれば、鬼柴田をも超えて、その武、轟かせい！"
+ },
+ {
+  "unit_id": "T01879",
+  "category": "event_script",
+  "source_text": "00まだまだか…　わしの見込み違いだったようじゃな"
+ },
+ {
+  "unit_id": "T01880",
+  "category": "event_script",
+  "source_text": "00我らを越えれば、まごうことなき無双の強者ぞ"
+ },
+ {
+  "unit_id": "T01881",
+  "category": "event_script",
+  "source_text": "00飛んで火に入る夏の虫だな！"
+ },
+ {
+  "unit_id": "T01882",
+  "category": "event_script",
+  "source_text": "00我が計を食らうがいい！"
+ },
+ {
+  "unit_id": "T01883",
+  "category": "event_script",
+  "source_text": "00これをお受け取りいただきたい"
+ },
+ {
+  "unit_id": "T01884",
+  "category": "event_script",
+  "source_text": "00く…撤退する！"
+ },
+ {
+  "unit_id": "T01885",
+  "category": "event_script",
+  "source_text": "00お待ちくだされ！"
+ },
+ {
+  "unit_id": "T01886",
+  "category": "event_script",
+  "source_text": "00この窮地、ともに戦ってはくださらぬか"
+ }
+]

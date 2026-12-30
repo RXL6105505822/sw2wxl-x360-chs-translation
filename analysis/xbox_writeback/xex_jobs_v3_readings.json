@@ -1,0 +1,4747 @@
+[
+ {
+  "offset": 174216,
+  "bytes": 16,
+  "text": "ホウショウツキゲ"
+ },
+ {
+  "offset": 174248,
+  "bytes": 4,
+  "text": "キバ"
+ },
+ {
+  "offset": 174264,
+  "bytes": 10,
+  "text": "カンケツバ"
+ },
+ {
+  "offset": 174284,
+  "bytes": 8,
+  "text": "マツカゼ"
+ },
+ {
+  "offset": 174304,
+  "bytes": 8,
+  "text": "シロクモ"
+ },
+ {
+  "offset": 174324,
+  "bytes": 12,
+  "text": "ヒャクリグロ"
+ },
+ {
+  "offset": 174348,
+  "bytes": 10,
+  "text": "ヒャクダン"
+ },
+ {
+  "offset": 174368,
+  "bytes": 6,
+  "text": "アシゲ"
+ },
+ {
+  "offset": 174384,
+  "bytes": 10,
+  "text": "ミクニグロ"
+ },
+ {
+  "offset": 174404,
+  "bytes": 8,
+  "text": "オニカゲ"
+ },
+ {
+  "offset": 174424,
+  "bytes": 8,
+  "text": "ウスズミ"
+ },
+ {
+  "offset": 174444,
+  "bytes": 4,
+  "text": "カゲ"
+ },
+ {
+  "offset": 174460,
+  "bytes": 8,
+  "text": "サクラノ"
+ },
+ {
+  "offset": 174480,
+  "bytes": 8,
+  "text": "コヒバリ"
+ },
+ {
+  "offset": 174500,
+  "bytes": 6,
+  "text": "クリゲ"
+ },
+ {
+  "offset": 174516,
+  "bytes": 16,
+  "text": "ライコウブジンフ"
+ },
+ {
+  "offset": 174548,
+  "bytes": 12,
+  "text": "コンゴウブフ"
+ },
+ {
+  "offset": 174576,
+  "bytes": 14,
+  "text": "テンチソウセイ"
+ },
+ {
+  "offset": 174604,
+  "bytes": 12,
+  "text": "コクセンプウ"
+ },
+ {
+  "offset": 174628,
+  "bytes": 12,
+  "text": "ニチョウオノ"
+ },
+ {
+  "offset": 174652,
+  "bytes": 14,
+  "text": "カムムスビトウ"
+ },
+ {
+  "offset": 174680,
+  "bytes": 14,
+  "text": "ダヂマモリトウ"
+ },
+ {
+  "offset": 174708,
+  "bytes": 12,
+  "text": "モノホシザオ"
+ },
+ {
+  "offset": 174732,
+  "bytes": 12,
+  "text": "アンフウトウ"
+ },
+ {
+  "offset": 174756,
+  "bytes": 10,
+  "text": "コヤミマル"
+ },
+ {
+  "offset": 174776,
+  "bytes": 28,
+  "text": "ホウガンコウミョウヘンジョウ"
+ },
+ {
+  "offset": 174824,
+  "bytes": 12,
+  "text": "オホカムヅミ"
+ },
+ {
+  "offset": 174856,
+  "bytes": 18,
+  "text": "シュウハショウキク"
+ },
+ {
+  "offset": 174888,
+  "bytes": 12,
+  "text": "シュウガキク"
+ },
+ {
+  "offset": 174912,
+  "bytes": 10,
+  "text": "シュウキク"
+ },
+ {
+  "offset": 174924,
+  "bytes": 14,
+  "text": "イヅノメクシロ"
+ },
+ {
+  "offset": 174952,
+  "bytes": 18,
+  "text": "カミナホビノクシロ"
+ },
+ {
+  "offset": 174984,
+  "bytes": 16,
+  "text": "テンライショウワ"
+ },
+ {
+  "offset": 175016,
+  "bytes": 10,
+  "text": "トキタマキ"
+ },
+ {
+  "offset": 175036,
+  "bytes": 6,
+  "text": "タラワ"
+ },
+ {
+  "offset": 175052,
+  "bytes": 20,
+  "text": "ヘンプクシャレコウベ"
+ },
+ {
+  "offset": 175088,
+  "bytes": 20,
+  "text": "アマツミカジャミセイ"
+ },
+ {
+  "offset": 175128,
+  "bytes": 18,
+  "text": "ワラクコウサンシン"
+ },
+ {
+  "offset": 175160,
+  "bytes": 14,
+  "text": "ゴウジャビセン"
+ },
+ {
+  "offset": 175188,
+  "bytes": 10,
+  "text": "シャミセン"
+ },
+ {
+  "offset": 175208,
+  "bytes": 18,
+  "text": "マサカツカチハヤヒ"
+ },
+ {
+  "offset": 175240,
+  "bytes": 20,
+  "text": "アシワラホオリミコト"
+ },
+ {
+  "offset": 175280,
+  "bytes": 20,
+  "text": "テンキョウイチモンジ"
+ },
+ {
+  "offset": 175316,
+  "bytes": 10,
+  "text": "ソウジンブ"
+ },
+ {
+  "offset": 175336,
+  "bytes": 12,
+  "text": "カズウチモノ"
+ },
+ {
+  "offset": 175360,
+  "bytes": 14,
+  "text": "ミハヤタケハヤ"
+ },
+ {
+  "offset": 175388,
+  "bytes": 16,
+  "text": "イワサクイワツツ"
+ },
+ {
+  "offset": 175420,
+  "bytes": 18,
+  "text": "テンチエンメイトウ"
+ },
+ {
+  "offset": 175452,
+  "bytes": 12,
+  "text": "ムネンムソウ"
+ },
+ {
+  "offset": 175480,
+  "bytes": 8,
+  "text": "ソウケン"
+ },
+ {
+  "offset": 175500,
+  "bytes": 16,
+  "text": "フウライソウトウ"
+ },
+ {
+  "offset": 175532,
+  "bytes": 10,
+  "text": "クラミツハ"
+ },
+ {
+  "offset": 175556,
+  "bytes": 14,
+  "text": "マジンテッコウ"
+ },
+ {
+  "offset": 175584,
+  "bytes": 10,
+  "text": "ハガネゴテ"
+ },
+ {
+  "offset": 175608,
+  "bytes": 8,
+  "text": "テツゴテ"
+ },
+ {
+  "offset": 175628,
+  "bytes": 22,
+  "text": "ホウチョウシンガンダチ"
+ },
+ {
+  "offset": 175668,
+  "bytes": 20,
+  "text": "トヨタマノトビコダチ"
+ },
+ {
+  "offset": 175708,
+  "bytes": 18,
+  "text": "テンショウヨクジン"
+ },
+ {
+  "offset": 175740,
+  "bytes": 10,
+  "text": "ソウクウガ"
+ },
+ {
+  "offset": 175760,
+  "bytes": 6,
+  "text": "ヒトウ"
+ },
+ {
+  "offset": 175776,
+  "bytes": 16,
+  "text": "シンムケイゲケン"
+ },
+ {
+  "offset": 175808,
+  "bytes": 20,
+  "text": "カムナオビノミツルギ"
+ },
+ {
+  "offset": 175844,
+  "bytes": 14,
+  "text": "フッキカネミツ"
+ },
+ {
+  "offset": 175872,
+  "bytes": 10,
+  "text": "ドッコケン"
+ },
+ {
+  "offset": 175892,
+  "bytes": 8,
+  "text": "ホウケン"
+ },
+ {
+  "offset": 175912,
+  "bytes": 16,
+  "text": "テンライイワナガ"
+ },
+ {
+  "offset": 175944,
+  "bytes": 14,
+  "text": "ライコウスセリ"
+ },
+ {
+  "offset": 175972,
+  "bytes": 16,
+  "text": "コウソウジンライ"
+ },
+ {
+  "offset": 176004,
+  "bytes": 12,
+  "text": "ライテイケン"
+ },
+ {
+  "offset": 176028,
+  "bytes": 12,
+  "text": "イナズマトウ"
+ },
+ {
+  "offset": 176052,
+  "bytes": 12,
+  "text": "タケミカヅチ"
+ },
+ {
+  "offset": 176076,
+  "bytes": 14,
+  "text": "オオツチイブキ"
+ },
+ {
+  "offset": 176104,
+  "bytes": 12,
+  "text": "ゴウダハサイ"
+ },
+ {
+  "offset": 176132,
+  "bytes": 12,
+  "text": "オオテッツイ"
+ },
+ {
+  "offset": 176156,
+  "bytes": 10,
+  "text": "マルタツチ"
+ },
+ {
+  "offset": 176176,
+  "bytes": 18,
+  "text": "メイキュウコジトウ"
+ },
+ {
+  "offset": 176208,
+  "bytes": 12,
+  "text": "タケミナカタ"
+ },
+ {
+  "offset": 176236,
+  "bytes": 20,
+  "text": "ザンゴウイッセントウ"
+ },
+ {
+  "offset": 176272,
+  "bytes": 10,
+  "text": "ドウタヌキ"
+ },
+ {
+  "offset": 176292,
+  "bytes": 14,
+  "text": "イクサバガタナ"
+ },
+ {
+  "offset": 176316,
+  "bytes": 16,
+  "text": "オトギキシ・イチ"
+ },
+ {
+  "offset": 176352,
+  "bytes": 16,
+  "text": "ワオウノヤチホコ"
+ },
+ {
+  "offset": 176384,
+  "bytes": 20,
+  "text": "セイソウハクライコウ"
+ },
+ {
+  "offset": 176420,
+  "bytes": 8,
+  "text": "アオキシ"
+ },
+ {
+  "offset": 176440,
+  "bytes": 8,
+  "text": "キリホコ"
+ },
+ {
+  "offset": 176460,
+  "bytes": 12,
+  "text": "シンユウセン"
+ },
+ {
+  "offset": 176484,
+  "bytes": 16,
+  "text": "シナツノシンセン"
+ },
+ {
+  "offset": 176516,
+  "bytes": 16,
+  "text": "カズイショウフク"
+ },
+ {
+  "offset": 176548,
+  "bytes": 10,
+  "text": "フジブヨウ"
+ },
+ {
+  "offset": 176568,
+  "bytes": 6,
+  "text": "ギセン"
+ },
+ {
+  "offset": 176584,
+  "bytes": 22,
+  "text": "トウショウアオイカサイ"
+ },
+ {
+  "offset": 176620,
+  "bytes": 18,
+  "text": "コウジンワカタケル"
+ },
+ {
+  "offset": 176652,
+  "bytes": 14,
+  "text": "ソウハホウシン"
+ },
+ {
+  "offset": 176680,
+  "bytes": 12,
+  "text": "ホウラクヤリ"
+ },
+ {
+  "offset": 176704,
+  "bytes": 8,
+  "text": "ツツヤリ"
+ },
+ {
+  "offset": 176724,
+  "bytes": 18,
+  "text": "セイレイアイキュウ"
+ },
+ {
+  "offset": 176756,
+  "bytes": 16,
+  "text": "アマノマカコユミ"
+ },
+ {
+  "offset": 176792,
+  "bytes": 18,
+  "text": "ヨイチユミシゲドウ"
+ },
+ {
+  "offset": 176824,
+  "bytes": 14,
+  "text": "オオアズサユミ"
+ },
+ {
+  "offset": 176848,
+  "bytes": 8,
+  "text": "ナガユミ"
+ },
+ {
+  "offset": 176868,
+  "bytes": 18,
+  "text": "レツソウゴウエンマ"
+ },
+ {
+  "offset": 176900,
+  "bytes": 18,
+  "text": "トウセンアラハバキ"
+ },
+ {
+  "offset": 176932,
+  "bytes": 14,
+  "text": "ニンゲンブコツ"
+ },
+ {
+  "offset": 176960,
+  "bytes": 10,
+  "text": "コザンソウ"
+ },
+ {
+  "offset": 176980,
+  "bytes": 8,
+  "text": "ゴウソウ"
+ },
+ {
+  "offset": 177000,
+  "bytes": 24,
+  "text": "サンカイキンエンモンジュ"
+ },
+ {
+  "offset": 177044,
+  "bytes": 18,
+  "text": "ミハシラノウツミコ"
+ },
+ {
+  "offset": 177080,
+  "bytes": 16,
+  "text": "サンテンショウキ"
+ },
+ {
+  "offset": 177112,
+  "bytes": 12,
+  "text": "サンテツコン"
+ },
+ {
+  "offset": 177136,
+  "bytes": 14,
+  "text": "サンセツジョウ"
+ },
+ {
+  "offset": 177160,
+  "bytes": 12,
+  "text": "ゴホウシナイ"
+ },
+ {
+  "offset": 177188,
+  "bytes": 14,
+  "text": "シンケンカムド"
+ },
+ {
+  "offset": 177216,
+  "bytes": 14,
+  "text": "ハオウトモナリ"
+ },
+ {
+  "offset": 177244,
+  "bytes": 14,
+  "text": "フドウユキミツ"
+ },
+ {
+  "offset": 177272,
+  "bytes": 6,
+  "text": "ノダチ"
+ },
+ {
+  "offset": 177288,
+  "bytes": 22,
+  "text": "メイセンコクギュウテン"
+ },
+ {
+  "offset": 177324,
+  "bytes": 12,
+  "text": "インガヨミツ"
+ },
+ {
+  "offset": 177352,
+  "bytes": 14,
+  "text": "ヒリュウコソウ"
+ },
+ {
+  "offset": 177380,
+  "bytes": 12,
+  "text": "クビナギガマ"
+ },
+ {
+  "offset": 177404,
+  "bytes": 10,
+  "text": "クサリガマ"
+ },
+ {
+  "offset": 177424,
+  "bytes": 6,
+  "text": "マムシ"
+ },
+ {
+  "offset": 177440,
+  "bytes": 6,
+  "text": "ヒルコ"
+ },
+ {
+  "offset": 177456,
+  "bytes": 8,
+  "text": "コチョウ"
+ },
+ {
+  "offset": 177476,
+  "bytes": 6,
+  "text": "ムカデ"
+ },
+ {
+  "offset": 177492,
+  "bytes": 4,
+  "text": "クモ"
+ },
+ {
+  "offset": 177508,
+  "bytes": 18,
+  "text": "ソウリュウアシュラ"
+ },
+ {
+  "offset": 177540,
+  "bytes": 10,
+  "text": "オオハカリ"
+ },
+ {
+  "offset": 177560,
+  "bytes": 14,
+  "text": "ワトウホウライ"
+ },
+ {
+  "offset": 177588,
+  "bytes": 16,
+  "text": "クラキリカゲヒデ"
+ },
+ {
+  "offset": 177620,
+  "bytes": 8,
+  "text": "ジンダチ"
+ },
+ {
+  "offset": 177640,
+  "bytes": 14,
+  "text": "フショウフメツ"
+ },
+ {
+  "offset": 177668,
+  "bytes": 16,
+  "text": "テンソンコウリン"
+ },
+ {
+  "offset": 177700,
+  "bytes": 14,
+  "text": "フウリンカザン"
+ },
+ {
+  "offset": 177716,
+  "bytes": 12,
+  "text": "シンゲンハイ"
+ },
+ {
+  "offset": 177740,
+  "bytes": 10,
+  "text": "ショウハイ"
+ },
+ {
+  "offset": 177760,
+  "bytes": 18,
+  "text": "セイヨウヤタガラス"
+ },
+ {
+  "offset": 177792,
+  "bytes": 16,
+  "text": "ゴクエンカグツチ"
+ },
+ {
+  "offset": 177824,
+  "bytes": 14,
+  "text": "ゴクラクアミダ"
+ },
+ {
+  "offset": 177852,
+  "bytes": 16,
+  "text": "キシュウクニトモ"
+ },
+ {
+  "offset": 177884,
+  "bytes": 18,
+  "text": "ホウゾウキッカテン"
+ },
+ {
+  "offset": 177916,
+  "bytes": 18,
+  "text": "ヒナタアメノウズメ"
+ },
+ {
+  "offset": 177948,
+  "bytes": 12,
+  "text": "ルセンゲッカ"
+ },
+ {
+  "offset": 177976,
+  "bytes": 8,
+  "text": "マイガサ"
+ },
+ {
+  "offset": 177996,
+  "bytes": 8,
+  "text": "バンガサ"
+ },
+ {
+  "offset": 178016,
+  "bytes": 18,
+  "text": "ルリベンテン・ナガ"
+ },
+ {
+  "offset": 178052,
+  "bytes": 20,
+  "text": "コノハナサクヤ・キク"
+ },
+ {
+  "offset": 178092,
+  "bytes": 22,
+  "text": "ニョイホウジュ・スミレ"
+ },
+ {
+  "offset": 178132,
+  "bytes": 18,
+  "text": "ケンビダマ・サクラ"
+ },
+ {
+  "offset": 178164,
+  "bytes": 14,
+  "text": "ケンダマ・ウメ"
+ },
+ {
+  "offset": 178192,
+  "bytes": 22,
+  "text": "エンコウビシャモンテン"
+ },
+ {
+  "offset": 178232,
+  "bytes": 14,
+  "text": "アメノムラクモ"
+ },
+ {
+  "offset": 178256,
+  "bytes": 18,
+  "text": "ヒメヅルイチモンジ"
+ },
+ {
+  "offset": 178288,
+  "bytes": 14,
+  "text": "シチシレイトウ"
+ },
+ {
+  "offset": 178316,
+  "bytes": 12,
+  "text": "シチツカトウ"
+ },
+ {
+  "offset": 178340,
+  "bytes": 16,
+  "text": "シンケンコトムケ"
+ },
+ {
+  "offset": 178372,
+  "bytes": 18,
+  "text": "レイケンフツミタマ"
+ },
+ {
+  "offset": 178408,
+  "bytes": 18,
+  "text": "ジュズマルツネツグ"
+ },
+ {
+  "offset": 178440,
+  "bytes": 14,
+  "text": "ビゼンチカカゲ"
+ },
+ {
+  "offset": 178468,
+  "bytes": 8,
+  "text": "ワザモノ"
+ },
+ {
+  "offset": 178488,
+  "bytes": 16,
+  "text": "ダイロクテンハリ"
+ },
+ {
+  "offset": 178520,
+  "bytes": 16,
+  "text": "オロチノアラマサ"
+ },
+ {
+  "offset": 178552,
+  "bytes": 24,
+  "text": "ミョウホウセンゴムラマサ"
+ },
+ {
+  "offset": 178596,
+  "bytes": 14,
+  "text": "ヘシギリハセベ"
+ },
+ {
+  "offset": 178628,
+  "bytes": 8,
+  "text": "オニキリ"
+ },
+ {
+  "offset": 178648,
+  "bytes": 14,
+  "text": "アマノヒロホコ"
+ },
+ {
+  "offset": 178676,
+  "bytes": 12,
+  "text": "アマノヌボコ"
+ },
+ {
+  "offset": 178704,
+  "bytes": 18,
+  "text": "ゴウキカイシュヤリ"
+ },
+ {
+  "offset": 178736,
+  "bytes": 12,
+  "text": "イクサカグラ"
+ },
+ {
+  "offset": 178760,
+  "bytes": 12,
+  "text": "フタマタボコ"
+ },
+ {
+  "offset": 178784,
+  "bytes": 18,
+  "text": "シンソウイソタケル"
+ },
+ {
+  "offset": 178820,
+  "bytes": 16,
+  "text": "エンソウスサノオ"
+ },
+ {
+  "offset": 178852,
+  "bytes": 12,
+  "text": "コウガヒエン"
+ },
+ {
+  "offset": 178880,
+  "bytes": 14,
+  "text": "セキリュウソウ"
+ },
+ {
+  "offset": 178904,
+  "bytes": 16,
+  "text": "ジュウモンジヤリ"
+ },
+ {
+  "offset": 178936,
+  "bytes": 8,
+  "text": "シンガン"
+ },
+ {
+  "offset": 178956,
+  "bytes": 8,
+  "text": "レイゲン"
+ },
+ {
+  "offset": 178976,
+  "bytes": 8,
+  "text": "センキン"
+ },
+ {
+  "offset": 178996,
+  "bytes": 6,
+  "text": "メキキ"
+ },
+ {
+  "offset": 179012,
+  "bytes": 6,
+  "text": "エトク"
+ },
+ {
+  "offset": 179028,
+  "bytes": 8,
+  "text": "セイエイ"
+ },
+ {
+  "offset": 179048,
+  "bytes": 8,
+  "text": "サイリン"
+ },
+ {
+  "offset": 179068,
+  "bytes": 8,
+  "text": "ゲキテイ"
+ },
+ {
+  "offset": 179088,
+  "bytes": 6,
+  "text": "ハチク"
+ },
+ {
+  "offset": 179104,
+  "bytes": 8,
+  "text": "ヤッカツ"
+ },
+ {
+  "offset": 179124,
+  "bytes": 6,
+  "text": "コラン"
+ },
+ {
+  "offset": 179140,
+  "bytes": 6,
+  "text": "アウン"
+ },
+ {
+  "offset": 179156,
+  "bytes": 10,
+  "text": "シンリュウ"
+ },
+ {
+  "offset": 179176,
+  "bytes": 10,
+  "text": "テンリュウ"
+ },
+ {
+  "offset": 179196,
+  "bytes": 8,
+  "text": "チリュウ"
+ },
+ {
+  "offset": 179216,
+  "bytes": 4,
+  "text": "イジ"
+ },
+ {
+  "offset": 179232,
+  "bytes": 8,
+  "text": "ランゲキ"
+ },
+ {
+  "offset": 179252,
+  "bytes": 6,
+  "text": "ドハツ"
+ },
+ {
+  "offset": 179268,
+  "bytes": 6,
+  "text": "ヒケン"
+ },
+ {
+  "offset": 179284,
+  "bytes": 6,
+  "text": "イアイ"
+ },
+ {
+  "offset": 179300,
+  "bytes": 12,
+  "text": "リッシノサイ"
+ },
+ {
+  "offset": 179328,
+  "bytes": 12,
+  "text": "シナンノサイ"
+ },
+ {
+  "offset": 179356,
+  "bytes": 14,
+  "text": "カイウンノサイ"
+ },
+ {
+  "offset": 179384,
+  "bytes": 12,
+  "text": "ヒテンノサイ"
+ },
+ {
+  "offset": 179412,
+  "bytes": 16,
+  "text": "シュンソクノサイ"
+ },
+ {
+  "offset": 179444,
+  "bytes": 12,
+  "text": "キセンノサイ"
+ },
+ {
+  "offset": 179472,
+  "bytes": 14,
+  "text": "ケンシュノサイ"
+ },
+ {
+  "offset": 179500,
+  "bytes": 14,
+  "text": "モウコウノサイ"
+ },
+ {
+  "offset": 179528,
+  "bytes": 14,
+  "text": "レンシンノサイ"
+ },
+ {
+  "offset": 179556,
+  "bytes": 14,
+  "text": "タンシンノサイ"
+ },
+ {
+  "offset": 179584,
+  "bytes": 12,
+  "text": "エイケツノギ"
+ },
+ {
+  "offset": 179612,
+  "bytes": 10,
+  "text": "シナンノギ"
+ },
+ {
+  "offset": 179636,
+  "bytes": 12,
+  "text": "カイウンノギ"
+ },
+ {
+  "offset": 179664,
+  "bytes": 10,
+  "text": "ヒテンノギ"
+ },
+ {
+  "offset": 179688,
+  "bytes": 14,
+  "text": "シュンソクノギ"
+ },
+ {
+  "offset": 179716,
+  "bytes": 10,
+  "text": "キセンノギ"
+ },
+ {
+  "offset": 179740,
+  "bytes": 12,
+  "text": "ケンシュノギ"
+ },
+ {
+  "offset": 179768,
+  "bytes": 12,
+  "text": "モウコウノギ"
+ },
+ {
+  "offset": 179796,
+  "bytes": 12,
+  "text": "レンシンノギ"
+ },
+ {
+  "offset": 179824,
+  "bytes": 12,
+  "text": "タンシンノギ"
+ },
+ {
+  "offset": 179852,
+  "bytes": 6,
+  "text": "リョウ"
+ },
+ {
+  "offset": 179904,
+  "bytes": 12,
+  "text": "オオヅツシャ"
+ },
+ {
+  "offset": 179928,
+  "bytes": 12,
+  "text": "ハジョウツイ"
+ },
+ {
+  "offset": 179952,
+  "bytes": 12,
+  "text": "テンテイシャ"
+ },
+ {
+  "offset": 179976,
+  "bytes": 10,
+  "text": "ジョウウン"
+ },
+ {
+  "offset": 179996,
+  "bytes": 8,
+  "text": "タカハシ"
+ },
+ {
+  "offset": 180016,
+  "bytes": 8,
+  "text": "ヨシテル"
+ },
+ {
+  "offset": 180036,
+  "bytes": 8,
+  "text": "アシカガ"
+ },
+ {
+  "offset": 180056,
+  "bytes": 8,
+  "text": "ヒサヒデ"
+ },
+ {
+  "offset": 180076,
+  "bytes": 8,
+  "text": "マツナガ"
+ },
+ {
+  "offset": 180096,
+  "bytes": 10,
+  "text": "キリガクレ"
+ },
+ {
+  "offset": 180116,
+  "bytes": 8,
+  "text": "ダンゾウ"
+ },
+ {
+  "offset": 180136,
+  "bytes": 12,
+  "text": "ギンパチロウ"
+ },
+ {
+  "offset": 180160,
+  "bytes": 8,
+  "text": "ロクロウ"
+ },
+ {
+  "offset": 180180,
+  "bytes": 8,
+  "text": "モチヅキ"
+ },
+ {
+  "offset": 180200,
+  "bytes": 8,
+  "text": "セイカイ"
+ },
+ {
+  "offset": 180220,
+  "bytes": 8,
+  "text": "クマワカ"
+ },
+ {
+  "offset": 180240,
+  "bytes": 4,
+  "text": "イサ"
+ },
+ {
+  "offset": 180256,
+  "bytes": 8,
+  "text": "ヨエモン"
+ },
+ {
+  "offset": 180280,
+  "bytes": 6,
+  "text": "アオチ"
+ },
+ {
+  "offset": 180296,
+  "bytes": 12,
+  "text": "マタイチロウ"
+ },
+ {
+  "offset": 180320,
+  "bytes": 8,
+  "text": "ナマスエ"
+ },
+ {
+  "offset": 180340,
+  "bytes": 6,
+  "text": "オツウ"
+ },
+ {
+  "offset": 180356,
+  "bytes": 8,
+  "text": "アヤヒメ"
+ },
+ {
+  "offset": 180376,
+  "bytes": 8,
+  "text": "イセヒメ"
+ },
+ {
+  "offset": 180396,
+  "bytes": 10,
+  "text": "サユリヒメ"
+ },
+ {
+  "offset": 180420,
+  "bytes": 6,
+  "text": "イトコ"
+ },
+ {
+  "offset": 180436,
+  "bytes": 8,
+  "text": "テンカイ"
+ },
+ {
+  "offset": 180456,
+  "bytes": 12,
+  "text": "ナンコウボウ"
+ },
+ {
+  "offset": 180480,
+  "bytes": 8,
+  "text": "ソウホウ"
+ },
+ {
+  "offset": 180500,
+  "bytes": 8,
+  "text": "タクアン"
+ },
+ {
+  "offset": 180520,
+  "bytes": 8,
+  "text": "スウデン"
+ },
+ {
+  "offset": 180540,
+  "bytes": 6,
+  "text": "イシン"
+ },
+ {
+  "offset": 180556,
+  "bytes": 8,
+  "text": "ショウキ"
+ },
+ {
+  "offset": 180576,
+  "bytes": 8,
+  "text": "カイセン"
+ },
+ {
+  "offset": 180596,
+  "bytes": 6,
+  "text": "サンサ"
+ },
+ {
+  "offset": 180612,
+  "bytes": 12,
+  "text": "ホンインボウ"
+ },
+ {
+  "offset": 180636,
+  "bytes": 8,
+  "text": "ツルヒメ"
+ },
+ {
+  "offset": 180656,
+  "bytes": 4,
+  "text": "チヨ"
+ },
+ {
+  "offset": 180672,
+  "bytes": 12,
+  "text": "ミョウリンニ"
+ },
+ {
+  "offset": 180696,
+  "bytes": 8,
+  "text": "ヨシオカ"
+ },
+ {
+  "offset": 180716,
+  "bytes": 6,
+  "text": "タツコ"
+ },
+ {
+  "offset": 180732,
+  "bytes": 14,
+  "text": "コショウショウ"
+ },
+ {
+  "offset": 180756,
+  "bytes": 10,
+  "text": "ジュウゾウ"
+ },
+ {
+  "offset": 180776,
+  "bytes": 6,
+  "text": "カケイ"
+ },
+ {
+  "offset": 180788,
+  "bytes": 10,
+  "text": "ドウジュン"
+ },
+ {
+  "offset": 180808,
+  "bytes": 8,
+  "text": "イガサキ"
+ },
+ {
+  "offset": 180828,
+  "bytes": 14,
+  "text": "ゼンジュウボウ"
+ },
+ {
+  "offset": 180852,
+  "bytes": 8,
+  "text": "スギタニ"
+ },
+ {
+  "offset": 180872,
+  "bytes": 8,
+  "text": "ヒサトキ"
+ },
+ {
+  "offset": 180892,
+  "bytes": 10,
+  "text": "タネガシマ"
+ },
+ {
+  "offset": 180912,
+  "bytes": 8,
+  "text": "スケナオ"
+ },
+ {
+  "offset": 180932,
+  "bytes": 8,
+  "text": "イナドメ"
+ },
+ {
+  "offset": 180952,
+  "bytes": 8,
+  "text": "チヨジョ"
+ },
+ {
+  "offset": 180972,
+  "bytes": 4,
+  "text": "ツネ"
+ },
+ {
+  "offset": 180984,
+  "bytes": 10,
+  "text": "ウスイヒメ"
+ },
+ {
+  "offset": 181004,
+  "bytes": 4,
+  "text": "トラ"
+ },
+ {
+  "offset": 181016,
+  "bytes": 6,
+  "text": "マリア"
+ },
+ {
+  "offset": 181024,
+  "bytes": 4,
+  "text": "コジ"
+ },
+ {
+  "offset": 181040,
+  "bytes": 6,
+  "text": "カシン"
+ },
+ {
+  "offset": 181056,
+  "bytes": 6,
+  "text": "サスケ"
+ },
+ {
+  "offset": 181072,
+  "bytes": 8,
+  "text": "サルトビ"
+ },
+ {
+  "offset": 181092,
+  "bytes": 6,
+  "text": "タンバ"
+ },
+ {
+  "offset": 181108,
+  "bytes": 6,
+  "text": "モモチ"
+ },
+ {
+  "offset": 181124,
+  "bytes": 6,
+  "text": "イスケ"
+ },
+ {
+  "offset": 181140,
+  "bytes": 10,
+  "text": "ニノクルワ"
+ },
+ {
+  "offset": 181160,
+  "bytes": 6,
+  "text": "ナガト"
+ },
+ {
+  "offset": 181176,
+  "bytes": 10,
+  "text": "フジバヤシ"
+ },
+ {
+  "offset": 181196,
+  "bytes": 8,
+  "text": "カイヒメ"
+ },
+ {
+  "offset": 181216,
+  "bytes": 4,
+  "text": "マツ"
+ },
+ {
+  "offset": 181232,
+  "bytes": 4,
+  "text": "イヌ"
+ },
+ {
+  "offset": 181244,
+  "bytes": 8,
+  "text": "オオウラ"
+ },
+ {
+  "offset": 181264,
+  "bytes": 4,
+  "text": "ナナ"
+ },
+ {
+  "offset": 181280,
+  "bytes": 8,
+  "text": "コマヒメ"
+ },
+ {
+  "offset": 181300,
+  "bytes": 14,
+  "text": "セキシュウサイ"
+ },
+ {
+  "offset": 181324,
+  "bytes": 8,
+  "text": "ツナシゲ"
+ },
+ {
+  "offset": 181344,
+  "bytes": 8,
+  "text": "モリヤス"
+ },
+ {
+  "offset": 181364,
+  "bytes": 6,
+  "text": "トザワ"
+ },
+ {
+  "offset": 181380,
+  "bytes": 6,
+  "text": "タヘエ"
+ },
+ {
+  "offset": 181412,
+  "bytes": 6,
+  "text": "ホシナ"
+ },
+ {
+  "offset": 181428,
+  "bytes": 10,
+  "text": "シカノスケ"
+ },
+ {
+  "offset": 181448,
+  "bytes": 8,
+  "text": "ヤマナカ"
+ },
+ {
+  "offset": 181468,
+  "bytes": 6,
+  "text": "タカダ"
+ },
+ {
+  "offset": 181484,
+  "bytes": 6,
+  "text": "コスケ"
+ },
+ {
+  "offset": 181500,
+  "bytes": 8,
+  "text": "タカノブ"
+ },
+ {
+  "offset": 181520,
+  "bytes": 12,
+  "text": "リュウゾウジ"
+ },
+ {
+  "offset": 181544,
+  "bytes": 4,
+  "text": "ゾク"
+ },
+ {
+  "offset": 181556,
+  "bytes": 6,
+  "text": "シノビ"
+ },
+ {
+  "offset": 181568,
+  "bytes": 8,
+  "text": "オンミツ"
+ },
+ {
+  "offset": 181588,
+  "bytes": 10,
+  "text": "ドッキマル"
+ },
+ {
+  "offset": 181608,
+  "bytes": 10,
+  "text": "ウママワリ"
+ },
+ {
+  "offset": 181628,
+  "bytes": 10,
+  "text": "ツカイバン"
+ },
+ {
+  "offset": 181648,
+  "bytes": 6,
+  "text": "モノミ"
+ },
+ {
+  "offset": 181664,
+  "bytes": 8,
+  "text": "アシガル"
+ },
+ {
+  "offset": 181684,
+  "bytes": 4,
+  "text": "ヒメ"
+ },
+ {
+  "offset": 181696,
+  "bytes": 10,
+  "text": "カブキモノ"
+ },
+ {
+  "offset": 181708,
+  "bytes": 12,
+  "text": "フクトウモク"
+ },
+ {
+  "offset": 181732,
+  "bytes": 8,
+  "text": "ロウニン"
+ },
+ {
+  "offset": 181744,
+  "bytes": 8,
+  "text": "ミンペイ"
+ },
+ {
+  "offset": 181764,
+  "bytes": 14,
+  "text": "オンミツガシラ"
+ },
+ {
+  "offset": 181788,
+  "bytes": 10,
+  "text": "ニダガシラ"
+ },
+ {
+  "offset": 181808,
+  "bytes": 10,
+  "text": "ジンガシラ"
+ },
+ {
+  "offset": 181828,
+  "bytes": 12,
+  "text": "シュビガシラ"
+ },
+ {
+  "offset": 181852,
+  "bytes": 14,
+  "text": "ツメショガシラ"
+ },
+ {
+  "offset": 181876,
+  "bytes": 12,
+  "text": "ヨウジンボウ"
+ },
+ {
+  "offset": 181900,
+  "bytes": 8,
+  "text": "トウモク"
+ },
+ {
+  "offset": 181920,
+  "bytes": 8,
+  "text": "カツトヨ"
+ },
+ {
+  "offset": 181940,
+  "bytes": 8,
+  "text": "ユキカゲ"
+ },
+ {
+  "offset": 181960,
+  "bytes": 8,
+  "text": "モトイエ"
+ },
+ {
+  "offset": 181980,
+  "bytes": 8,
+  "text": "マサアキ"
+ },
+ {
+  "offset": 182000,
+  "bytes": 8,
+  "text": "チカザネ"
+ },
+ {
+  "offset": 182028,
+  "bytes": 8,
+  "text": "チカナオ"
+ },
+ {
+  "offset": 182048,
+  "bytes": 8,
+  "text": "タダズミ"
+ },
+ {
+  "offset": 182084,
+  "bytes": 8,
+  "text": "チカヤス"
+ },
+ {
+  "offset": 182112,
+  "bytes": 8,
+  "text": "モトムネ"
+ },
+ {
+  "offset": 182132,
+  "bytes": 8,
+  "text": "ナオモリ"
+ },
+ {
+  "offset": 182152,
+  "bytes": 8,
+  "text": "ヤストモ"
+ },
+ {
+  "offset": 182172,
+  "bytes": 8,
+  "text": "ムネノブ"
+ },
+ {
+  "offset": 182192,
+  "bytes": 8,
+  "text": "ナガテル"
+ },
+ {
+  "offset": 182220,
+  "bytes": 8,
+  "text": "ユキマサ"
+ },
+ {
+  "offset": 182240,
+  "bytes": 8,
+  "text": "モトノブ"
+ },
+ {
+  "offset": 182260,
+  "bytes": 8,
+  "text": "ノブオキ"
+ },
+ {
+  "offset": 182280,
+  "bytes": 8,
+  "text": "ウジトシ"
+ },
+ {
+  "offset": 182300,
+  "bytes": 8,
+  "text": "ノリツラ"
+ },
+ {
+  "offset": 182320,
+  "bytes": 8,
+  "text": "カゲハル"
+ },
+ {
+  "offset": 182340,
+  "bytes": 8,
+  "text": "マサトシ"
+ },
+ {
+  "offset": 182360,
+  "bytes": 8,
+  "text": "シンスケ"
+ },
+ {
+  "offset": 182380,
+  "bytes": 8,
+  "text": "コヘイタ"
+ },
+ {
+  "offset": 182400,
+  "bytes": 8,
+  "text": "ヒデタカ"
+ },
+ {
+  "offset": 182420,
+  "bytes": 8,
+  "text": "ヒデトシ"
+ },
+ {
+  "offset": 182448,
+  "bytes": 8,
+  "text": "ヤスユキ"
+ },
+ {
+  "offset": 182468,
+  "bytes": 6,
+  "text": "イワミ"
+ },
+ {
+  "offset": 182484,
+  "bytes": 10,
+  "text": "ショウサイ"
+ },
+ {
+  "offset": 182504,
+  "bytes": 14,
+  "text": "スケジュウロウ"
+ },
+ {
+  "offset": 182528,
+  "bytes": 8,
+  "text": "ウジハル"
+ },
+ {
+  "offset": 182548,
+  "bytes": 8,
+  "text": "イエヨシ"
+ },
+ {
+  "offset": 182568,
+  "bytes": 8,
+  "text": "カツユキ"
+ },
+ {
+  "offset": 182588,
+  "bytes": 8,
+  "text": "ツラタツ"
+ },
+ {
+  "offset": 182608,
+  "bytes": 8,
+  "text": "ヨシハル"
+ },
+ {
+  "offset": 182628,
+  "bytes": 8,
+  "text": "カズモト"
+ },
+ {
+  "offset": 182648,
+  "bytes": 12,
+  "text": "ヒタチノスケ"
+ },
+ {
+  "offset": 182672,
+  "bytes": 8,
+  "text": "シゲハル"
+ },
+ {
+  "offset": 182692,
+  "bytes": 8,
+  "text": "カツテル"
+ },
+ {
+  "offset": 182712,
+  "bytes": 8,
+  "text": "ライレン"
+ },
+ {
+  "offset": 182732,
+  "bytes": 10,
+  "text": "ライリュウ"
+ },
+ {
+  "offset": 182752,
+  "bytes": 8,
+  "text": "ヨリミズ"
+ },
+ {
+  "offset": 182772,
+  "bytes": 8,
+  "text": "ヨリノブ"
+ },
+ {
+  "offset": 182792,
+  "bytes": 8,
+  "text": "ヨリツナ"
+ },
+ {
+  "offset": 182812,
+  "bytes": 8,
+  "text": "ヨリツグ"
+ },
+ {
+  "offset": 182832,
+  "bytes": 8,
+  "text": "ヨリチカ"
+ },
+ {
+  "offset": 182852,
+  "bytes": 8,
+  "text": "ヨリサダ"
+ },
+ {
+  "offset": 182872,
+  "bytes": 8,
+  "text": "ヨシロウ"
+ },
+ {
+  "offset": 182892,
+  "bytes": 8,
+  "text": "ヨシヤス"
+ },
+ {
+  "offset": 182920,
+  "bytes": 8,
+  "text": "ヨシムネ"
+ },
+ {
+  "offset": 182940,
+  "bytes": 8,
+  "text": "ヨシミツ"
+ },
+ {
+  "offset": 182976,
+  "bytes": 8,
+  "text": "ヨシマサ"
+ },
+ {
+  "offset": 182996,
+  "bytes": 8,
+  "text": "ヨシヒデ"
+ },
+ {
+  "offset": 183016,
+  "bytes": 8,
+  "text": "ヨシヒサ"
+ },
+ {
+  "offset": 183052,
+  "bytes": 8,
+  "text": "ヨシノブ"
+ },
+ {
+  "offset": 183072,
+  "bytes": 8,
+  "text": "ヨシナリ"
+ },
+ {
+  "offset": 183092,
+  "bytes": 8,
+  "text": "ヨシナガ"
+ },
+ {
+  "offset": 183112,
+  "bytes": 8,
+  "text": "ヨシナオ"
+ },
+ {
+  "offset": 183132,
+  "bytes": 8,
+  "text": "ヨシツグ"
+ },
+ {
+  "offset": 183152,
+  "bytes": 8,
+  "text": "ヨシタダ"
+ },
+ {
+  "offset": 183172,
+  "bytes": 8,
+  "text": "ヨシタケ"
+ },
+ {
+  "offset": 183192,
+  "bytes": 8,
+  "text": "ヨシタカ"
+ },
+ {
+  "offset": 183212,
+  "bytes": 8,
+  "text": "ヨシシゲ"
+ },
+ {
+  "offset": 183232,
+  "bytes": 8,
+  "text": "ヨシキヨ"
+ },
+ {
+  "offset": 183252,
+  "bytes": 8,
+  "text": "ヨシカツ"
+ },
+ {
+  "offset": 183272,
+  "bytes": 8,
+  "text": "ヨシカタ"
+ },
+ {
+  "offset": 183292,
+  "bytes": 8,
+  "text": "ヨシカゲ"
+ },
+ {
+  "offset": 183312,
+  "bytes": 8,
+  "text": "ヨシアキ"
+ },
+ {
+  "offset": 183332,
+  "bytes": 10,
+  "text": "ヨシアキラ"
+ },
+ {
+  "offset": 183352,
+  "bytes": 8,
+  "text": "ユキヒロ"
+ },
+ {
+  "offset": 183372,
+  "bytes": 8,
+  "text": "ユキナガ"
+ },
+ {
+  "offset": 183392,
+  "bytes": 8,
+  "text": "ユキシゲ"
+ },
+ {
+  "offset": 183412,
+  "bytes": 12,
+  "text": "ユウウンケン"
+ },
+ {
+  "offset": 183436,
+  "bytes": 8,
+  "text": "ヤタロウ"
+ },
+ {
+  "offset": 183464,
+  "bytes": 8,
+  "text": "ヤスマサ"
+ },
+ {
+  "offset": 183484,
+  "bytes": 8,
+  "text": "ヤスヒロ"
+ },
+ {
+  "offset": 183504,
+  "bytes": 8,
+  "text": "ヤスハル"
+ },
+ {
+  "offset": 183524,
+  "bytes": 8,
+  "text": "ヤスナガ"
+ },
+ {
+  "offset": 183544,
+  "bytes": 8,
+  "text": "ヤスツナ"
+ },
+ {
+  "offset": 183564,
+  "bytes": 8,
+  "text": "ヤスタダ"
+ },
+ {
+  "offset": 183584,
+  "bytes": 8,
+  "text": "ヤスサト"
+ },
+ {
+  "offset": 183604,
+  "bytes": 8,
+  "text": "ヤスカツ"
+ },
+ {
+  "offset": 183624,
+  "bytes": 8,
+  "text": "ヤスイエ"
+ },
+ {
+  "offset": 183644,
+  "bytes": 8,
+  "text": "モリマサ"
+ },
+ {
+  "offset": 183664,
+  "bytes": 8,
+  "text": "モリノブ"
+ },
+ {
+  "offset": 183684,
+  "bytes": 8,
+  "text": "モリナリ"
+ },
+ {
+  "offset": 183704,
+  "bytes": 8,
+  "text": "モリトモ"
+ },
+ {
+  "offset": 183724,
+  "bytes": 8,
+  "text": "モリツナ"
+ },
+ {
+  "offset": 183744,
+  "bytes": 8,
+  "text": "モリチカ"
+ },
+ {
+  "offset": 183764,
+  "bytes": 8,
+  "text": "モリシゲ"
+ },
+ {
+  "offset": 183784,
+  "bytes": 6,
+  "text": "モヘエ"
+ },
+ {
+  "offset": 183800,
+  "bytes": 8,
+  "text": "モトヨシ"
+ },
+ {
+  "offset": 183820,
+  "bytes": 8,
+  "text": "モトツナ"
+ },
+ {
+  "offset": 183840,
+  "bytes": 8,
+  "text": "モトタダ"
+ },
+ {
+  "offset": 183860,
+  "bytes": 8,
+  "text": "ムラシゲ"
+ },
+ {
+  "offset": 183880,
+  "bytes": 8,
+  "text": "ムネノリ"
+ },
+ {
+  "offset": 183900,
+  "bytes": 8,
+  "text": "ムネザネ"
+ },
+ {
+  "offset": 183920,
+  "bytes": 8,
+  "text": "ムネカツ"
+ },
+ {
+  "offset": 183940,
+  "bytes": 6,
+  "text": "ミンブ"
+ },
+ {
+  "offset": 183956,
+  "bytes": 10,
+  "text": "ミノノカミ"
+ },
+ {
+  "offset": 183976,
+  "bytes": 8,
+  "text": "ミツヤス"
+ },
+ {
+  "offset": 183996,
+  "bytes": 8,
+  "text": "ミツハル"
+ },
+ {
+  "offset": 184016,
+  "bytes": 8,
+  "text": "ミツナガ"
+ },
+ {
+  "offset": 184036,
+  "bytes": 8,
+  "text": "ミツナオ"
+ },
+ {
+  "offset": 184056,
+  "bytes": 8,
+  "text": "ミツシゲ"
+ },
+ {
+  "offset": 184076,
+  "bytes": 8,
+  "text": "ミツウジ"
+ },
+ {
+  "offset": 184096,
+  "bytes": 8,
+  "text": "ミチヤス"
+ },
+ {
+  "offset": 184116,
+  "bytes": 12,
+  "text": "ミカワノカミ"
+ },
+ {
+  "offset": 184140,
+  "bytes": 8,
+  "text": "マタベエ"
+ },
+ {
+  "offset": 184160,
+  "bytes": 8,
+  "text": "マサヨリ"
+ },
+ {
+  "offset": 184180,
+  "bytes": 6,
+  "text": "マサヨ"
+ },
+ {
+  "offset": 184196,
+  "bytes": 8,
+  "text": "マサユキ"
+ },
+ {
+  "offset": 184216,
+  "bytes": 8,
+  "text": "マサヤス"
+ },
+ {
+  "offset": 184236,
+  "bytes": 8,
+  "text": "マサヒサ"
+ },
+ {
+  "offset": 184256,
+  "bytes": 8,
+  "text": "マサノリ"
+ },
+ {
+  "offset": 184284,
+  "bytes": 8,
+  "text": "マサノブ"
+ },
+ {
+  "offset": 184304,
+  "bytes": 8,
+  "text": "マサナリ"
+ },
+ {
+  "offset": 184324,
+  "bytes": 8,
+  "text": "マサトヨ"
+ },
+ {
+  "offset": 184344,
+  "bytes": 8,
+  "text": "マサテル"
+ },
+ {
+  "offset": 184364,
+  "bytes": 8,
+  "text": "マサツグ"
+ },
+ {
+  "offset": 184384,
+  "bytes": 8,
+  "text": "マサチカ"
+ },
+ {
+  "offset": 184404,
+  "bytes": 8,
+  "text": "マサタネ"
+ },
+ {
+  "offset": 184424,
+  "bytes": 8,
+  "text": "マサタカ"
+ },
+ {
+  "offset": 184444,
+  "bytes": 8,
+  "text": "マサズミ"
+ },
+ {
+  "offset": 184464,
+  "bytes": 8,
+  "text": "マサシゲ"
+ },
+ {
+  "offset": 184484,
+  "bytes": 8,
+  "text": "マサキヨ"
+ },
+ {
+  "offset": 184512,
+  "bytes": 8,
+  "text": "マサカゲ"
+ },
+ {
+  "offset": 184532,
+  "bytes": 8,
+  "text": "マサイエ"
+ },
+ {
+  "offset": 184552,
+  "bytes": 8,
+  "text": "マゴロク"
+ },
+ {
+  "offset": 184572,
+  "bytes": 8,
+  "text": "マゴベエ"
+ },
+ {
+  "offset": 184592,
+  "bytes": 8,
+  "text": "ボクゼン"
+ },
+ {
+  "offset": 184612,
+  "bytes": 8,
+  "text": "フジタカ"
+ },
+ {
+  "offset": 184632,
+  "bytes": 8,
+  "text": "フサモト"
+ },
+ {
+  "offset": 184652,
+  "bytes": 8,
+  "text": "ヒロヒデ"
+ },
+ {
+  "offset": 184672,
+  "bytes": 8,
+  "text": "ヒロテル"
+ },
+ {
+  "offset": 184692,
+  "bytes": 8,
+  "text": "ヒロタカ"
+ },
+ {
+  "offset": 184712,
+  "bytes": 8,
+  "text": "ヒロイエ"
+ },
+ {
+  "offset": 184732,
+  "bytes": 8,
+  "text": "ヒョウブ"
+ },
+ {
+  "offset": 184752,
+  "bytes": 8,
+  "text": "ヒデヨリ"
+ },
+ {
+  "offset": 184772,
+  "bytes": 8,
+  "text": "ヒデヤス"
+ },
+ {
+  "offset": 184792,
+  "bytes": 8,
+  "text": "ヒデモト"
+ },
+ {
+  "offset": 184812,
+  "bytes": 8,
+  "text": "ヒデムネ"
+ },
+ {
+  "offset": 184832,
+  "bytes": 8,
+  "text": "ヒデミツ"
+ },
+ {
+  "offset": 184852,
+  "bytes": 8,
+  "text": "ヒデマサ"
+ },
+ {
+  "offset": 184872,
+  "bytes": 8,
+  "text": "ヒデヒサ"
+ },
+ {
+  "offset": 184892,
+  "bytes": 8,
+  "text": "ヒデノリ"
+ },
+ {
+  "offset": 184912,
+  "bytes": 8,
+  "text": "ヒデナガ"
+ },
+ {
+  "offset": 184932,
+  "bytes": 8,
+  "text": "ヒデツナ"
+ },
+ {
+  "offset": 184952,
+  "bytes": 8,
+  "text": "ヒデツグ"
+ },
+ {
+  "offset": 184972,
+  "bytes": 8,
+  "text": "ヒデタダ"
+ },
+ {
+  "offset": 184992,
+  "bytes": 8,
+  "text": "ヒデイエ"
+ },
+ {
+  "offset": 185020,
+  "bytes": 8,
+  "text": "ヒデアキ"
+ },
+ {
+  "offset": 185040,
+  "bytes": 16,
+  "text": "ビッチュウノカミ"
+ },
+ {
+  "offset": 185068,
+  "bytes": 10,
+  "text": "ビッチュウ"
+ },
+ {
+  "offset": 185088,
+  "bytes": 8,
+  "text": "ヒサトラ"
+ },
+ {
+  "offset": 185108,
+  "bytes": 8,
+  "text": "ヒサタカ"
+ },
+ {
+  "offset": 185128,
+  "bytes": 8,
+  "text": "ハンベエ"
+ },
+ {
+  "offset": 185148,
+  "bytes": 8,
+  "text": "ハルフサ"
+ },
+ {
+  "offset": 185168,
+  "bytes": 8,
+  "text": "ハルナガ"
+ },
+ {
+  "offset": 185188,
+  "bytes": 8,
+  "text": "ハルタダ"
+ },
+ {
+  "offset": 185208,
+  "bytes": 8,
+  "text": "ノリヨリ"
+ },
+ {
+  "offset": 185228,
+  "bytes": 8,
+  "text": "ノリヒデ"
+ },
+ {
+  "offset": 185248,
+  "bytes": 8,
+  "text": "ノリサダ"
+ },
+ {
+  "offset": 185268,
+  "bytes": 8,
+  "text": "ノブユキ"
+ },
+ {
+  "offset": 185288,
+  "bytes": 8,
+  "text": "ノブヤス"
+ },
+ {
+  "offset": 185308,
+  "bytes": 8,
+  "text": "ノブモリ"
+ },
+ {
+  "offset": 185328,
+  "bytes": 8,
+  "text": "ノブミツ"
+ },
+ {
+  "offset": 185348,
+  "bytes": 8,
+  "text": "ノブマサ"
+ },
+ {
+  "offset": 185368,
+  "bytes": 8,
+  "text": "ノブフサ"
+ },
+ {
+  "offset": 185388,
+  "bytes": 8,
+  "text": "ノブハル"
+ },
+ {
+  "offset": 185408,
+  "bytes": 8,
+  "text": "ノブトヨ"
+ },
+ {
+  "offset": 185428,
+  "bytes": 8,
+  "text": "ノブトモ"
+ },
+ {
+  "offset": 185448,
+  "bytes": 8,
+  "text": "ノブツナ"
+ },
+ {
+  "offset": 185468,
+  "bytes": 8,
+  "text": "ノブチカ"
+ },
+ {
+  "offset": 185488,
+  "bytes": 8,
+  "text": "ノブタダ"
+ },
+ {
+  "offset": 185516,
+  "bytes": 8,
+  "text": "ノブシゲ"
+ },
+ {
+  "offset": 185536,
+  "bytes": 8,
+  "text": "ノブザネ"
+ },
+ {
+  "offset": 185556,
+  "bytes": 8,
+  "text": "ノブキミ"
+ },
+ {
+  "offset": 185576,
+  "bytes": 8,
+  "text": "ノブカド"
+ },
+ {
+  "offset": 185596,
+  "bytes": 8,
+  "text": "ノブカツ"
+ },
+ {
+  "offset": 185616,
+  "bytes": 8,
+  "text": "ナリマサ"
+ },
+ {
+  "offset": 185636,
+  "bytes": 8,
+  "text": "ナリヒデ"
+ },
+ {
+  "offset": 185656,
+  "bytes": 8,
+  "text": "ナガヨリ"
+ },
+ {
+  "offset": 185676,
+  "bytes": 8,
+  "text": "ナガヨシ"
+ },
+ {
+  "offset": 185696,
+  "bytes": 8,
+  "text": "ナガユキ"
+ },
+ {
+  "offset": 185716,
+  "bytes": 8,
+  "text": "ナガヤス"
+ },
+ {
+  "offset": 185736,
+  "bytes": 8,
+  "text": "ナガモリ"
+ },
+ {
+  "offset": 185756,
+  "bytes": 8,
+  "text": "ナガヒデ"
+ },
+ {
+  "offset": 185776,
+  "bytes": 8,
+  "text": "ナガノリ"
+ },
+ {
+  "offset": 185804,
+  "bytes": 8,
+  "text": "ナガチカ"
+ },
+ {
+  "offset": 185824,
+  "bytes": 8,
+  "text": "ナガタダ"
+ },
+ {
+  "offset": 185844,
+  "bytes": 8,
+  "text": "ナガシゲ"
+ },
+ {
+  "offset": 185864,
+  "bytes": 8,
+  "text": "ナガザネ"
+ },
+ {
+  "offset": 185884,
+  "bytes": 8,
+  "text": "ナガアツ"
+ },
+ {
+  "offset": 185904,
+  "bytes": 8,
+  "text": "ナオヨリ"
+ },
+ {
+  "offset": 185924,
+  "bytes": 8,
+  "text": "ナオヤス"
+ },
+ {
+  "offset": 185944,
+  "bytes": 8,
+  "text": "ナオマサ"
+ },
+ {
+  "offset": 185964,
+  "bytes": 8,
+  "text": "ナオヒデ"
+ },
+ {
+  "offset": 185984,
+  "bytes": 8,
+  "text": "ナオノリ"
+ },
+ {
+  "offset": 186004,
+  "bytes": 8,
+  "text": "ナオツネ"
+ },
+ {
+  "offset": 186032,
+  "bytes": 8,
+  "text": "ナオタカ"
+ },
+ {
+  "offset": 186052,
+  "bytes": 8,
+  "text": "ナオズミ"
+ },
+ {
+  "offset": 186080,
+  "bytes": 8,
+  "text": "ナオシゲ"
+ },
+ {
+  "offset": 186100,
+  "bytes": 8,
+  "text": "ナオサダ"
+ },
+ {
+  "offset": 186120,
+  "bytes": 10,
+  "text": "トラノスケ"
+ },
+ {
+  "offset": 186140,
+  "bytes": 8,
+  "text": "トヨヒサ"
+ },
+ {
+  "offset": 186160,
+  "bytes": 8,
+  "text": "トヨウジ"
+ },
+ {
+  "offset": 186180,
+  "bytes": 8,
+  "text": "トモミチ"
+ },
+ {
+  "offset": 186200,
+  "bytes": 8,
+  "text": "トモノブ"
+ },
+ {
+  "offset": 186220,
+  "bytes": 12,
+  "text": "ズショノスケ"
+ },
+ {
+  "offset": 186244,
+  "bytes": 8,
+  "text": "トシミツ"
+ },
+ {
+  "offset": 186264,
+  "bytes": 8,
+  "text": "トシヒサ"
+ },
+ {
+  "offset": 186284,
+  "bytes": 8,
+  "text": "トシナガ"
+ },
+ {
+  "offset": 186304,
+  "bytes": 8,
+  "text": "トシツネ"
+ },
+ {
+  "offset": 186324,
+  "bytes": 10,
+  "text": "ドウキュウ"
+ },
+ {
+  "offset": 186344,
+  "bytes": 8,
+  "text": "テルモト"
+ },
+ {
+  "offset": 186364,
+  "bytes": 8,
+  "text": "テルマサ"
+ },
+ {
+  "offset": 186384,
+  "bytes": 8,
+  "text": "テルズミ"
+ },
+ {
+  "offset": 186404,
+  "bytes": 8,
+  "text": "ツネナガ"
+ },
+ {
+  "offset": 186424,
+  "bytes": 8,
+  "text": "ツネオキ"
+ },
+ {
+  "offset": 186444,
+  "bytes": 8,
+  "text": "ツナモト"
+ },
+ {
+  "offset": 186464,
+  "bytes": 8,
+  "text": "ツナチカ"
+ },
+ {
+  "offset": 186484,
+  "bytes": 10,
+  "text": "チュウコウ"
+ },
+ {
+  "offset": 186504,
+  "bytes": 8,
+  "text": "チカヨシ"
+ },
+ {
+  "offset": 186524,
+  "bytes": 8,
+  "text": "チカノリ"
+ },
+ {
+  "offset": 186544,
+  "bytes": 10,
+  "text": "ダンエモン"
+ },
+ {
+  "offset": 186568,
+  "bytes": 8,
+  "text": "タメヒロ"
+ },
+ {
+  "offset": 186588,
+  "bytes": 6,
+  "text": "タノモ"
+ },
+ {
+  "offset": 186604,
+  "bytes": 8,
+  "text": "タネナガ"
+ },
+ {
+  "offset": 186624,
+  "bytes": 8,
+  "text": "タツオキ"
+ },
+ {
+  "offset": 186644,
+  "bytes": 8,
+  "text": "タダヨシ"
+ },
+ {
+  "offset": 186664,
+  "bytes": 6,
+  "text": "タダヨ"
+ },
+ {
+  "offset": 186680,
+  "bytes": 8,
+  "text": "タダモト"
+ },
+ {
+  "offset": 186700,
+  "bytes": 8,
+  "text": "タダムネ"
+ },
+ {
+  "offset": 186720,
+  "bytes": 8,
+  "text": "タダザネ"
+ },
+ {
+  "offset": 186740,
+  "bytes": 8,
+  "text": "タダマサ"
+ },
+ {
+  "offset": 186760,
+  "bytes": 8,
+  "text": "タダナガ"
+ },
+ {
+  "offset": 186780,
+  "bytes": 8,
+  "text": "タダナオ"
+ },
+ {
+  "offset": 186800,
+  "bytes": 8,
+  "text": "タダトモ"
+ },
+ {
+  "offset": 186820,
+  "bytes": 8,
+  "text": "タダトシ"
+ },
+ {
+  "offset": 186840,
+  "bytes": 8,
+  "text": "タダテル"
+ },
+ {
+  "offset": 186860,
+  "bytes": 8,
+  "text": "タダツネ"
+ },
+ {
+  "offset": 186880,
+  "bytes": 8,
+  "text": "タダツグ"
+ },
+ {
+  "offset": 186900,
+  "bytes": 8,
+  "text": "タダチカ"
+ },
+ {
+  "offset": 186920,
+  "bytes": 8,
+  "text": "タダタカ"
+ },
+ {
+  "offset": 186940,
+  "bytes": 8,
+  "text": "タダスケ"
+ },
+ {
+  "offset": 186960,
+  "bytes": 8,
+  "text": "タダシゲ"
+ },
+ {
+  "offset": 186980,
+  "bytes": 8,
+  "text": "タダオキ"
+ },
+ {
+  "offset": 187000,
+  "bytes": 8,
+  "text": "タダアキ"
+ },
+ {
+  "offset": 187020,
+  "bytes": 8,
+  "text": "タケヨシ"
+ },
+ {
+  "offset": 187040,
+  "bytes": 8,
+  "text": "タカヒロ"
+ },
+ {
+  "offset": 187060,
+  "bytes": 8,
+  "text": "タカトラ"
+ },
+ {
+  "offset": 187080,
+  "bytes": 8,
+  "text": "タカツグ"
+ },
+ {
+  "offset": 187100,
+  "bytes": 8,
+  "text": "スケヤス"
+ },
+ {
+  "offset": 187120,
+  "bytes": 8,
+  "text": "スケタダ"
+ },
+ {
+  "offset": 187140,
+  "bytes": 12,
+  "text": "シンパチロウ"
+ },
+ {
+  "offset": 187164,
+  "bytes": 8,
+  "text": "ジンスケ"
+ },
+ {
+  "offset": 187184,
+  "bytes": 10,
+  "text": "ショウベエ"
+ },
+ {
+  "offset": 187204,
+  "bytes": 10,
+  "text": "ショウジュ"
+ },
+ {
+  "offset": 187224,
+  "bytes": 10,
+  "text": "ショウゲン"
+ },
+ {
+  "offset": 187244,
+  "bytes": 10,
+  "text": "ジュンケイ"
+ },
+ {
+  "offset": 187272,
+  "bytes": 8,
+  "text": "シゲヤス"
+ },
+ {
+  "offset": 187292,
+  "bytes": 8,
+  "text": "シゲモト"
+ },
+ {
+  "offset": 187312,
+  "bytes": 8,
+  "text": "シゲマサ"
+ },
+ {
+  "offset": 187332,
+  "bytes": 8,
+  "text": "シゲノリ"
+ },
+ {
+  "offset": 187352,
+  "bytes": 8,
+  "text": "シゲナリ"
+ },
+ {
+  "offset": 187380,
+  "bytes": 8,
+  "text": "シゲナガ"
+ },
+ {
+  "offset": 187416,
+  "bytes": 8,
+  "text": "シゲトモ"
+ },
+ {
+  "offset": 187436,
+  "bytes": 8,
+  "text": "シゲザネ"
+ },
+ {
+  "offset": 187456,
+  "bytes": 8,
+  "text": "シゲカタ"
+ },
+ {
+  "offset": 187476,
+  "bytes": 8,
+  "text": "シゲイエ"
+ },
+ {
+  "offset": 187496,
+  "bytes": 10,
+  "text": "サマノスケ"
+ },
+ {
+  "offset": 187516,
+  "bytes": 8,
+  "text": "サトイエ"
+ },
+ {
+  "offset": 187536,
+  "bytes": 8,
+  "text": "サダユキ"
+ },
+ {
+  "offset": 187556,
+  "bytes": 8,
+  "text": "サダユウ"
+ },
+ {
+  "offset": 187576,
+  "bytes": 8,
+  "text": "サダミツ"
+ },
+ {
+  "offset": 187596,
+  "bytes": 8,
+  "text": "サダナガ"
+ },
+ {
+  "offset": 187616,
+  "bytes": 8,
+  "text": "サダツグ"
+ },
+ {
+  "offset": 187636,
+  "bytes": 8,
+  "text": "サダカツ"
+ },
+ {
+  "offset": 187656,
+  "bytes": 8,
+  "text": "サダオキ"
+ },
+ {
+  "offset": 187676,
+  "bytes": 8,
+  "text": "サイゾウ"
+ },
+ {
+  "offset": 187696,
+  "bytes": 6,
+  "text": "コロク"
+ },
+ {
+  "offset": 187712,
+  "bytes": 8,
+  "text": "コレタダ"
+ },
+ {
+  "offset": 187732,
+  "bytes": 12,
+  "text": "コジュウロウ"
+ },
+ {
+  "offset": 187756,
+  "bytes": 6,
+  "text": "ゲンパ"
+ },
+ {
+  "offset": 187772,
+  "bytes": 10,
+  "text": "ゲンシロウ"
+ },
+ {
+  "offset": 187792,
+  "bytes": 10,
+  "text": "ケイジュン"
+ },
+ {
+  "offset": 187812,
+  "bytes": 8,
+  "text": "クニツグ"
+ },
+ {
+  "offset": 187832,
+  "bytes": 14,
+  "text": "キュウザブロウ"
+ },
+ {
+  "offset": 187856,
+  "bytes": 8,
+  "text": "キヨマサ"
+ },
+ {
+  "offset": 187876,
+  "bytes": 8,
+  "text": "キヨヒデ"
+ },
+ {
+  "offset": 187896,
+  "bytes": 8,
+  "text": "キヨツナ"
+ },
+ {
+  "offset": 187916,
+  "bytes": 8,
+  "text": "カンベエ"
+ },
+ {
+  "offset": 187936,
+  "bytes": 8,
+  "text": "カンスケ"
+ },
+ {
+  "offset": 187956,
+  "bytes": 6,
+  "text": "カモン"
+ },
+ {
+  "offset": 187972,
+  "bytes": 8,
+  "text": "カネスケ"
+ },
+ {
+  "offset": 187992,
+  "bytes": 8,
+  "text": "カネアキ"
+ },
+ {
+  "offset": 188012,
+  "bytes": 8,
+  "text": "カツヨリ"
+ },
+ {
+  "offset": 188032,
+  "bytes": 8,
+  "text": "カツモト"
+ },
+ {
+  "offset": 188052,
+  "bytes": 8,
+  "text": "カツミツ"
+ },
+ {
+  "offset": 188072,
+  "bytes": 8,
+  "text": "カツマサ"
+ },
+ {
+  "offset": 188092,
+  "bytes": 8,
+  "text": "カツナリ"
+ },
+ {
+  "offset": 188120,
+  "bytes": 8,
+  "text": "カツナガ"
+ },
+ {
+  "offset": 188140,
+  "bytes": 8,
+  "text": "カツサダ"
+ },
+ {
+  "offset": 188160,
+  "bytes": 8,
+  "text": "カズマス"
+ },
+ {
+  "offset": 188188,
+  "bytes": 8,
+  "text": "カズマサ"
+ },
+ {
+  "offset": 188208,
+  "bytes": 8,
+  "text": "カズヒデ"
+ },
+ {
+  "offset": 188228,
+  "bytes": 8,
+  "text": "カズトヨ"
+ },
+ {
+  "offset": 188248,
+  "bytes": 8,
+  "text": "カズタダ"
+ },
+ {
+  "offset": 188268,
+  "bytes": 8,
+  "text": "カズアキ"
+ },
+ {
+  "offset": 188288,
+  "bytes": 8,
+  "text": "カゲヨリ"
+ },
+ {
+  "offset": 188308,
+  "bytes": 8,
+  "text": "カゲモチ"
+ },
+ {
+  "offset": 188328,
+  "bytes": 8,
+  "text": "カゲムネ"
+ },
+ {
+  "offset": 188348,
+  "bytes": 8,
+  "text": "カゲノリ"
+ },
+ {
+  "offset": 188368,
+  "bytes": 8,
+  "text": "カゲツナ"
+ },
+ {
+  "offset": 188388,
+  "bytes": 8,
+  "text": "カゲツグ"
+ },
+ {
+  "offset": 188408,
+  "bytes": 8,
+  "text": "カゲタダ"
+ },
+ {
+  "offset": 188428,
+  "bytes": 8,
+  "text": "カゲタケ"
+ },
+ {
+  "offset": 188448,
+  "bytes": 8,
+  "text": "カゲカツ"
+ },
+ {
+  "offset": 188468,
+  "bytes": 8,
+  "text": "カゲカタ"
+ },
+ {
+  "offset": 188488,
+  "bytes": 8,
+  "text": "カゲイエ"
+ },
+ {
+  "offset": 188508,
+  "bytes": 10,
+  "text": "カゲアキラ"
+ },
+ {
+  "offset": 188528,
+  "bytes": 8,
+  "text": "カクケン"
+ },
+ {
+  "offset": 188548,
+  "bytes": 6,
+  "text": "エケイ"
+ },
+ {
+  "offset": 188564,
+  "bytes": 8,
+  "text": "ウジヨシ"
+ },
+ {
+  "offset": 188584,
+  "bytes": 8,
+  "text": "ウジミツ"
+ },
+ {
+  "offset": 188604,
+  "bytes": 8,
+  "text": "ウジマサ"
+ },
+ {
+  "offset": 188624,
+  "bytes": 8,
+  "text": "ウジフサ"
+ },
+ {
+  "offset": 188644,
+  "bytes": 8,
+  "text": "ウジノリ"
+ },
+ {
+  "offset": 188664,
+  "bytes": 8,
+  "text": "ウジナガ"
+ },
+ {
+  "offset": 188684,
+  "bytes": 8,
+  "text": "ウジナオ"
+ },
+ {
+  "offset": 188704,
+  "bytes": 8,
+  "text": "ウジテル"
+ },
+ {
+  "offset": 188724,
+  "bytes": 8,
+  "text": "ウジタダ"
+ },
+ {
+  "offset": 188744,
+  "bytes": 8,
+  "text": "ウジタカ"
+ },
+ {
+  "offset": 188764,
+  "bytes": 8,
+  "text": "ウジシゲ"
+ },
+ {
+  "offset": 188784,
+  "bytes": 8,
+  "text": "ウジサト"
+ },
+ {
+  "offset": 188804,
+  "bytes": 10,
+  "text": "イヨノカミ"
+ },
+ {
+  "offset": 188824,
+  "bytes": 8,
+  "text": "イッテツ"
+ },
+ {
+  "offset": 188844,
+  "bytes": 8,
+  "text": "イエマサ"
+ },
+ {
+  "offset": 188864,
+  "bytes": 8,
+  "text": "イエヒサ"
+ },
+ {
+  "offset": 188884,
+  "bytes": 8,
+  "text": "イエツグ"
+ },
+ {
+  "offset": 188904,
+  "bytes": 8,
+  "text": "イエタダ"
+ },
+ {
+  "offset": 188924,
+  "bytes": 8,
+  "text": "アリナガ"
+ },
+ {
+  "offset": 188944,
+  "bytes": 8,
+  "text": "アリノブ"
+ },
+ {
+  "offset": 188964,
+  "bytes": 6,
+  "text": "カガワ"
+ },
+ {
+  "offset": 188980,
+  "bytes": 6,
+  "text": "オジマ"
+ },
+ {
+  "offset": 188996,
+  "bytes": 4,
+  "text": "キラ"
+ },
+ {
+  "offset": 189012,
+  "bytes": 6,
+  "text": "クワナ"
+ },
+ {
+  "offset": 189028,
+  "bytes": 8,
+  "text": "ヒサタケ"
+ },
+ {
+  "offset": 189048,
+  "bytes": 4,
+  "text": "タニ"
+ },
+ {
+  "offset": 189060,
+  "bytes": 8,
+  "text": "フクドメ"
+ },
+ {
+  "offset": 189080,
+  "bytes": 6,
+  "text": "ヨシダ"
+ },
+ {
+  "offset": 189096,
+  "bytes": 10,
+  "text": "コウソカベ"
+ },
+ {
+  "offset": 189120,
+  "bytes": 6,
+  "text": "ミウラ"
+ },
+ {
+  "offset": 189136,
+  "bytes": 4,
+  "text": "クノ"
+ },
+ {
+  "offset": 189152,
+  "bytes": 4,
+  "text": "ユイ"
+ },
+ {
+  "offset": 189168,
+  "bytes": 6,
+  "text": "ウドノ"
+ },
+ {
+  "offset": 189184,
+  "bytes": 8,
+  "text": "カンバラ"
+ },
+ {
+  "offset": 189204,
+  "bytes": 6,
+  "text": "イハラ"
+ },
+ {
+  "offset": 189220,
+  "bytes": 8,
+  "text": "アサヒナ"
+ },
+ {
+  "offset": 189240,
+  "bytes": 4,
+  "text": "セナ"
+ },
+ {
+  "offset": 189256,
+  "bytes": 6,
+  "text": "イイオ"
+ },
+ {
+  "offset": 189272,
+  "bytes": 8,
+  "text": "コンドウ"
+ },
+ {
+  "offset": 189292,
+  "bytes": 6,
+  "text": "アサイ"
+ },
+ {
+  "offset": 189300,
+  "bytes": 8,
+  "text": "カワジリ"
+ },
+ {
+  "offset": 189320,
+  "bytes": 8,
+  "text": "カワキタ"
+ },
+ {
+  "offset": 189340,
+  "bytes": 6,
+  "text": "ムトウ"
+ },
+ {
+  "offset": 189356,
+  "bytes": 6,
+  "text": "ジンボ"
+ },
+ {
+  "offset": 189372,
+  "bytes": 8,
+  "text": "ハイゴウ"
+ },
+ {
+  "offset": 189392,
+  "bytes": 6,
+  "text": "チョウ"
+ },
+ {
+  "offset": 189404,
+  "bytes": 6,
+  "text": "ヤスイ"
+ },
+ {
+  "offset": 189420,
+  "bytes": 6,
+  "text": "ホリオ"
+ },
+ {
+  "offset": 189436,
+  "bytes": 8,
+  "text": "クワヤマ"
+ },
+ {
+  "offset": 189456,
+  "bytes": 10,
+  "text": "メンジョウ"
+ },
+ {
+  "offset": 189476,
+  "bytes": 8,
+  "text": "ワタナベ"
+ },
+ {
+  "offset": 189496,
+  "bytes": 8,
+  "text": "ワキサカ"
+ },
+ {
+  "offset": 189516,
+  "bytes": 8,
+  "text": "ロッカク"
+ },
+ {
+  "offset": 189536,
+  "bytes": 4,
+  "text": "ルス"
+ },
+ {
+  "offset": 189552,
+  "bytes": 8,
+  "text": "ヨコタニ"
+ },
+ {
+  "offset": 189572,
+  "bytes": 6,
+  "text": "ユモト"
+ },
+ {
+  "offset": 189588,
+  "bytes": 6,
+  "text": "ユウキ"
+ },
+ {
+  "offset": 189604,
+  "bytes": 6,
+  "text": "ユアサ"
+ },
+ {
+  "offset": 189620,
+  "bytes": 8,
+  "text": "ヤマモト"
+ },
+ {
+  "offset": 189640,
+  "bytes": 10,
+  "text": "ヤマノウチ"
+ },
+ {
+  "offset": 189660,
+  "bytes": 6,
+  "text": "ヤマダ"
+ },
+ {
+  "offset": 189676,
+  "bytes": 6,
+  "text": "ヤマジ"
+ },
+ {
+  "offset": 189692,
+  "bytes": 8,
+  "text": "ヤマザキ"
+ },
+ {
+  "offset": 189704,
+  "bytes": 8,
+  "text": "ヤマガミ"
+ },
+ {
+  "offset": 189724,
+  "bytes": 8,
+  "text": "ヤマガタ"
+ },
+ {
+  "offset": 189744,
+  "bytes": 6,
+  "text": "ヤスダ"
+ },
+ {
+  "offset": 189760,
+  "bytes": 6,
+  "text": "ヤシロ"
+ },
+ {
+  "offset": 189776,
+  "bytes": 6,
+  "text": "ヤザワ"
+ },
+ {
+  "offset": 189792,
+  "bytes": 8,
+  "text": "ヤギュウ"
+ },
+ {
+  "offset": 189812,
+  "bytes": 8,
+  "text": "モロズミ"
+ },
+ {
+  "offset": 189832,
+  "bytes": 6,
+  "text": "モガミ"
+ },
+ {
+  "offset": 189848,
+  "bytes": 6,
+  "text": "モウリ"
+ },
+ {
+  "offset": 189864,
+  "bytes": 8,
+  "text": "ムラカミ"
+ },
+ {
+  "offset": 189884,
+  "bytes": 6,
+  "text": "ムライ"
+ },
+ {
+  "offset": 189900,
+  "bytes": 6,
+  "text": "ミヨシ"
+ },
+ {
+  "offset": 189916,
+  "bytes": 6,
+  "text": "ミヤベ"
+ },
+ {
+  "offset": 189932,
+  "bytes": 6,
+  "text": "ミマキ"
+ },
+ {
+  "offset": 189948,
+  "bytes": 4,
+  "text": "ミブ"
+ },
+ {
+  "offset": 189964,
+  "bytes": 8,
+  "text": "ミナガワ"
+ },
+ {
+  "offset": 189984,
+  "bytes": 6,
+  "text": "ミツイ"
+ },
+ {
+  "offset": 190000,
+  "bytes": 8,
+  "text": "ミゾグチ"
+ },
+ {
+  "offset": 190020,
+  "bytes": 6,
+  "text": "ミズノ"
+ },
+ {
+  "offset": 190036,
+  "bytes": 6,
+  "text": "マトバ"
+ },
+ {
+  "offset": 190052,
+  "bytes": 10,
+  "text": "マツダイラ"
+ },
+ {
+  "offset": 190072,
+  "bytes": 6,
+  "text": "マツダ"
+ },
+ {
+  "offset": 190088,
+  "bytes": 6,
+  "text": "マツイ"
+ },
+ {
+  "offset": 190104,
+  "bytes": 6,
+  "text": "マガラ"
+ },
+ {
+  "offset": 190120,
+  "bytes": 6,
+  "text": "マカベ"
+ },
+ {
+  "offset": 190136,
+  "bytes": 6,
+  "text": "マエバ"
+ },
+ {
+  "offset": 190152,
+  "bytes": 10,
+  "text": "ホンジョウ"
+ },
+ {
+  "offset": 190172,
+  "bytes": 10,
+  "text": "ホリノウチ"
+ },
+ {
+  "offset": 190192,
+  "bytes": 4,
+  "text": "ホリ"
+ },
+ {
+  "offset": 190204,
+  "bytes": 8,
+  "text": "ホソカワ"
+ },
+ {
+  "offset": 190224,
+  "bytes": 10,
+  "text": "ホウジョウ"
+ },
+ {
+  "offset": 190236,
+  "bytes": 4,
+  "text": "フワ"
+ },
+ {
+  "offset": 190252,
+  "bytes": 4,
+  "text": "フセ"
+ },
+ {
+  "offset": 190268,
+  "bytes": 8,
+  "text": "フクシマ"
+ },
+ {
+  "offset": 190288,
+  "bytes": 6,
+  "text": "フカエ"
+ },
+ {
+  "offset": 190304,
+  "bytes": 6,
+  "text": "ヒラテ"
+ },
+ {
+  "offset": 190320,
+  "bytes": 8,
+  "text": "ヒラツカ"
+ },
+ {
+  "offset": 190340,
+  "bytes": 8,
+  "text": "ヒライワ"
+ },
+ {
+  "offset": 190360,
+  "bytes": 6,
+  "text": "ヒネノ"
+ },
+ {
+  "offset": 190376,
+  "bytes": 6,
+  "text": "ヒサヤ"
+ },
+ {
+  "offset": 190392,
+  "bytes": 4,
+  "text": "バン"
+ },
+ {
+  "offset": 190404,
+  "bytes": 4,
+  "text": "ハラ"
+ },
+ {
+  "offset": 190416,
+  "bytes": 4,
+  "text": "ババ"
+ },
+ {
+  "offset": 190432,
+  "bytes": 8,
+  "text": "ハチスカ"
+ },
+ {
+  "offset": 190452,
+  "bytes": 8,
+  "text": "ハセクラ"
+ },
+ {
+  "offset": 190472,
+  "bytes": 4,
+  "text": "ノミ"
+ },
+ {
+  "offset": 190488,
+  "bytes": 8,
+  "text": "ノベサワ"
+ },
+ {
+  "offset": 190508,
+  "bytes": 10,
+  "text": "ノイッシキ"
+ },
+ {
+  "offset": 190528,
+  "bytes": 4,
+  "text": "ニワ"
+ },
+ {
+  "offset": 190544,
+  "bytes": 6,
+  "text": "ニシナ"
+ },
+ {
+  "offset": 190560,
+  "bytes": 6,
+  "text": "ニイロ"
+ },
+ {
+  "offset": 190576,
+  "bytes": 6,
+  "text": "ナリタ"
+ },
+ {
+  "offset": 190592,
+  "bytes": 8,
+  "text": "ナミカワ"
+ },
+ {
+  "offset": 190612,
+  "bytes": 8,
+  "text": "ナベシマ"
+ },
+ {
+  "offset": 190632,
+  "bytes": 6,
+  "text": "ナツメ"
+ },
+ {
+  "offset": 190648,
+  "bytes": 8,
+  "text": "ナカムラ"
+ },
+ {
+  "offset": 190668,
+  "bytes": 6,
+  "text": "ナツカ"
+ },
+ {
+  "offset": 190684,
+  "bytes": 8,
+  "text": "ナカガワ"
+ },
+ {
+  "offset": 190704,
+  "bytes": 8,
+  "text": "ナイトウ"
+ },
+ {
+  "offset": 190724,
+  "bytes": 6,
+  "text": "トリイ"
+ },
+ {
+  "offset": 190740,
+  "bytes": 6,
+  "text": "トミタ"
+ },
+ {
+  "offset": 190756,
+  "bytes": 8,
+  "text": "トミザワ"
+ },
+ {
+  "offset": 190776,
+  "bytes": 4,
+  "text": "トダ"
+ },
+ {
+  "offset": 190792,
+  "bytes": 8,
+  "text": "トクヤマ"
+ },
+ {
+  "offset": 190812,
+  "bytes": 8,
+  "text": "トウドウ"
+ },
+ {
+  "offset": 190832,
+  "bytes": 8,
+  "text": "トウゴウ"
+ },
+ {
+  "offset": 190852,
+  "bytes": 8,
+  "text": "テラサワ"
+ },
+ {
+  "offset": 190872,
+  "bytes": 6,
+  "text": "ツツイ"
+ },
+ {
+  "offset": 190888,
+  "bytes": 6,
+  "text": "ツチヤ"
+ },
+ {
+  "offset": 190904,
+  "bytes": 8,
+  "text": "ツチハシ"
+ },
+ {
+  "offset": 190924,
+  "bytes": 4,
+  "text": "ツダ"
+ },
+ {
+  "offset": 190940,
+  "bytes": 4,
+  "text": "チバ"
+ },
+ {
+  "offset": 190956,
+  "bytes": 6,
+  "text": "タナカ"
+ },
+ {
+  "offset": 190972,
+  "bytes": 8,
+  "text": "タテオカ"
+ },
+ {
+  "offset": 190992,
+  "bytes": 8,
+  "text": "タケナカ"
+ },
+ {
+  "offset": 191012,
+  "bytes": 8,
+  "text": "タキガワ"
+ },
+ {
+  "offset": 191032,
+  "bytes": 8,
+  "text": "タカヤマ"
+ },
+ {
+  "offset": 191052,
+  "bytes": 8,
+  "text": "タカナシ"
+ },
+ {
+  "offset": 191072,
+  "bytes": 10,
+  "text": "ダイドウジ"
+ },
+ {
+  "offset": 191092,
+  "bytes": 6,
+  "text": "ソゴウ"
+ },
+ {
+  "offset": 191108,
+  "bytes": 8,
+  "text": "センゴク"
+ },
+ {
+  "offset": 191128,
+  "bytes": 4,
+  "text": "セキ"
+ },
+ {
+  "offset": 191140,
+  "bytes": 4,
+  "text": "スワ"
+ },
+ {
+  "offset": 191156,
+  "bytes": 8,
+  "text": "ススキダ"
+ },
+ {
+  "offset": 191176,
+  "bytes": 6,
+  "text": "スズキ"
+ },
+ {
+  "offset": 191192,
+  "bytes": 12,
+  "text": "トウキチロウ"
+ },
+ {
+  "offset": 191216,
+  "bytes": 8,
+  "text": "スイバラ"
+ },
+ {
+  "offset": 191236,
+  "bytes": 10,
+  "text": "シンジョウ"
+ },
+ {
+  "offset": 191256,
+  "bytes": 8,
+  "text": "シロイシ"
+ },
+ {
+  "offset": 191276,
+  "bytes": 12,
+  "text": "ジョウジョウ"
+ },
+ {
+  "offset": 191300,
+  "bytes": 8,
+  "text": "シモヅマ"
+ },
+ {
+  "offset": 191320,
+  "bytes": 4,
+  "text": "シモ"
+ },
+ {
+  "offset": 191332,
+  "bytes": 6,
+  "text": "シムラ"
+ },
+ {
+  "offset": 191356,
+  "bytes": 6,
+  "text": "シチリ"
+ },
+ {
+  "offset": 191372,
+  "bytes": 4,
+  "text": "シダ"
+ },
+ {
+  "offset": 191388,
+  "bytes": 10,
+  "text": "サンポンジ"
+ },
+ {
+  "offset": 191408,
+  "bytes": 10,
+  "text": "サルワタリ"
+ },
+ {
+  "offset": 191428,
+  "bytes": 6,
+  "text": "サトミ"
+ },
+ {
+  "offset": 191444,
+  "bytes": 6,
+  "text": "サッサ"
+ },
+ {
+  "offset": 191460,
+  "bytes": 6,
+  "text": "サタケ"
+ },
+ {
+  "offset": 191476,
+  "bytes": 8,
+  "text": "サケノベ"
+ },
+ {
+  "offset": 191496,
+  "bytes": 6,
+  "text": "サクマ"
+ },
+ {
+  "offset": 191512,
+  "bytes": 10,
+  "text": "サカキバラ"
+ },
+ {
+  "offset": 191540,
+  "bytes": 6,
+  "text": "サカイ"
+ },
+ {
+  "offset": 191556,
+  "bytes": 8,
+  "text": "サエグサ"
+ },
+ {
+  "offset": 191576,
+  "bytes": 8,
+  "text": "サイトウ"
+ },
+ {
+  "offset": 191596,
+  "bytes": 10,
+  "text": "コバヤカワ"
+ },
+ {
+  "offset": 191616,
+  "bytes": 6,
+  "text": "コニシ"
+ },
+ {
+  "offset": 191632,
+  "bytes": 6,
+  "text": "ゴトウ"
+ },
+ {
+  "offset": 191648,
+  "bytes": 6,
+  "text": "コダマ"
+ },
+ {
+  "offset": 191664,
+  "bytes": 8,
+  "text": "コウヅキ"
+ },
+ {
+  "offset": 191684,
+  "bytes": 8,
+  "text": "コウサカ"
+ },
+ {
+  "offset": 191704,
+  "bytes": 6,
+  "text": "クロダ"
+ },
+ {
+  "offset": 191720,
+  "bytes": 8,
+  "text": "クルシマ"
+ },
+ {
+  "offset": 191740,
+  "bytes": 6,
+  "text": "クツキ"
+ },
+ {
+  "offset": 191756,
+  "bytes": 4,
+  "text": "クキ"
+ },
+ {
+  "offset": 191772,
+  "bytes": 10,
+  "text": "キョウゴク"
+ },
+ {
+  "offset": 191792,
+  "bytes": 6,
+  "text": "キムラ"
+ },
+ {
+  "offset": 191808,
+  "bytes": 8,
+  "text": "キノシタ"
+ },
+ {
+  "offset": 191828,
+  "bytes": 8,
+  "text": "キッカワ"
+ },
+ {
+  "offset": 191848,
+  "bytes": 10,
+  "text": "キタジョウ"
+ },
+ {
+  "offset": 191868,
+  "bytes": 4,
+  "text": "キソ"
+ },
+ {
+  "offset": 191884,
+  "bytes": 6,
+  "text": "カワダ"
+ },
+ {
+  "offset": 191900,
+  "bytes": 6,
+  "text": "カワイ"
+ },
+ {
+  "offset": 191916,
+  "bytes": 8,
+  "text": "カラサワ"
+ },
+ {
+  "offset": 191936,
+  "bytes": 6,
+  "text": "ガモウ"
+ },
+ {
+  "offset": 191952,
+  "bytes": 10,
+  "text": "カミイズミ"
+ },
+ {
+  "offset": 191972,
+  "bytes": 8,
+  "text": "カバヤマ"
+ },
+ {
+  "offset": 191992,
+  "bytes": 6,
+  "text": "カネコ"
+ },
+ {
+  "offset": 192008,
+  "bytes": 4,
+  "text": "カニ"
+ },
+ {
+  "offset": 192024,
+  "bytes": 8,
+  "text": "カナモリ"
+ },
+ {
+  "offset": 192044,
+  "bytes": 6,
+  "text": "カトウ"
+ },
+ {
+  "offset": 192060,
+  "bytes": 8,
+  "text": "カタクラ"
+ },
+ {
+  "offset": 192080,
+  "bytes": 8,
+  "text": "カタギリ"
+ },
+ {
+  "offset": 192100,
+  "bytes": 6,
+  "text": "カスガ"
+ },
+ {
+  "offset": 192116,
+  "bytes": 8,
+  "text": "カサハラ"
+ },
+ {
+  "offset": 192136,
+  "bytes": 8,
+  "text": "カキザキ"
+ },
+ {
+  "offset": 192156,
+  "bytes": 8,
+  "text": "カイホウ"
+ },
+ {
+  "offset": 192176,
+  "bytes": 8,
+  "text": "オヤマダ"
+ },
+ {
+  "offset": 192196,
+  "bytes": 4,
+  "text": "オノ"
+ },
+ {
+  "offset": 192212,
+  "bytes": 8,
+  "text": "オニニワ"
+ },
+ {
+  "offset": 192232,
+  "bytes": 10,
+  "text": "オニコジマ"
+ },
+ {
+  "offset": 192252,
+  "bytes": 6,
+  "text": "オグラ"
+ },
+ {
+  "offset": 192268,
+  "bytes": 10,
+  "text": "オクダイラ"
+ },
+ {
+  "offset": 192288,
+  "bytes": 6,
+  "text": "オガワ"
+ },
+ {
+  "offset": 192304,
+  "bytes": 6,
+  "text": "オカベ"
+ },
+ {
+  "offset": 192320,
+  "bytes": 10,
+  "text": "オガサワラ"
+ },
+ {
+  "offset": 192340,
+  "bytes": 4,
+  "text": "オカ"
+ },
+ {
+  "offset": 192352,
+  "bytes": 6,
+  "text": "オオノ"
+ },
+ {
+  "offset": 192368,
+  "bytes": 8,
+  "text": "オオトモ"
+ },
+ {
+  "offset": 192388,
+  "bytes": 8,
+  "text": "オオタニ"
+ },
+ {
+  "offset": 192408,
+  "bytes": 8,
+  "text": "オオクボ"
+ },
+ {
+  "offset": 192428,
+  "bytes": 8,
+  "text": "エンドウ"
+ },
+ {
+  "offset": 192448,
+  "bytes": 4,
+  "text": "エイ"
+ },
+ {
+  "offset": 192464,
+  "bytes": 6,
+  "text": "ウワイ"
+ },
+ {
+  "offset": 192480,
+  "bytes": 6,
+  "text": "ウメヅ"
+ },
+ {
+  "offset": 192496,
+  "bytes": 8,
+  "text": "ウジイエ"
+ },
+ {
+  "offset": 192516,
+  "bytes": 6,
+  "text": "ウサミ"
+ },
+ {
+  "offset": 192532,
+  "bytes": 6,
+  "text": "ウキタ"
+ },
+ {
+  "offset": 192548,
+  "bytes": 8,
+  "text": "ウオズミ"
+ },
+ {
+  "offset": 192568,
+  "bytes": 6,
+  "text": "ウエダ"
+ },
+ {
+  "offset": 192584,
+  "bytes": 10,
+  "text": "インノシマ"
+ },
+ {
+  "offset": 192604,
+  "bytes": 8,
+  "text": "イワナリ"
+ },
+ {
+  "offset": 192624,
+  "bytes": 6,
+  "text": "イロベ"
+ },
+ {
+  "offset": 192640,
+  "bytes": 8,
+  "text": "イノウエ"
+ },
+ {
+  "offset": 192660,
+  "bytes": 6,
+  "text": "イナバ"
+ },
+ {
+  "offset": 192676,
+  "bytes": 6,
+  "text": "イトウ"
+ },
+ {
+  "offset": 192692,
+  "bytes": 6,
+  "text": "イソノ"
+ },
+ {
+  "offset": 192708,
+  "bytes": 4,
+  "text": "イセ"
+ },
+ {
+  "offset": 192724,
+  "bytes": 12,
+  "text": "イジュウイン"
+ },
+ {
+  "offset": 192748,
+  "bytes": 8,
+  "text": "イシカワ"
+ },
+ {
+  "offset": 192768,
+  "bytes": 6,
+  "text": "イケダ"
+ },
+ {
+  "offset": 192784,
+  "bytes": 4,
+  "text": "イイ"
+ },
+ {
+  "offset": 192800,
+  "bytes": 8,
+  "text": "アンドウ"
+ },
+ {
+  "offset": 192820,
+  "bytes": 10,
+  "text": "アンコクジ"
+ },
+ {
+  "offset": 192840,
+  "bytes": 6,
+  "text": "アリマ"
+ },
+ {
+  "offset": 192856,
+  "bytes": 6,
+  "text": "アラキ"
+ },
+ {
+  "offset": 192872,
+  "bytes": 8,
+  "text": "アマカス"
+ },
+ {
+  "offset": 192892,
+  "bytes": 8,
+  "text": "アナヤマ"
+ },
+ {
+  "offset": 192912,
+  "bytes": 6,
+  "text": "アツジ"
+ },
+ {
+  "offset": 192928,
+  "bytes": 6,
+  "text": "アサノ"
+ },
+ {
+  "offset": 192944,
+  "bytes": 8,
+  "text": "アサクラ"
+ },
+ {
+  "offset": 192964,
+  "bytes": 8,
+  "text": "アキヤマ"
+ },
+ {
+  "offset": 192984,
+  "bytes": 6,
+  "text": "アカシ"
+ },
+ {
+  "offset": 193000,
+  "bytes": 6,
+  "text": "アカザ"
+ },
+ {
+  "offset": 193016,
+  "bytes": 6,
+  "text": "アカオ"
+ },
+ {
+  "offset": 193032,
+  "bytes": 8,
+  "text": "アオヤマ"
+ },
+ {
+  "offset": 193052,
+  "bytes": 8,
+  "text": "カツイエ"
+ },
+ {
+  "offset": 193072,
+  "bytes": 6,
+  "text": "シバタ"
+ },
+ {
+  "offset": 193088,
+  "bytes": 8,
+  "text": "コジロウ"
+ },
+ {
+  "offset": 193108,
+  "bytes": 6,
+  "text": "ササキ"
+ },
+ {
+  "offset": 193124,
+  "bytes": 8,
+  "text": "ヨシモト"
+ },
+ {
+  "offset": 193144,
+  "bytes": 8,
+  "text": "イマガワ"
+ },
+ {
+  "offset": 193164,
+  "bytes": 8,
+  "text": "モトチカ"
+ },
+ {
+  "offset": 193184,
+  "bytes": 12,
+  "text": "チョウソカベ"
+ },
+ {
+  "offset": 193212,
+  "bytes": 8,
+  "text": "トシイエ"
+ },
+ {
+  "offset": 193232,
+  "bytes": 6,
+  "text": "ムサシ"
+ },
+ {
+  "offset": 193248,
+  "bytes": 8,
+  "text": "ミヤモト"
+ },
+ {
+  "offset": 193268,
+  "bytes": 8,
+  "text": "コタロウ"
+ },
+ {
+  "offset": 193288,
+  "bytes": 6,
+  "text": "フウマ"
+ },
+ {
+  "offset": 193304,
+  "bytes": 4,
+  "text": "ネネ"
+ },
+ {
+  "offset": 193312,
+  "bytes": 8,
+  "text": "カネツグ"
+ },
+ {
+  "offset": 193332,
+  "bytes": 6,
+  "text": "ナオエ"
+ },
+ {
+  "offset": 193348,
+  "bytes": 8,
+  "text": "ギンチヨ"
+ },
+ {
+  "offset": 193368,
+  "bytes": 8,
+  "text": "タチバナ"
+ },
+ {
+  "offset": 193388,
+  "bytes": 8,
+  "text": "ヨシヒロ"
+ },
+ {
+  "offset": 193408,
+  "bytes": 6,
+  "text": "シマヅ"
+ },
+ {
+  "offset": 193424,
+  "bytes": 6,
+  "text": "サコン"
+ },
+ {
+  "offset": 193440,
+  "bytes": 4,
+  "text": "シマ"
+ },
+ {
+  "offset": 193452,
+  "bytes": 8,
+  "text": "ナガマサ"
+ },
+ {
+  "offset": 193472,
+  "bytes": 6,
+  "text": "アザイ"
+ },
+ {
+  "offset": 193488,
+  "bytes": 8,
+  "text": "ミツナリ"
+ },
+ {
+  "offset": 193508,
+  "bytes": 6,
+  "text": "イシダ"
+ },
+ {
+  "offset": 193524,
+  "bytes": 8,
+  "text": "イエヤス"
+ },
+ {
+  "offset": 193544,
+  "bytes": 8,
+  "text": "トクガワ"
+ },
+ {
+  "offset": 193564,
+  "bytes": 8,
+  "text": "イナヒメ"
+ },
+ {
+  "offset": 193576,
+  "bytes": 8,
+  "text": "タダカツ"
+ },
+ {
+  "offset": 193596,
+  "bytes": 6,
+  "text": "ホンダ"
+ },
+ {
+  "offset": 193612,
+  "bytes": 8,
+  "text": "ヒデヨシ"
+ },
+ {
+  "offset": 193632,
+  "bytes": 6,
+  "text": "ハシバ"
+ },
+ {
+  "offset": 193656,
+  "bytes": 8,
+  "text": "トヨトミ"
+ },
+ {
+  "offset": 193680,
+  "bytes": 8,
+  "text": "ランマル"
+ },
+ {
+  "offset": 193700,
+  "bytes": 4,
+  "text": "モリ"
+ },
+ {
+  "offset": 193712,
+  "bytes": 8,
+  "text": "ハンゾウ"
+ },
+ {
+  "offset": 193732,
+  "bytes": 8,
+  "text": "ハットリ"
+ },
+ {
+  "offset": 193752,
+  "bytes": 8,
+  "text": "ノウヒメ"
+ },
+ {
+  "offset": 193764,
+  "bytes": 8,
+  "text": "マサムネ"
+ },
+ {
+  "offset": 193784,
+  "bytes": 4,
+  "text": "ダテ"
+ },
+ {
+  "offset": 193800,
+  "bytes": 8,
+  "text": "シンゲン"
+ },
+ {
+  "offset": 193820,
+  "bytes": 6,
+  "text": "タケダ"
+ },
+ {
+  "offset": 193836,
+  "bytes": 8,
+  "text": "マゴイチ"
+ },
+ {
+  "offset": 193856,
+  "bytes": 6,
+  "text": "サイカ"
+ },
+ {
+  "offset": 193872,
+  "bytes": 6,
+  "text": "オクニ"
+ },
+ {
+  "offset": 193880,
+  "bytes": 6,
+  "text": "オイチ"
+ },
+ {
+  "offset": 193888,
+  "bytes": 8,
+  "text": "ケンシン"
+ },
+ {
+  "offset": 193908,
+  "bytes": 8,
+  "text": "ウエスギ"
+ },
+ {
+  "offset": 193928,
+  "bytes": 8,
+  "text": "ミツヒデ"
+ },
+ {
+  "offset": 193948,
+  "bytes": 6,
+  "text": "アケチ"
+ },
+ {
+  "offset": 193964,
+  "bytes": 8,
+  "text": "ノブナガ"
+ },
+ {
+  "offset": 193984,
+  "bytes": 4,
+  "text": "オダ"
+ },
+ {
+  "offset": 194000,
+  "bytes": 6,
+  "text": "ケイジ"
+ },
+ {
+  "offset": 194016,
+  "bytes": 6,
+  "text": "マエダ"
+ },
+ {
+  "offset": 194032,
+  "bytes": 8,
+  "text": "ユキムラ"
+ },
+ {
+  "offset": 194052,
+  "bytes": 6,
+  "text": "サナダ"
+ }
+]

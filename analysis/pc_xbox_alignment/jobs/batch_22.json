@@ -1,0 +1,192 @@
+[
+ {
+  "unit_id": "S0001",
+  "category": "scenario",
+  "source_text": "00このような所で…無念だが退く！"
+ },
+ {
+  "unit_id": "S0002",
+  "category": "scenario",
+  "source_text": "00滅！"
+ },
+ {
+  "unit_id": "S0003",
+  "category": "scenario",
+  "source_text": "00の？"
+ },
+ {
+  "unit_id": "S0004",
+  "category": "scenario",
+  "source_text": "11[02北砦]を制圧！"
+ },
+ {
+  "unit_id": "S0005",
+  "category": "scenario",
+  "source_text": "00[01磯野員昌]の追撃を阻止せよ！"
+ },
+ {
+  "unit_id": "S0006",
+  "category": "scenario",
+  "source_text": "00[02海津城]を制圧せよ！"
+ },
+ {
+  "unit_id": "S0007",
+  "category": "scenario",
+  "source_text": "00[03宮本武蔵]と共に[01敵]先手を撃破せよ！"
+ },
+ {
+  "unit_id": "S0008",
+  "category": "scenario",
+  "source_text": "32[01敵]部隊、[03味方]本陣へ向け進軍開始！"
+ },
+ {
+  "unit_id": "S0009",
+  "category": "scenario",
+  "source_text": "00小早川が裏切り、味方は劣勢…これまでか"
+ },
+ {
+  "unit_id": "S0010",
+  "category": "scenario",
+  "source_text": "00これで大坂に帰れる！　武蔵殿、感謝いたします"
+ },
+ {
+  "unit_id": "S0011",
+  "category": "scenario",
+  "source_text": "00孫…！"
+ },
+ {
+  "unit_id": "S0012",
+  "category": "scenario",
+  "source_text": "00小次郎…てめえ…話はまだ終わっちゃいねえ！"
+ },
+ {
+  "unit_id": "S0013",
+  "category": "scenario",
+  "source_text": "00[03徳川]軍、各地で[01武田]軍の猛攻を受けている模様！"
+ },
+ {
+  "unit_id": "S0014",
+  "category": "scenario",
+  "source_text": "00う…"
+ },
+ {
+  "unit_id": "S0015",
+  "category": "scenario",
+  "source_text": "00む…"
+ },
+ {
+  "unit_id": "S0016",
+  "category": "scenario",
+  "source_text": "00義弘を、秀頼君のおわす大坂へ行かせてはならぬ"
+ },
+ {
+  "unit_id": "S0017",
+  "category": "scenario",
+  "source_text": "00敵は大勢…信長様はどうする気なンだろうな、秀吉"
+ },
+ {
+  "unit_id": "S0018",
+  "category": "scenario",
+  "source_text": "00殿…！"
+ },
+ {
+  "unit_id": "S0019",
+  "category": "scenario",
+  "source_text": "00…っ！"
+ },
+ {
+  "unit_id": "S0020",
+  "category": "scenario",
+  "source_text": "00[01北大筒]、[01南大筒]、砲撃開始！"
+ },
+ {
+  "unit_id": "S0021",
+  "category": "scenario",
+  "source_text": "00秀吉様が大筒砦より砲撃、敵援軍の接近を阻止…"
+ },
+ {
+  "unit_id": "S0022",
+  "category": "scenario",
+  "source_text": "00命だけはお助けを～っ！"
+ },
+ {
+  "unit_id": "S0023",
+  "category": "scenario",
+  "source_text": "00隠れ家の場所？　知らねえなあ"
+ },
+ {
+  "unit_id": "S0024",
+  "category": "scenario",
+  "source_text": "00[03武田勝頼]を守りながら[01敵]をすべて撃破せよ！"
+ },
+ {
+  "unit_id": "S0025",
+  "category": "scenario",
+  "source_text": "00さあ、我を打ち破ってみよ"
+ },
+ {
+  "unit_id": "S0026",
+  "category": "scenario",
+  "source_text": "00ただ強いだけでは最強とはいえない！"
+ },
+ {
+  "unit_id": "S0027",
+  "category": "scenario",
+  "source_text": "00[01%s]だ！"
+ },
+ {
+  "unit_id": "S0028",
+  "category": "scenario",
+  "source_text": "00急がば回れ！"
+ },
+ {
+  "unit_id": "S0029",
+  "category": "scenario",
+  "source_text": "00好きな道を通り、階段を目指せ！"
+ },
+ {
+  "unit_id": "S0030",
+  "category": "scenario",
+  "source_text": "00残念ですが、退くしかありませんね…"
+ },
+ {
+  "unit_id": "S0031",
+  "category": "scenario",
+  "source_text": "00こっちだ！　曲者を追いつめろ！"
+ },
+ {
+  "unit_id": "S0032",
+  "category": "scenario",
+  "source_text": "00こんなところにまで侵入者が…"
+ },
+ {
+  "unit_id": "S0033",
+  "category": "scenario",
+  "source_text": "00[01木下藤吉郎]を満足させよ！"
+ },
+ {
+  "unit_id": "S0034",
+  "category": "scenario",
+  "source_text": "00[01敵]武将の全滅に失敗！"
+ },
+ {
+  "unit_id": "S0035",
+  "category": "scenario",
+  "source_text": "11突然ですが、戦国時代クイズです！"
+ },
+ {
+  "unit_id": "S0036",
+  "category": "scenario",
+  "source_text": "00１０分で[01%s]を]%d人]撃破せよ！"
+ },
+ {
+  "unit_id": "S0037",
+  "category": "scenario",
+  "source_text": "00１０秒間で[02%d人]撃破せよ！"
+ },
+ {
+  "unit_id": "S0038",
+  "category": "scenario",
+  "source_text": "00[01立花誾千代]と[04島津義弘]が争っている模様！"
+ }
+]

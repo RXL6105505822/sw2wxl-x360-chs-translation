@@ -1,0 +1,722 @@
+[
+ {
+  "category": "scenario",
+  "japanese": "00今は[01浅井長政]を相手にするな！",
+  "pc_official_zh_tw": "00現在避免與[01淺井長政]交手！",
+  "pc_official_zh_cn": "00现在避免与[01浅井长政]交手！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01浅井長政]、[03織田]本陣へ進軍開始！",
+  "pc_official_zh_tw": "00[01淺井長政]開始朝[03織田]本陣進軍！",
+  "pc_official_zh_cn": "00[01浅井长政]开始朝[03织田]本阵进军！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01浅井長政]が疲れるまで待て！",
+  "pc_official_zh_tw": "00等待至[01淺井長政]疲累為止！",
+  "pc_official_zh_cn": "00等待至[01浅井长政]疲累为止！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01浅井長政]、戦場を一時離脱！",
+  "pc_official_zh_tw": "00[01淺井長政]暫時脫離戰場！",
+  "pc_official_zh_cn": "00[01浅井长政]暂时脱离战场！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "32[01浅井長政]、戦場に復帰！",
+  "pc_official_zh_tw": "32[01淺井長政]復出戰場！",
+  "pc_official_zh_cn": "32[01浅井长政]复出战场！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "11[01浅井長政]、疲労の色を見せ始めている模様！",
+  "pc_official_zh_tw": "11[01淺井長政]似乎開始面露疲色！",
+  "pc_official_zh_cn": "11[01浅井长政]似乎开始面露疲色！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "11[01浅井長政]、疲れきっている模様！",
+  "pc_official_zh_tw": "11[01淺井長政]似乎已精疲力盡！",
+  "pc_official_zh_cn": "11[01浅井长政]似乎已精疲力尽！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "33[03織田]本陣に[01浅井長政]が接近！　救援に向かえ！",
+  "pc_official_zh_tw": "33[01淺井長政]逼近[03織田]本陣！　盡速前往救援！",
+  "pc_official_zh_cn": "33[01浅井长政]逼近[03织田]本阵！　尽速前往救援！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "11[03織田軍]援軍、出現！",
+  "pc_official_zh_tw": "11[03織田軍]援軍出現！",
+  "pc_official_zh_cn": "11[03织田军]援军出现！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "32[01浅井軍]全軍、[03織田]本陣へ進軍開始！",
+  "pc_official_zh_tw": "32[01淺井軍]全軍開始朝[03織田]本陣進軍！",
+  "pc_official_zh_cn": "32[01浅井军]全军开始朝[03织田]本阵进军！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[03榊原康政]と共に裏道より[01朝倉]本陣を攻めよ！",
+  "pc_official_zh_tw": "00與[03神原康政]一同自近道前往攻擊[01朝倉]本陣！",
+  "pc_official_zh_cn": "00与[03神原康政]一同自近道前往攻击[01朝仓]本阵！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "11[03徳川軍]全軍、進軍開始！",
+  "pc_official_zh_tw": "11[03德川軍]全軍開始進軍！",
+  "pc_official_zh_cn": "11[03德川军]全军开始进军！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00前線の[01敵]武将を撃破し、陽動せよ！",
+  "pc_official_zh_tw": "00將前線的[01敵軍]武將擊破，以進行欺敵作戰！",
+  "pc_official_zh_cn": "00将前线的[01敌军]武将击破，以进行欺敌作战！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "32[01朝倉軍]、進軍開始！",
+  "pc_official_zh_tw": "32[01朝倉軍]開始進軍！",
+  "pc_official_zh_cn": "32[01朝仓军]开始进军！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01敵]の陽動に成功！",
+  "pc_official_zh_tw": "00對[01敵軍]的欺敵作戰成功！",
+  "pc_official_zh_cn": "00对[01敌军]的欺敌作战成功！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01敵]の陽動作戦、中止！",
+  "pc_official_zh_tw": "00對[01敵軍]的欺敵作戰中止！",
+  "pc_official_zh_cn": "00对[01敌军]的欺敌作战中止！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[03榊原康政]と共に[01朝倉]本陣を攻めよ！",
+  "pc_official_zh_tw": "00與[03神原康政]一同攻擊[01朝倉]本陣！",
+  "pc_official_zh_cn": "00与[03神原康政]一同攻击[01朝仓]本阵！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01朝倉]本陣の奇襲に成功！",
+  "pc_official_zh_tw": "00對[01朝倉]本陣的奇襲成功！",
+  "pc_official_zh_cn": "00对[01朝仓]本阵的奇袭成功！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00奇襲作戦、中止！",
+  "pc_official_zh_tw": "00奇襲作戰中止！",
+  "pc_official_zh_cn": "00奇袭作战中止！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01河合吉統]を[02中央砦]内で撃破せよ！",
+  "pc_official_zh_tw": "00將[01河合吉統]於[02中央砦]內擊破！",
+  "pc_official_zh_cn": "00将[01河合吉统]于[02中央砦]内击破！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01河合吉統]の撃破に成功！",
+  "pc_official_zh_tw": "00成功擊破[01河合吉統]！",
+  "pc_official_zh_cn": "00成功击破[01河合吉统]！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01河合吉統]、[02中央砦]より出陣！",
+  "pc_official_zh_tw": "00[01河合吉統]自[02中央砦]出陣！",
+  "pc_official_zh_cn": "00[01河合吉统]自[02中央砦]出阵！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "32[03榊原康政]、撤退！　奇襲続行不可能！",
+  "pc_official_zh_tw": "32[03神原康政]撤退！　已無法再進行奇襲！",
+  "pc_official_zh_cn": "32[03神原康政]撤退！　已无法再进行奇袭！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01お市]軍団、[03徳川軍]へ進軍開始！",
+  "pc_official_zh_tw": "00[01阿巿]軍團開始朝[03德川軍]進軍！",
+  "pc_official_zh_cn": "00[01阿巿]军团开始朝[03德川军]进军！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01浅井長政]を撃破せよ！",
+  "pc_official_zh_tw": "00前往將[01淺井長政]擊破！",
+  "pc_official_zh_cn": "00前往将[01浅井长政]击破！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "11[01浅井長政]の撃破に成功！",
+  "pc_official_zh_tw": "11成功擊破[01淺井長政]！",
+  "pc_official_zh_cn": "11成功击破[01浅井长政]！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "11[03織田軍]、進軍開始！",
+  "pc_official_zh_tw": "11[03織田軍]開始進軍！",
+  "pc_official_zh_cn": "11[03织田军]开始进军！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01お市]のもとへ向かえ！",
+  "pc_official_zh_tw": "00前往[01阿市]之處！",
+  "pc_official_zh_cn": "00前往[01阿市]之处！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01お市]を倒し、説得せよ！",
+  "pc_official_zh_tw": "00將[01阿市]擊倒，以說服她！",
+  "pc_official_zh_cn": "00将[01阿市]击倒，以说服她！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01お市]を倒し、格好良さを示せ！",
+  "pc_official_zh_tw": "00將[01阿巿]擊倒，以展現自身的帥氣！",
+  "pc_official_zh_cn": "00将[01阿巿]击倒，以展现自身的帅气！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01浅井長政]を[03織田]本陣に入れるな！",
+  "pc_official_zh_tw": "00前往阻止[01淺井長政]進入[03織田]本陣！",
+  "pc_official_zh_cn": "00前往阻止[01浅井长政]进入[03织田]本阵！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01浅井長政]、[03織田]本陣に侵入！",
+  "pc_official_zh_tw": "00[01淺井長政]侵入[03織田]本陣！",
+  "pc_official_zh_cn": "00[01浅井长政]侵入[03织田]本阵！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01朝倉]本陣裏門、開門！",
+  "pc_official_zh_tw": "00[01朝倉]本陣後門開啟！",
+  "pc_official_zh_cn": "00[01朝仓]本阵后门开启！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01朝倉]本陣、開門！",
+  "pc_official_zh_tw": "00[01朝倉]本陣大門開啟！",
+  "pc_official_zh_cn": "00[01朝仓]本阵大门开启！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01浅井]本陣、開門！",
+  "pc_official_zh_tw": "00[01淺井]本陣大門開啟！",
+  "pc_official_zh_cn": "00[01浅井]本阵大门开启！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "11[03徳川軍]、[01朝倉]本陣を奇襲！",
+  "pc_official_zh_tw": "11[03德川軍]奇襲[01朝倉]本陣！",
+  "pc_official_zh_cn": "11[03德川军]奇袭[01朝仓]本阵！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01朝倉軍]の注意は前線に集中している模様！",
+  "pc_official_zh_tw": "00[01朝倉軍]的注意力似乎集中在前線！",
+  "pc_official_zh_cn": "00[01朝仓军]的注意力似乎集中在前线！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01お市]が[01浅井]本陣を守っている模様！",
+  "pc_official_zh_tw": "00[01阿巿]似乎守備著[01淺井]本陣！",
+  "pc_official_zh_cn": "00[01阿巿]似乎守备著[01浅井]本阵！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00急ぎ[01浅井]本陣を制圧せよ！",
+  "pc_official_zh_tw": "00速速壓制[01淺井]本陣！",
+  "pc_official_zh_cn": "00速速压制[01浅井]本阵！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01浅井]本陣の制圧に成功！",
+  "pc_official_zh_tw": "00成功壓制[01淺井]本陣！",
+  "pc_official_zh_cn": "00成功压制[01浅井]本阵！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "33[03織田]本陣危機のため[01浅井]本陣の制圧を中止！",
+  "pc_official_zh_tw": "33由於[03織田]本陣陷入危機，因此中止對[01淺井]本陣的壓制！",
+  "pc_official_zh_cn": "33由于[03织田]本阵陷入危机，因此中止对[01浅井]本阵的压制！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "33[03織田]本陣へ救援に向かえ！",
+  "pc_official_zh_tw": "33前往救援[03織田]本陣！",
+  "pc_official_zh_cn": "33前往救援[03织田]本阵！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "33[01お市]が進軍を開始したため[01浅井]本陣の制圧を中止！",
+  "pc_official_zh_tw": "33由於[01阿巿]開始進軍，因此中止對[01淺井]本陣的壓制！",
+  "pc_official_zh_cn": "33由于[01阿巿]开始进军，因此中止对[01浅井]本阵的压制！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "32[03織田]本陣、陥落！",
+  "pc_official_zh_tw": "32[03織田]本陣淪陷！",
+  "pc_official_zh_cn": "32[03织田]本阵沦陷！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "33[03織田]本陣に[01浅井長政]が接近！",
+  "pc_official_zh_tw": "33[01淺井長政]逼近[03織田]本陣！",
+  "pc_official_zh_cn": "33[01浅井长政]逼近[03织田]本阵！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "33急ぎ[01朝倉義景]を撃破し、救援に向かえ！",
+  "pc_official_zh_tw": "33盡速擊破[01朝倉義景]，前往救援！",
+  "pc_official_zh_cn": "33尽速击破[01朝仓义景]，前往救援！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[03榊原康政]、裏道から[01朝倉]本陣に接近！",
+  "pc_official_zh_tw": "00[03神原康政]從近道逼近[01朝倉]本陣！",
+  "pc_official_zh_cn": "00[03神原康政]从近道逼近[01朝仓]本阵！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01朝倉]本陣周辺の[01敵]武将をすべて撃破せよ！",
+  "pc_official_zh_tw": "00將[01朝倉]本陣周邊的[01敵軍]武將全部擊破！",
+  "pc_official_zh_cn": "00将[01朝仓]本阵周边的[01敌军]武将全部击破！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01朝倉]本陣周辺の[01敵]を全滅させよ！",
+  "pc_official_zh_tw": "00將[01朝倉]本陣周邊的[01敵軍]殲滅！",
+  "pc_official_zh_cn": "00将[01朝仓]本阵周边的[01敌军]歼灭！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01朝倉]本陣周辺の[01敵]武将の撃破成功！",
+  "pc_official_zh_tw": "00成功擊破[01朝倉]本陣周邊的[01敵軍]武將！",
+  "pc_official_zh_cn": "00成功击破[01朝仓]本阵周边的[01敌军]武将！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01浅井長政]出撃のため[01浅井]本陣の守りは手薄の模様！",
+  "pc_official_zh_tw": "00[01淺井]本陣的守備似乎因[01淺井長政]的出擊而變弱！",
+  "pc_official_zh_cn": "00[01浅井]本阵的守备似乎因[01浅井长政]的出击而变弱！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "11[01浅井]本陣を制圧する絶好の好機！",
+  "pc_official_zh_tw": "11現在即是壓制[01淺井]本陣的絕好時機！",
+  "pc_official_zh_cn": "11现在即是压制[01浅井]本阵的绝好时机！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01浅井]本陣の門は[01遠藤直経]が守っている模様！",
+  "pc_official_zh_tw": "00[01淺井]本陣大門似乎由[01遠藤直經]防守著！",
+  "pc_official_zh_cn": "00[01浅井]本阵大门似乎由[01远藤直经]防守著！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[02横山城]、開門！",
+  "pc_official_zh_tw": "00[02橫山城]大門開啟！",
+  "pc_official_zh_cn": "00[02横山城]大门开启！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01守備頭]を撃破し[02横山城]を制圧せよ！",
+  "pc_official_zh_tw": "00擊破[01守備頭目]以壓制[02橫山城]！",
+  "pc_official_zh_cn": "00击破[01守备头目]以压制[02横山城]！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[02横山城]の制圧に成功！",
+  "pc_official_zh_tw": "00成功壓制[02橫山城]！",
+  "pc_official_zh_cn": "00成功压制[02横山城]！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[03織田]本陣危機のため[02横山城]の制圧を中止！",
+  "pc_official_zh_tw": "00由於[03織田]本陣陷入危機，因此中止對[02橫山城]的壓制！",
+  "pc_official_zh_cn": "00由于[03织田]本阵陷入危机，因此中止对[02横山城]的压制！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "11[02横山城]へ向けて[03織田・徳川軍]援軍が接近中！",
+  "pc_official_zh_tw": "11[03織田‧德川軍]援軍漸漸逼近[02橫山城]！",
+  "pc_official_zh_cn": "11[03织田‧德川军]援军渐渐逼近[02横山城]！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "11[02横山城]、[03織田・徳川軍]により制圧！",
+  "pc_official_zh_tw": "11[02橫山城]已由[03織田‧德川軍]壓制！",
+  "pc_official_zh_cn": "11[02横山城]已由[03织田‧德川军]压制！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "11[01朝倉]本陣裏門の守りが手薄になった模様！",
+  "pc_official_zh_tw": "11[01朝倉]本陣後門的守備似乎已變弱！",
+  "pc_official_zh_cn": "11[01朝仓]本阵后门的守备似乎已变弱！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "11[01朝倉軍]、奇襲による混乱で戦力低下！",
+  "pc_official_zh_tw": "11[01朝倉軍]因奇襲陷入混亂而導致戰力下降！",
+  "pc_official_zh_cn": "11[01朝仓军]因奇袭陷入混乱而导致战力下降！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[03榊原康政]、[01朝倉]本陣裏道へ進軍開始！",
+  "pc_official_zh_tw": "00[03神原康政]開始朝[01朝倉]本陣的近道進軍！",
+  "pc_official_zh_cn": "00[03神原康政]开始朝[01朝仓]本阵的近道进军！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "33[01朝倉]本陣裏道の守りの固さに[03榊原康政]苦戦！",
+  "pc_official_zh_tw": "33由於[01朝倉]本陣近道之守備堅固，[03神原康政]陷入苦戰！",
+  "pc_official_zh_cn": "33由于[01朝仓]本阵近道之守备坚固，[03神原康政]陷入苦战！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00急ぎ[01朝倉軍]の注意を前線に向けさせよ！",
+  "pc_official_zh_tw": "00盡速將[01朝倉軍]的注意力導向前線！",
+  "pc_official_zh_cn": "00尽速将[01朝仓军]的注意力导向前线！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "33既に開門したため[01朝倉]本陣周辺の[01敵]の全滅を中止！",
+  "pc_official_zh_tw": "33由於大門已開啟，因此中止[01朝倉]本陣周邊[01敵軍]的殲滅！",
+  "pc_official_zh_cn": "33由于大门已开启，因此中止[01朝仓]本阵周边[01敌军]的歼灭！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01朝倉義景]を撃破せよ！",
+  "pc_official_zh_tw": "00前往將[01朝倉義景]擊破！",
+  "pc_official_zh_cn": "00前往将[01朝仓义景]击破！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01朝倉軍]、進軍開始！",
+  "pc_official_zh_tw": "00[01朝倉軍]開始進軍！",
+  "pc_official_zh_cn": "00[01朝仓军]开始进军！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01浅井軍]、[03織田軍]武将を次々と撃破！",
+  "pc_official_zh_tw": "00[01淺井軍]陸續擊破了[03織田軍]武將！",
+  "pc_official_zh_cn": "00[01浅井军]陆续击破了[03织田军]武将！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01朝倉]本陣を攻める好機をうかがえ！",
+  "pc_official_zh_tw": "00設法找出攻擊[01朝倉]本陣的好時機！",
+  "pc_official_zh_cn": "00设法找出攻击[01朝仓]本阵的好时机！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01浅井]本陣の制圧を中止！",
+  "pc_official_zh_tw": "00中止對[01淺井]本陣的壓制！",
+  "pc_official_zh_cn": "00中止对[01浅井]本阵的压制！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[01朝倉]本陣周辺の[01敵]の全滅を中止！",
+  "pc_official_zh_tw": "00中止[01朝倉]本陣周邊的[01敵軍]殲滅作戰！",
+  "pc_official_zh_cn": "00中止[01朝仓]本阵周边的[01敌军]歼灭作战！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[02横山城]の制圧を中止！",
+  "pc_official_zh_tw": "00中止對[02橫山城]的壓制！",
+  "pc_official_zh_cn": "00中止对[02横山城]的压制！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "32[01朝倉軍]の戦闘力上昇！",
+  "pc_official_zh_tw": "32[01朝倉軍]的戰鬥力上升！",
+  "pc_official_zh_cn": "32[01朝仓军]的战斗力上升！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[02中央砦]へ進軍せよ！",
+  "pc_official_zh_tw": "00朝[02中央砦]進軍！",
+  "pc_official_zh_cn": "00朝[02中央砦]进军！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00[03徳川軍]全軍、[03織田]本陣の救援のため進軍開始！",
+  "pc_official_zh_tw": "00[03德川軍]全軍為救援[03織田]本陣而開始進軍！",
+  "pc_official_zh_cn": "00[03德川军]全军为救援[03织田]本阵而开始进军！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "33[03織田]本陣苦戦！　救援に向かえ！",
+  "pc_official_zh_tw": "33[03織田]本陣陷入苦戰！　速速前往救援！",
+  "pc_official_zh_cn": "33[03织田]本阵陷入苦战！　速速前往救援！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "33[03織田]本陣陥落の危機！　救援せよ！",
+  "pc_official_zh_tw": "33[03織田]本陣陷入淪陷的危機！　速速前往救援！",
+  "pc_official_zh_cn": "33[03织田]本阵陷入沦陷的危机！　速速前往救援！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "22[03徳川家康]、討死！",
+  "pc_official_zh_tw": "22[03德川家康]戰死！",
+  "pc_official_zh_cn": "22[03德川家康]战死！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "22[03総大将]討死につき、敗北！",
+  "pc_official_zh_tw": "22由於[03總帥]戰死，我軍敗北！",
+  "pc_official_zh_cn": "22由于[03总帅]战死，我军败北！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "22[03織田信長]、討死！",
+  "pc_official_zh_tw": "22[03織田信長]戰死！",
+  "pc_official_zh_cn": "22[03织田信长]战死！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "22[03味方]本陣陥落につき、敗北！",
+  "pc_official_zh_tw": "22由於[03我方]本陣淪陷，我軍敗北！",
+  "pc_official_zh_cn": "22由于[03我方]本阵沦陷，我军败北！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00我らは浅井を攻める　徳川軍は朝倉に当たれ！",
+  "pc_official_zh_tw": "00余來攻擊淺井，而德川軍去對付朝倉！",
+  "pc_official_zh_cn": "00余来攻击浅井，而德川军去对付朝仓！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00離反の後悔、地獄でさせてやろう…",
+  "pc_official_zh_tw": "00余會讓汝在地獄後悔這次的背叛…",
+  "pc_official_zh_cn": "00余会让汝在地狱后悔这次的背叛…"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00朝倉軍は数で勝る　まずは耐えよ！",
+  "pc_official_zh_tw": "00朝倉軍有數量優勢，首先要先忍住啊！",
+  "pc_official_zh_cn": "00朝仓军有数量优势，首先要先忍住啊！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00…だが、耐えた先に何があるのか？",
+  "pc_official_zh_tw": "00…但是，在忍耐之後的結果到底是什麼？",
+  "pc_official_zh_cn": "00…但是，在忍耐之后的结果到底是什么？"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00長政は強い　とにかく雑魚から叩くかね",
+  "pc_official_zh_tw": "00長政很強的，總之就先從打嘍囉開始吧。",
+  "pc_official_zh_cn": "00长政很强的，总之就先从打喽啰开始吧。"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00長政を幾重にも囲め　奴らを疲弊させ…討て",
+  "pc_official_zh_tw": "00將長政給重重包圍住，讓他疲累後…再出手。",
+  "pc_official_zh_cn": "00将长政给重重包围住，让他疲累后…再出手。"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00長政の奴、普通に強ええな、秀吉",
+  "pc_official_zh_tw": "00長政這傢伙，可不是普通地強呢，秀吉。",
+  "pc_official_zh_cn": "00长政这家伙，可不是普通地强呢，秀吉。"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00長政の勢い、当たるべからず、って奴じゃな",
+  "pc_official_zh_tw": "00看來長政的氣勢，沒辦法從正面去擋啊。",
+  "pc_official_zh_cn": "00看来长政的气势，没办法从正面去挡啊。"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00今、長政と戦っても馬鹿を見る　疲れんのを待とう",
+  "pc_official_zh_tw": "00現在和長政戰鬥，鐵定吃虧，等他累了再上。",
+  "pc_official_zh_cn": "00现在和长政战斗，铁定吃亏，等他累了再上。"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00何と、もうここまで突破されたか！",
+  "pc_official_zh_tw": "00什麼，已經被突破到此地了嗎！",
+  "pc_official_zh_cn": "00什么，已经被突破到此地了吗！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00くっ、いったん下がるぞ！",
+  "pc_official_zh_tw": "00唔，先暫時退下！",
+  "pc_official_zh_cn": "00唔，先暂时退下！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00某はまだ負けてはおらぬ！　行くぞ！",
+  "pc_official_zh_tw": "00我可還沒輸的！要上了！",
+  "pc_official_zh_cn": "00我可还没输的！要上了！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00まだだ、怯まず進め！",
+  "pc_official_zh_tw": "00還不夠啊，不要怕，前進啊！",
+  "pc_official_zh_cn": "00还不够啊，不要怕，前进啊！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00くっ…まだだ！　まだいけるぞ！",
+  "pc_official_zh_tw": "00唔…還可以！還可以撐下去！",
+  "pc_official_zh_cn": "00唔…还可以！还可以撑下去！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00…くっ、某には疲れている暇など…",
+  "pc_official_zh_tw": "00…唔，我可沒時間可以疲累了…",
+  "pc_official_zh_cn": "00…唔，我可没时间可以疲累了…"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00さすがに疲れてきたな　そろそろ攻め時か？",
+  "pc_official_zh_tw": "00看來他快要累壞了，咱們也差不多該出手了吧？",
+  "pc_official_zh_cn": "00看来他快要累坏了，咱们也差不多该出手了吧？"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00義兄上、ご覚悟！",
+  "pc_official_zh_tw": "00兄長，請您覺悟吧！",
+  "pc_official_zh_cn": "00兄长，请您觉悟吧！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00…来るか",
+  "pc_official_zh_tw": "00…來了嗎？",
+  "pc_official_zh_cn": "00…来了吗？"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00信長様！　今、お助けしますぞ！",
+  "pc_official_zh_tw": "00信長大人！現在就過去救您了！",
+  "pc_official_zh_cn": "00信长大人！现在就过去救您了！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00今はこれまで…浅井長政、これが最後の攻撃だ",
+  "pc_official_zh_tw": "00現在就到此為止了…淺井長政，這是最後的攻擊了！",
+  "pc_official_zh_cn": "00现在就到此为止了…浅井长政，这是最后的攻击了！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00朝倉軍に奇襲をかける！",
+  "pc_official_zh_tw": "00去奇襲朝倉軍吧！",
+  "pc_official_zh_cn": "00去奇袭朝仓军吧！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00半蔵、康政は裏道より朝倉を攻めよ！",
+  "pc_official_zh_tw": "00半藏，和康政從近道去攻打朝倉吧！",
+  "pc_official_zh_cn": "00半藏，和康政从近道去攻打朝仓吧！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00康政、裏道より朝倉を攻めよ！",
+  "pc_official_zh_tw": "00康政，從近道去攻打朝倉吧！",
+  "pc_official_zh_cn": "00康政，从近道去攻打朝仓吧！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00忠勝は中央の砦を攻めよ！",
+  "pc_official_zh_tw": "00忠勝則是攻擊中央的砦吧！",
+  "pc_official_zh_cn": "00忠胜则是攻击中央的砦吧！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00我らは奇襲を悟られぬよう、敵前線を引きつける！",
+  "pc_official_zh_tw": "00為了防止奇襲被發現，我們會在前線吸引敵人的！",
+  "pc_official_zh_cn": "00为了防止奇袭被发现，我们会在前线吸引敌人的！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00あの小うるさい下郎を、さっさと蹴散らすのじゃ！",
+  "pc_official_zh_tw": "00那個嚕嗦的下賤之輩，看本侯爺來教訓他們吧！",
+  "pc_official_zh_cn": "00那个噜嗦的下贱之辈，看本侯爷来教训他们吧！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00裏道より敵が接近中じゃと？　…お粗末な策よの",
+  "pc_official_zh_tw": "00敵人從近道開始接近？　…真是樸實的計策啊。",
+  "pc_official_zh_cn": "00敌人从近道开始接近？　…真是朴实的计策啊。"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00気付かれたか…",
+  "pc_official_zh_tw": "00被發現了嗎…",
+  "pc_official_zh_cn": "00被发现了吗…"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00朝倉義景、御首頂戴する！",
+  "pc_official_zh_tw": "00朝倉義景，交出你的首級吧！",
+  "pc_official_zh_cn": "00朝仓义景，交出你的首级吧！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00げ…下郎、いつの間に！",
+  "pc_official_zh_tw": "00下…下賤之輩啊，什麼時候過來的！",
+  "pc_official_zh_cn": "00下…下贱之辈啊，什么时候过来的！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00奇襲は失敗だ！　全軍、朝倉本陣を攻めよ！",
+  "pc_official_zh_tw": "00奇襲失敗了！全軍進攻朝倉本陣呀！",
+  "pc_official_zh_cn": "00奇袭失败了！全军进攻朝仓本阵呀！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00朝倉は撤退した！",
+  "pc_official_zh_tw": "00朝倉撤退了呀！",
+  "pc_official_zh_cn": "00朝仓撤退了呀！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00これより、織田の救援に向かうぞ！",
+  "pc_official_zh_tw": "00現在開始，前去救援織田軍吧！",
+  "pc_official_zh_cn": "00现在开始，前去救援织田军吧！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00出陣します　徳川軍を止めるのです",
+  "pc_official_zh_tw": "00我要出陣了，來阻止德川軍的前進。",
+  "pc_official_zh_cn": "00我要出阵了，来阻止德川军的前进。"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00ここで立ち止まるわけにはいかぬ！　覚悟！",
+  "pc_official_zh_tw": "00我可不能被阻擋在這裡！覺悟吧！",
+  "pc_official_zh_cn": "00我可不能被阻挡在这里！觉悟吧！"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00あとはカスだ…　蹴散らせ",
+  "pc_official_zh_tw": "00接下來只剩垃圾了…　擊潰汝等吧。",
+  "pc_official_zh_cn": "00接下来只剩垃圾了…　击溃汝等吧。"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00おいおい、必死すぎるぜ…",
+  "pc_official_zh_tw": "00喂喂，這拼命過頭了吧…",
+  "pc_official_zh_cn": "00喂喂，这拼命过头了吧…"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00長政は、しばらく放っておいたほうがよさそうだな",
+  "pc_official_zh_tw": "00還是先放著長政不管會比較好。",
+  "pc_official_zh_cn": "00还是先放著长政不管会比较好。"
+ },
+ {
+  "category": "scenario",
+  "japanese": "00すっげ…長政を倒してもきりがないな…",
+  "pc_official_zh_tw": "00真強…長政怎打都打不倒…",
+  "pc_official_zh_cn": "00真强…长政怎打都打不倒…"
+ }
+]

@@ -1,0 +1,1605 @@
+{
+ "batch": "batch_15.json",
+ "translations": [
+  {
+   "unit_id": "T04287",
+   "translation": "00这就是那灭亡的景象吗"
+  },
+  {
+   "unit_id": "T04288",
+   "translation": "00胜家…把武士时代的终结，好好烙印在眼里"
+  },
+  {
+   "unit_id": "T04289",
+   "translation": "00[02长筱城]出现[03武田军]守备头目！"
+  },
+  {
+   "unit_id": "T04290",
+   "translation": "32[01穴山信君]撤退！"
+  },
+  {
+   "unit_id": "T04291",
+   "translation": "00[01明智光秀]开始向[02鸢巢砦]进军！"
+  },
+  {
+   "unit_id": "T04292",
+   "translation": "00护卫[03岛左进]，压制[02丸山砦]！"
+  },
+  {
+   "unit_id": "T04293",
+   "translation": "00击破[01本多忠胜]，降低[01织田‧德川军]的士气！"
+  },
+  {
+   "unit_id": "T04294",
+   "translation": "00[01柴田胜家]撤退！"
+  },
+  {
+   "unit_id": "T04295",
+   "translation": "00[01织田‧德川军]士气下降！"
+  },
+  {
+   "unit_id": "T04296",
+   "translation": "00[01明智光秀]开始进军！"
+  },
+  {
+   "unit_id": "T04297",
+   "translation": "00[01%s]与[03穴山信君]军团开始战斗！"
+  },
+  {
+   "unit_id": "T04298",
+   "translation": "33[03我方]军在确保退路前撤退！"
+  },
+  {
+   "unit_id": "T04299",
+   "translation": "00[03武田胜赖]开始退却！"
+  },
+  {
+   "unit_id": "T04300",
+   "translation": "11[03武田胜赖]到达[02鸢巢砦]！"
+  },
+  {
+   "unit_id": "T04301",
+   "translation": "00压制由[01佐久间信盛]防守的[02丸山砦]！"
+  },
+  {
+   "unit_id": "T04302",
+   "translation": "00压制[02丸山砦]！"
+  },
+  {
+   "unit_id": "T04303",
+   "translation": "11成功压制[02丸山砦]！"
+  },
+  {
+   "unit_id": "T04304",
+   "translation": "32[01明智光秀]，从[01奥平信昌]手中保护[03武田胜赖]！"
+  },
+  {
+   "unit_id": "T04305",
+   "translation": "00让[03武田胜赖]从[02丸山砦]退却！"
+  },
+  {
+   "unit_id": "T04306",
+   "translation": "32[01织田信忠]开始进军！"
+  },
+  {
+   "unit_id": "T04307",
+   "translation": "00[03武田]本阵后门开启！"
+  },
+  {
+   "unit_id": "T04308",
+   "translation": "00与[03前田庆次]一同击破[01织田信长]！"
+  },
+  {
+   "unit_id": "T04309",
+   "translation": "11[03武田胜赖]到达[02长筱城]！"
+  },
+  {
+   "unit_id": "T04310",
+   "translation": "00与[03前田庆次]一同前进！"
+  },
+  {
+   "unit_id": "T04311",
+   "translation": "32[01服部半藏]分身！"
+  },
+  {
+   "unit_id": "T04312",
+   "translation": "00为确保退路，火速击破[01服部半藏]！"
+  },
+  {
+   "unit_id": "T04313",
+   "translation": "00庆次大人…"
+  },
+  {
+   "unit_id": "T04314",
+   "translation": "00与[03上杉景胜]一同压制[02丸山砦]！"
+  },
+  {
+   "unit_id": "T04315",
+   "translation": "00成功压制[02丸山砦]！"
+  },
+  {
+   "unit_id": "T04316",
+   "translation": "00[03上杉景胜]撤退！"
+  },
+  {
+   "unit_id": "T04317",
+   "translation": "00[01柴田胜家]开始返回[01织田]本阵！"
+  },
+  {
+   "unit_id": "T04318",
+   "translation": "32[01德川军]作为[01织田军]援军出现！"
+  },
+  {
+   "unit_id": "T04319",
+   "translation": "00[03武田]本阵东门开启！"
+  },
+  {
+   "unit_id": "T04320",
+   "translation": "32[01织田军]铁炮队出现！"
+  },
+  {
+   "unit_id": "T04321",
+   "translation": "00[03上杉军]重新开始向[02退却地点]移动！"
+  },
+  {
+   "unit_id": "T04322",
+   "translation": "32[01最上军]伏兵部队出现"
+  },
+  {
+   "unit_id": "T04323",
+   "translation": "32[03上杉军]武将似乎因伏兵奇袭而陷入混乱！"
+  },
+  {
+   "unit_id": "T04324",
+   "translation": "11[03前田庆次]奋战！"
+  },
+  {
+   "unit_id": "T04325",
+   "translation": "11[03上杉军]武将全员退却！"
+  },
+  {
+   "unit_id": "T04326",
+   "translation": "00成功护卫[03上杉军]武将！"
+  },
+  {
+   "unit_id": "T04327",
+   "translation": "00[02第一关所]似乎由[01前田庆次]防守！"
+  },
+  {
+   "unit_id": "T04328",
+   "translation": "00开启[02第二关所砦]北门！"
+  },
+  {
+   "unit_id": "T04329",
+   "translation": "00成功开启[02第二关所砦]北门！"
+  },
+  {
+   "unit_id": "T04330",
+   "translation": "00开启[02第三关所砦]东门！"
+  },
+  {
+   "unit_id": "T04331",
+   "translation": "11成功开启[02第三关所砦]东门！"
+  },
+  {
+   "unit_id": "T04332",
+   "translation": "32[03最上义光]军团似乎被[01上杉军]包围！"
+  },
+  {
+   "unit_id": "T04333",
+   "translation": "00救援[03最上义光]！"
+  },
+  {
+   "unit_id": "T04334",
+   "translation": "00成功救援[03最上义光]！"
+  },
+  {
+   "unit_id": "T04335",
+   "translation": "00阻止[01海盗]侵入[02西北砦]！"
+  },
+  {
+   "unit_id": "T04336",
+   "translation": "00成功阻止[01海盗]进军！"
+  },
+  {
+   "unit_id": "T04337",
+   "translation": "00与[03民兵]一同夺回[02东南砦]！"
+  },
+  {
+   "unit_id": "T04338",
+   "translation": "00成功夺回[02东南砦]！"
+  },
+  {
+   "unit_id": "T04339",
+   "translation": "31似乎有[03民兵]被包围！"
+  },
+  {
+   "unit_id": "T04340",
+   "translation": "00[03民兵]开始向[02船]进军！"
+  },
+  {
+   "unit_id": "T04341",
+   "translation": "00扫清[01海盗]，从[02船]脱出！"
+  },
+  {
+   "unit_id": "T04342",
+   "translation": "00从[02船]脱出！"
+  },
+  {
+   "unit_id": "T04343",
+   "translation": "00成功从[02船]脱出！"
+  },
+  {
+   "unit_id": "T04344",
+   "translation": "00与[03民兵]一同防卫[02东南砦]！"
+  },
+  {
+   "unit_id": "T04345",
+   "translation": "00击破[01头目]！"
+  },
+  {
+   "unit_id": "T04346",
+   "translation": "00成功击破[01头目]！"
+  },
+  {
+   "unit_id": "T04347",
+   "translation": "00[03民兵]开始向[02西南孤岛]进军！"
+  },
+  {
+   "unit_id": "T04348",
+   "translation": "00与[03民兵]一同歼灭[01海盗]！"
+  },
+  {
+   "unit_id": "T04349",
+   "translation": "00成功歼灭[01海盗]！"
+  },
+  {
+   "unit_id": "T04350",
+   "translation": "00[02西北砦]东侧门开启！"
+  },
+  {
+   "unit_id": "T04351",
+   "translation": "11获得[02西南孤岛]的财宝！"
+  },
+  {
+   "unit_id": "T04352",
+   "translation": "32别让[01海盗]侵入村落！"
+  },
+  {
+   "unit_id": "T04353",
+   "translation": "00[01海盗]开始向[02东北砦]进军！"
+  },
+  {
+   "unit_id": "T04354",
+   "translation": "00夺回[02东南砦]！"
+  },
+  {
+   "unit_id": "T04355",
+   "translation": "00[01海盗]侵入[02西北砦]！"
+  },
+  {
+   "unit_id": "T04356",
+   "translation": "11[03民兵]开始救援[02东南砦]！"
+  },
+  {
+   "unit_id": "T04357",
+   "translation": "00[01杂贺众]开始向[03织田]本阵进军！"
+  },
+  {
+   "unit_id": "T04358",
+   "translation": "11[03柴田胜家]开始向[01毛利辉元]进军！"
+  },
+  {
+   "unit_id": "T04359",
+   "translation": "00[01一揆众]开始移动，目标[03前田利家]！"
+  },
+  {
+   "unit_id": "T04360",
+   "translation": "00砦门关闭！"
+  },
+  {
+   "unit_id": "T04361",
+   "translation": "32似乎中了[01下间仲孝]的计策，被关在砦内！"
+  },
+  {
+   "unit_id": "T04362",
+   "translation": "00打倒[01下间仲孝]，从砦中脱出！"
+  },
+  {
+   "unit_id": "T04363",
+   "translation": "00成功击破[01下间仲孝]！"
+  },
+  {
+   "unit_id": "T04364",
+   "translation": "00击破[01乃美宗胜]，救援[03堀秀政]！"
+  },
+  {
+   "unit_id": "T04365",
+   "translation": "00救援[03堀秀政]！"
+  },
+  {
+   "unit_id": "T04366",
+   "translation": "00成功救援[03堀秀政]！"
+  },
+  {
+   "unit_id": "T04367",
+   "translation": "00[03堀秀政]败走！"
+  },
+  {
+   "unit_id": "T04368",
+   "translation": "00听好了，利家　把本阵的防守巩固起来"
+  },
+  {
+   "unit_id": "T04369",
+   "translation": "00哦！　我可不会让信长大人靠近一步！"
+  },
+  {
+   "unit_id": "T04370",
+   "translation": "00利家，太冒进了…明明叫你把防守巩固好"
+  },
+  {
+   "unit_id": "T04371",
+   "translation": "00这一点，还真是继承柴田大人啊"
+  },
+  {
+   "unit_id": "T04372",
+   "translation": "00利家那家伙，不知和柴田大人发生了什么…太激动了"
+  },
+  {
+   "unit_id": "T04373",
+   "translation": "00喂——，利家，一个人冲太危险了！"
+  },
+  {
+   "unit_id": "T04374",
+   "translation": "00想打本阵的主意吗…休想！"
+  },
+  {
+   "unit_id": "T04375",
+   "translation": "00和柴田大人闹别扭了？"
+  },
+  {
+   "unit_id": "T04376",
+   "translation": "00是啊，叔父大人不愿意我到你手下"
+  },
+  {
+   "unit_id": "T04377",
+   "translation": "00利家，那可不对…"
+  },
+  {
+   "unit_id": "T04378",
+   "translation": "00柴田大人想说的不是这个意思"
+  },
+  {
+   "unit_id": "T04379",
+   "translation": "00人一动，时代就动；时代一动，人也就动…"
+  },
+  {
+   "unit_id": "T04380",
+   "translation": "00他大概是想问你，有没有那份觉悟吧"
+  },
+  {
+   "unit_id": "T04381",
+   "translation": "00说什么觉悟…我们不是同伴吗"
+  },
+  {
+   "unit_id": "T04382",
+   "translation": "00是啊，要是信长大人一直都在的话"
+  },
+  {
+   "unit_id": "T04383",
+   "translation": "00断绝兵粮的话，仗就能干脆利落地结束…死人也会少些"
+  },
+  {
+   "unit_id": "T04384",
+   "translation": "00利家，给我阻止！　阻止他、立功、出人头地！"
+  },
+  {
+   "unit_id": "T04385",
+   "translation": "00利家，你这次的功劳，辛苦了"
+  },
+  {
+   "unit_id": "T04386",
+   "translation": "00是，不胜感激之言…"
+  },
+  {
+   "unit_id": "T04387",
+   "translation": "00干得好，利家！　哎呀，真是太高兴了！"
+  },
+  {
+   "unit_id": "T04388",
+   "translation": "00得到了信长大人的认可…多亏秀吉在背后支持…"
+  },
+  {
+   "unit_id": "T04389",
+   "translation": "00中计了吧，飞蛾扑火自投罗网！"
+  },
+  {
+   "unit_id": "T04390",
+   "translation": "00不好意思，这头功就让我拿下了，大将"
+  },
+  {
+   "unit_id": "T04391",
+   "translation": "00不过完全看不出是初阵啊"
+  },
+  {
+   "unit_id": "T04392",
+   "translation": "00我是说，这是和秀吉搭档以来的第一份功劳"
+  },
+  {
+   "unit_id": "T04393",
+   "translation": "00是吗，原来你跟那个秀吉是一起的…"
+  },
+  {
+   "unit_id": "T04394",
+   "translation": "00只要我出人头地，也能报答叔父大人…"
+  },
+  {
+   "unit_id": "T04395",
+   "translation": "00无论我在哪里，都是叔父大人的…！"
+  },
+  {
+   "unit_id": "T04396",
+   "translation": "00讨伐眼前的敌人…那就是战场上该做的事"
+  },
+  {
+   "unit_id": "T04397",
+   "translation": "00那样自然就能展现鬼柴田的军魂"
+  },
+  {
+   "unit_id": "T04398",
+   "translation": "00…就让他们见识鬼柴田的军魂！"
+  },
+  {
+   "unit_id": "T04399",
+   "translation": "22[03村上水军]覆灭！"
+  },
+  {
+   "unit_id": "T04400",
+   "translation": "00[03本愿寺军]开始进军！"
+  },
+  {
+   "unit_id": "T04401",
+   "translation": "00[03一揆众]再次开始进军！"
+  },
+  {
+   "unit_id": "T04402",
+   "translation": "00击破[01森兰丸]，打开[01织田]本阵的门！"
+  },
+  {
+   "unit_id": "T04403",
+   "translation": "00占据[01敌军]船队，让炮击停止！"
+  },
+  {
+   "unit_id": "T04404",
+   "translation": "00压制[01敌军]据点，占据船队！"
+  },
+  {
+   "unit_id": "T04405",
+   "translation": "00成功让[01敌军]船队的炮击停止！"
+  },
+  {
+   "unit_id": "T04406",
+   "translation": "00把[03毛利军]兵粮船引进来！"
+  },
+  {
+   "unit_id": "T04407",
+   "translation": "00被雇来一看，根本没法跟织田打啊"
+  },
+  {
+   "unit_id": "T04408",
+   "translation": "00兵粮也被切断，大家都失去了战意…失去了活下去的希望"
+  },
+  {
+   "unit_id": "T04409",
+   "translation": "00孙，该怎么办才好？"
+  },
+  {
+   "unit_id": "T04410",
+   "translation": "00不放弃就行　然后把希望找回来吧"
+  },
+  {
+   "unit_id": "T04411",
+   "translation": "00敌人里好像还有父亲…真是伤脑筋"
+  },
+  {
+   "unit_id": "T04412",
+   "translation": "00要是我的出身暴露了，会不会被孙讨厌…"
+  },
+  {
+   "unit_id": "T04413",
+   "translation": "00我方的兵粮船会从南边来…虽然危险，能拜托你吗？"
+  },
+  {
+   "unit_id": "T04414",
+   "translation": "00交给我吧，大家活下去的希望，我一定送到"
+  },
+  {
+   "unit_id": "T04415",
+   "translation": "00等着吧　我一定把兵粮送到"
+  },
+  {
+   "unit_id": "T04416",
+   "translation": "00干得好…你为大家找回了活下去的希望"
+  },
+  {
+   "unit_id": "T04417",
+   "translation": "00我只是回应了孙的信任！　来，继续进攻"
+  },
+  {
+   "unit_id": "T04418",
+   "translation": "00你难道是…"
+  },
+  {
+   "unit_id": "T04419",
+   "translation": "00父、父、父亲…"
+  },
+  {
+   "unit_id": "T04420",
+   "translation": "00让开！　就算揍孙市一顿也要让他退下！"
+  },
+  {
+   "unit_id": "T04421",
+   "translation": "00为什么！？　秀吉不是孙的朋友吗？"
+  },
+  {
+   "unit_id": "T04422",
+   "translation": "00正因为是朋友，才不能让他被信长大人注意到！"
+  },
+  {
+   "unit_id": "T04423",
+   "translation": "00不过还真让人吃惊　你原来是明智家的大小姐啊"
+  },
+  {
+   "unit_id": "T04424",
+   "translation": "00…孙会讨厌我吗？"
+  },
+  {
+   "unit_id": "T04425",
+   "translation": "00有型的男人不会在意那种事　而且"
+  },
+  {
+   "unit_id": "T04426",
+   "translation": "00我们是朋友，对吧？"
+  },
+  {
+   "unit_id": "T04427",
+   "translation": "00好厉害的船…必须让炮击停下来！"
+  },
+  {
+   "unit_id": "T04428",
+   "translation": "00谢谢…我也涌起了我们也能做到的希望"
+  },
+  {
+   "unit_id": "T04429",
+   "translation": "00嗯　我也很高兴"
+  },
+  {
+   "unit_id": "T04430",
+   "translation": "00那小姑娘挺能干嘛　她的主人好像是…"
+  },
+  {
+   "unit_id": "T04431",
+   "translation": "00杂贺、孙市…"
+  },
+  {
+   "unit_id": "T04432",
+   "translation": "00哎呀，是那个铁炮佣兵的情人？"
+  },
+  {
+   "unit_id": "T04433",
+   "translation": "00孙说过不是那么回事　是朋友"
+  },
+  {
+   "unit_id": "T04434",
+   "translation": "00既然是女人，就把那当成屈辱吧！"
+  },
+  {
+   "unit_id": "T04435",
+   "translation": "00我反倒觉得骄傲！"
+  },
+  {
+   "unit_id": "T04436",
+   "translation": "00来了个气势十足的小丫头"
+  },
+  {
+   "unit_id": "T04437",
+   "translation": "00还是说，只是单纯沉不住气？"
+  },
+  {
+   "unit_id": "T04438",
+   "translation": "00你是什么人　你想要什么"
+  },
+  {
+   "unit_id": "T04439",
+   "translation": "00我是孙的力量　我想成为孙的力量"
+  },
+  {
+   "unit_id": "T04440",
+   "translation": "00好，大小姐，就差一点了　等这结束之后"
+  },
+  {
+   "unit_id": "T04441",
+   "translation": "00去我的故乡吧　也得让你知道战场之外的世界"
+  },
+  {
+   "unit_id": "T04442",
+   "translation": "00真的吗！　那真是期待"
+  },
+  {
+   "unit_id": "T04443",
+   "translation": "00孙的故乡想必是个很热闹的地方吧…"
+  },
+  {
+   "unit_id": "T04444",
+   "translation": "32[04毛利]水军登陆大坂湾！"
+  },
+  {
+   "unit_id": "T04445",
+   "translation": "33[01织田]军船封锁大坂湾！"
+  },
+  {
+   "unit_id": "T04446",
+   "translation": "00击破[01羽柴秀吉]和[01九鬼嘉隆]，压制[01织田]军船！"
+  },
+  {
+   "unit_id": "T04447",
+   "translation": "00压制[01织田]军船！"
+  },
+  {
+   "unit_id": "T04448",
+   "translation": "11成功压制[01织田]军船！"
+  },
+  {
+   "unit_id": "T04449",
+   "translation": "00打倒[01海盗]！"
+  },
+  {
+   "unit_id": "T04450",
+   "translation": "32[01海盗]援军出现！"
+  },
+  {
+   "unit_id": "T04451",
+   "translation": "32[01海盗]奇袭！"
+  },
+  {
+   "unit_id": "T04452",
+   "translation": "00[03宫本武藏]出现！"
+  },
+  {
+   "unit_id": "T04453",
+   "translation": "00扫清[01海盗]的奇袭部队！"
+  },
+  {
+   "unit_id": "T04454",
+   "translation": "00成功扫清[01海盗]的奇袭部队！"
+  },
+  {
+   "unit_id": "T04455",
+   "translation": "32[01保镖]出现！"
+  },
+  {
+   "unit_id": "T04456",
+   "translation": "00击破[01保镖]！"
+  },
+  {
+   "unit_id": "T04457",
+   "translation": "00成功击破[01保镖]！"
+  },
+  {
+   "unit_id": "T04458",
+   "translation": "00因[01海盗]的计策，[02西北砦]所有门封闭！"
+  },
+  {
+   "unit_id": "T04459",
+   "translation": "00[01海盗]的船出现！"
+  },
+  {
+   "unit_id": "T04460",
+   "translation": "00[01海盗头目]似乎企图乘船逃亡！"
+  },
+  {
+   "unit_id": "T04461",
+   "translation": "00别让[01海盗头目]逃掉！"
+  },
+  {
+   "unit_id": "T04462",
+   "translation": "00砦内的[01海盗]似乎把门封闭了！"
+  },
+  {
+   "unit_id": "T04463",
+   "translation": "00[01海盗]撤退！"
+  },
+  {
+   "unit_id": "T04464",
+   "translation": "00击破[01海盗头目]！"
+  },
+  {
+   "unit_id": "T04465",
+   "translation": "00成功击破[01海盗头目]！"
+  },
+  {
+   "unit_id": "T04466",
+   "translation": "32[01海盗头目]似乎到达了逃亡地点！"
+  },
+  {
+   "unit_id": "T04467",
+   "translation": "00阻止逃亡失败！"
+  },
+  {
+   "unit_id": "T04468",
+   "translation": "00[03全体民兵]平安撤退！"
+  },
+  {
+   "unit_id": "T04469",
+   "translation": "00作为救出所有[03民兵]的奖赏，获得[02%d两]！"
+  },
+  {
+   "unit_id": "T04470",
+   "translation": "32[04德川军]出现！"
+  },
+  {
+   "unit_id": "T04471",
+   "translation": "00[03民兵]开始向[02东南砦]撤退！"
+  },
+  {
+   "unit_id": "T04472",
+   "translation": "00[03民兵]撤退！"
+  },
+  {
+   "unit_id": "T04473",
+   "translation": "00击破[04稻姬]！"
+  },
+  {
+   "unit_id": "T04474",
+   "translation": "00成功击破[04稻姬]！"
+  },
+  {
+   "unit_id": "T04475",
+   "translation": "32[03民兵]因[01海盗]而撤退！"
+  },
+  {
+   "unit_id": "T04476",
+   "translation": "32[03民兵]全灭！"
+  },
+  {
+   "unit_id": "T04477",
+   "translation": "00[02中央门]似乎被关闭了！"
+  },
+  {
+   "unit_id": "T04478",
+   "translation": "00打倒[01海盗]，救出[03民兵]！"
+  },
+  {
+   "unit_id": "T04479",
+   "translation": "00在打倒[01海盗头目]之前，保护[03民兵]！"
+  },
+  {
+   "unit_id": "T04480",
+   "translation": "00成功救出[03民兵]！"
+  },
+  {
+   "unit_id": "T04481",
+   "translation": "00救出[03民兵]失败！"
+  },
+  {
+   "unit_id": "T04482",
+   "translation": "00打倒砦内的[01海盗]，从砦中脱出！"
+  },
+  {
+   "unit_id": "T04483",
+   "translation": "00真是无可奈何的争斗…必须由我来终结"
+  },
+  {
+   "unit_id": "T04484",
+   "translation": "00海盗那边稍微值得一砍吧"
+  },
+  {
+   "unit_id": "T04485",
+   "translation": "00你是什么东西！"
+  },
+  {
+   "unit_id": "T04486",
+   "translation": "00想跟我们作对吗！"
+  },
+  {
+   "unit_id": "T04487",
+   "translation": "00哪里的话，我会漂亮地砍了你、救你解脱"
+  },
+  {
+   "unit_id": "T04488",
+   "translation": "00不用再痛苦了…我已经把你漂亮地砍了"
+  },
+  {
+   "unit_id": "T04489",
+   "translation": "00啊啊…可是，还有很多可怜的人…"
+  },
+  {
+   "unit_id": "T04490",
+   "translation": "00你这家伙…来我们岛上干什么"
+  },
+  {
+   "unit_id": "T04491",
+   "translation": "00想抢我们的财宝，可没门"
+  },
+  {
+   "unit_id": "T04492",
+   "translation": "00这就是财宝吗…为了这种东西丑陋地争斗…"
+  },
+  {
+   "unit_id": "T04493",
+   "translation": "00真可怜…等着，现在就帮你们结束"
+  },
+  {
+   "unit_id": "T04494",
+   "translation": "00不用道谢…我只是因为必须砍才砍的"
+  },
+  {
+   "unit_id": "T04495",
+   "translation": "00如果不介意排在海盗后面，我也把你们漂亮地砍了"
+  },
+  {
+   "unit_id": "T04496",
+   "translation": "00终于有趣起来了…虽然只有一点"
+  },
+  {
+   "unit_id": "T04497",
+   "translation": "00对付一个人还上这么多…真是卑鄙！"
+  },
+  {
+   "unit_id": "T04498",
+   "translation": "00你们这些混蛋！　无双之剑可不会沉默！"
+  },
+  {
+   "unit_id": "T04499",
+   "translation": "00已经结束了？"
+  },
+  {
+   "unit_id": "T04500",
+   "translation": "00我是宫本武藏！　虽然不知道你是谁，我来帮你！"
+  },
+  {
+   "unit_id": "T04501",
+   "translation": "00我是佐佐木小次郎…请多关照哦，武藏？"
+  },
+  {
+   "unit_id": "T04502",
+   "translation": "00有强者的味道"
+  },
+  {
+   "unit_id": "T04503",
+   "translation": "00逞强也就到此为止了，涂白脸的家伙？"
+  },
+  {
+   "unit_id": "T04504",
+   "translation": "00太弱了…弱得让人都悲哀了"
+  },
+  {
+   "unit_id": "T04505",
+   "translation": "00谁、谁要跟你这种家伙打啊！　再见！"
+  },
+  {
+   "unit_id": "T04506",
+   "translation": "00只要上了船，就是我们说了算！"
+  },
+  {
+   "unit_id": "T04507",
+   "translation": "00要是让那种家伙逃了，我的剑会哭的"
+  },
+  {
+   "unit_id": "T04508",
+   "translation": "00丢下手下一跑了之吗！　混蛋…别想逃！"
+  },
+  {
+   "unit_id": "T04509",
+   "translation": "00那么，不打倒这些家伙，门就不会开吗？"
+  },
+  {
+   "unit_id": "T04510",
+   "translation": "00头目先生，我可不会让你逃哦？"
+  },
+  {
+   "unit_id": "T04511",
+   "translation": "00居然逃了，真没意思"
+  },
+  {
+   "unit_id": "T04512",
+   "translation": "00算了，没关系　得去把头目砍了"
+  },
+  {
+   "unit_id": "T04513",
+   "translation": "00呜、呜呜！　只、只能干了吗！"
+  },
+  {
+   "unit_id": "T04514",
+   "translation": "00你做不到的…只会被我砍而已"
+  },
+  {
+   "unit_id": "T04515",
+   "translation": "00谁要被你那三流剑砍中…再见！"
+  },
+  {
+   "unit_id": "T04516",
+   "translation": "00啊——，被他逃了"
+  },
+  {
+   "unit_id": "T04517",
+   "translation": "00没劲了…我回去了"
+  },
+  {
+   "unit_id": "T04518",
+   "translation": "00公主，那里有个像是海盗的男人，还有个凶气腾腾的家伙！"
+  },
+  {
+   "unit_id": "T04519",
+   "translation": "00听说海盗来袭就赶来了…看来盗贼们起了内讧"
+  },
+  {
+   "unit_id": "T04520",
+   "translation": "00能逃的人，快逃进砦里！"
+  },
+  {
+   "unit_id": "T04521",
+   "translation": "00得救了！　剩下就交给德川大人吧"
+  },
+  {
+   "unit_id": "T04522",
+   "translation": "00为什么呢…常有人这么说我"
+  },
+  {
+   "unit_id": "T04523",
+   "translation": "00我只是想帮助大家而已"
+  },
+  {
+   "unit_id": "T04524",
+   "translation": "00何等剑技…不过，倒意外地好掌控"
+  },
+  {
+   "unit_id": "T04525",
+   "translation": "00找到了一个似乎能成为好棋子的男人"
+  },
+  {
+   "unit_id": "T04526",
+   "translation": "00是吗，不保护的话就会被干掉啊"
+  },
+  {
+   "unit_id": "T04527",
+   "translation": "00放心…我不会再让除我以外的家伙砍你的…"
+  },
+  {
+   "unit_id": "T04528",
+   "translation": "00真可怜…死得那么惨…对不起…对不起…"
+  },
+  {
+   "unit_id": "T04529",
+   "translation": "00要是我漂亮地砍了你就好了"
+  },
+  {
+   "unit_id": "T04530",
+   "translation": "00我这身打扮…才不是海盗！"
+  },
+  {
+   "unit_id": "T04531",
+   "translation": "00啊啊武藏，好强啊…让人兴奋得发抖"
+  },
+  {
+   "unit_id": "T04532",
+   "translation": "00把门关上！　别让那个怪家伙靠近！"
+  },
+  {
+   "unit_id": "T04533",
+   "translation": "00没用的，我会从别的路去砍你"
+  },
+  {
+   "unit_id": "T04534",
+   "translation": "32[01山贼]突袭[03民兵]！"
+  },
+  {
+   "unit_id": "T04535",
+   "translation": "00援护[03民兵]退却！"
+  },
+  {
+   "unit_id": "T04536",
+   "translation": "00成功援护[03民兵]退却！"
+  },
+  {
+   "unit_id": "T04537",
+   "translation": "00[03民兵]与[01山贼]开始战斗！"
+  },
+  {
+   "unit_id": "T04538",
+   "translation": "00支援[03民兵]！"
+  },
+  {
+   "unit_id": "T04539",
+   "translation": "00成功支援[03民兵]！　"
+  },
+  {
+   "unit_id": "T04540",
+   "translation": "32[01山贼]从[02村落]诘所出现！"
+  },
+  {
+   "unit_id": "T04541",
+   "translation": "00击破[01山贼]１００人以上！"
+  },
+  {
+   "unit_id": "T04542",
+   "translation": "00成功击破[01山贼]１００人！"
+  },
+  {
+   "unit_id": "T04543",
+   "translation": "00夺回[02村落]诘所！"
+  },
+  {
+   "unit_id": "T04544",
+   "translation": "00救援[03民兵]，压制[02西砦]！"
+  },
+  {
+   "unit_id": "T04545",
+   "translation": "00击破[01六角义贤]！"
+  },
+  {
+   "unit_id": "T04546",
+   "translation": "00成功击破[01六角义贤]！"
+  },
+  {
+   "unit_id": "T04547",
+   "translation": "33[02村落]覆灭！"
+  },
+  {
+   "unit_id": "T04548",
+   "translation": "00[02西砦]东北门开启！"
+  },
+  {
+   "unit_id": "T04549",
+   "translation": "32[01山贼]从[02西砦]开始进军！"
+  },
+  {
+   "unit_id": "T04550",
+   "translation": "32[01山贼]从[02东砦]开始进军！"
+  },
+  {
+   "unit_id": "T04551",
+   "translation": "00让所有[03民兵]平安退却！"
+  },
+  {
+   "unit_id": "T04552",
+   "translation": "00让全体[03民兵]退却！"
+  },
+  {
+   "unit_id": "T04553",
+   "translation": "00全体[03民兵]成功退却！"
+  },
+  {
+   "unit_id": "T04554",
+   "translation": "33[03民兵]在退却前撤退！"
+  },
+  {
+   "unit_id": "T04555",
+   "translation": "00让[03民兵]平安退却至[02西南诘所]！"
+  },
+  {
+   "unit_id": "T04556",
+   "translation": "00让[03民兵]平安退却至[02东北诘所]！"
+  },
+  {
+   "unit_id": "T04557",
+   "translation": "00[03民兵]开始退却！"
+  },
+  {
+   "unit_id": "T04558",
+   "translation": "00击破[01山贼]，火速前往[02村落]！"
+  },
+  {
+   "unit_id": "T04559",
+   "translation": "00打开[02村落]的门！"
+  },
+  {
+   "unit_id": "T04560",
+   "translation": "00成功打开[02村落]的门！"
+  },
+  {
+   "unit_id": "T04561",
+   "translation": "00救援[03民兵]，击破[01山贼]！"
+  },
+  {
+   "unit_id": "T04562",
+   "translation": "32[01山贼]在[02退却地点]出现！"
+  },
+  {
+   "unit_id": "T04563",
+   "translation": "00击破[01山贼]，确保退路！"
+  },
+  {
+   "unit_id": "T04564",
+   "translation": "00确保[03民兵]的退路！"
+  },
+  {
+   "unit_id": "T04565",
+   "translation": "00成功确保[03民兵]的退路！"
+  },
+  {
+   "unit_id": "T04566",
+   "translation": "00[02村落]东门关闭！"
+  },
+  {
+   "unit_id": "T04567",
+   "translation": "00火速前往[02西砦]！"
+  },
+  {
+   "unit_id": "T04568",
+   "translation": "32[01六角义贤]开始进军！"
+  },
+  {
+   "unit_id": "T04569",
+   "translation": "32[01山贼]开始向两座[02砦]进军！"
+  },
+  {
+   "unit_id": "T04570",
+   "translation": "32[01山贼]包围两座[02砦]！"
+  },
+  {
+   "unit_id": "T04571",
+   "translation": "32[01山贼]从[02村落]开始进军！"
+  },
+  {
+   "unit_id": "T04572",
+   "translation": "00阻止[01山贼]侵入[02西砦]！"
+  },
+  {
+   "unit_id": "T04573",
+   "translation": "00成功阻止[01山贼]侵入[02西砦]！"
+  },
+  {
+   "unit_id": "T04574",
+   "translation": "00[01山贼]侵入[02西砦]！"
+  },
+  {
+   "unit_id": "T04575",
+   "translation": "00阻止[01山贼]侵入[02东砦]！"
+  },
+  {
+   "unit_id": "T04576",
+   "translation": "00成功阻止[01山贼]侵入[02东砦]！"
+  },
+  {
+   "unit_id": "T04577",
+   "translation": "00[01山贼]侵入[02东砦]！"
+  },
+  {
+   "unit_id": "T04578",
+   "translation": "00成功保护全体[03民兵]！"
+  },
+  {
+   "unit_id": "T04579",
+   "translation": "00[02村落]东侧的门开启！"
+  },
+  {
+   "unit_id": "T04580",
+   "translation": "00击破[02１３０人]！"
+  },
+  {
+   "unit_id": "T04581",
+   "translation": "00击破[02１５０人]！"
+  },
+  {
+   "unit_id": "T04582",
+   "translation": "00击破[02１７０人]！"
+  },
+  {
+   "unit_id": "T04583",
+   "translation": "11在[02２分钟]内击破[02２００人]！"
+  },
+  {
+   "unit_id": "T04584",
+   "translation": "22[03民兵]１个部队败走！"
+  },
+  {
+   "unit_id": "T04585",
+   "translation": "22[03民兵]２个部队败走！"
+  },
+  {
+   "unit_id": "T04586",
+   "translation": "22[03民兵]３个部队败走！"
+  },
+  {
+   "unit_id": "T04587",
+   "translation": "22[03民兵]４个部队败走！"
+  },
+  {
+   "unit_id": "T04588",
+   "translation": "22[03民兵]５个部队败走！"
+  },
+  {
+   "unit_id": "T04589",
+   "translation": "11[03远藤直经]开始进军！"
+  },
+  {
+   "unit_id": "T04590",
+   "translation": "11[03赤尾清纲]开始进军！"
+  },
+  {
+   "unit_id": "T04591",
+   "translation": "11[03矶野员昌]开始进军！"
+  },
+  {
+   "unit_id": "T04592",
+   "translation": "00从[01山贼]手中保护[02村落]的全体[03民兵]！"
+  },
+  {
+   "unit_id": "T04593",
+   "translation": "00护卫全体[03民兵]！"
+  },
+  {
+   "unit_id": "T04594",
+   "translation": "00成功护卫全体[03民兵]！"
+  },
+  {
+   "unit_id": "T04595",
+   "translation": "00[03我方]似乎陷入苦战！"
+  },
+  {
+   "unit_id": "T04596",
+   "translation": "00[03矶野员昌]和[03赤尾清纲]撤退！"
+  },
+  {
+   "unit_id": "T04597",
+   "translation": "00[03浅井长政]侵入[02东砦]！"
+  },
+  {
+   "unit_id": "T04598",
+   "translation": "00成功援护[03浅井长政]向[02东砦]进军！"
+  },
+  {
+   "unit_id": "T04599",
+   "translation": "32[01头目]在[02村落]出现！"
+  },
+  {
+   "unit_id": "T04600",
+   "translation": "00[03浅井长政]开始向[02东砦]进军！"
+  },
+  {
+   "unit_id": "T04601",
+   "translation": "00从[01山贼]手中防卫[03我方]本阵！"
+  },
+  {
+   "unit_id": "T04602",
+   "translation": "00[03我方]本阵因[01山贼]而沦陷！"
+  },
+  {
+   "unit_id": "T04603",
+   "translation": "00[03浅井军]开始向[02村落]进军！"
+  },
+  {
+   "unit_id": "T04604",
+   "translation": "00为了安全，避免单骑突入！"
+  },
+  {
+   "unit_id": "T04605",
+   "translation": "32[01山贼]开始向[02村落]进军！"
+  },
+  {
+   "unit_id": "T04606",
+   "translation": "00[03明智光秀]撤退！"
+  },
+  {
+   "unit_id": "T04607",
+   "translation": "00[03堀秀政]撤退！"
+  },
+  {
+   "unit_id": "T04608",
+   "translation": "00[01杂贺众]奇袭[03泷川一益]军团！"
+  },
+  {
+   "unit_id": "T04609",
+   "translation": "00击破[01三井游云轩]，救援[03明智光秀]！"
+  },
+  {
+   "unit_id": "T04610",
+   "translation": "00击破[01三井游云轩]，救援[03堀秀政]！"
+  },
+  {
+   "unit_id": "T04611",
+   "translation": "00击破[01三井游云轩]，救援[03泷川一益]！"
+  },
+  {
+   "unit_id": "T04612",
+   "translation": "00击破[01宫本兵部]，救援[03织田信忠]！"
+  },
+  {
+   "unit_id": "T04613",
+   "translation": "32[01坂井与四郎]军团作为伏兵出现！"
+  },
+  {
+   "unit_id": "T04614",
+   "translation": "00击破[01坂井与四郎]，救援[03泷川一益]！"
+  },
+  {
+   "unit_id": "T04615",
+   "translation": "33[03我方]本阵因[01杂贺众]猛攻而陷入苦战！"
+  },
+  {
+   "unit_id": "T04616",
+   "translation": "00击破[01杂贺孙六]和[01坂井与四郎]，压制[02东南砦]！"
+  },
+  {
+   "unit_id": "T04617",
+   "translation": "32[01杂贺孙市]军团开始向[03我方]本阵进军！"
+  },
+  {
+   "unit_id": "T04618",
+   "translation": "32[01森兰丸]军团开始进军！"
+  },
+  {
+   "unit_id": "T04619",
+   "translation": "00[01直江兼续]开始向[02西砦]进军！"
+  },
+  {
+   "unit_id": "T04620",
+   "translation": "00[01直江兼续]开始向[02中央砦]进军！"
+  },
+  {
+   "unit_id": "T04621",
+   "translation": "00[01直江兼续]开始向[02东砦]进军！"
+  },
+  {
+   "unit_id": "T04622",
+   "translation": "00[01真田幸村]开始向[02西砦]进军！"
+  },
+  {
+   "unit_id": "T04623",
+   "translation": "00[01真田幸村]开始向[02中央砦]进军！"
+  },
+  {
+   "unit_id": "T04624",
+   "translation": "00[01真田幸村]开始向[02东砦]进军！"
+  },
+  {
+   "unit_id": "T04625",
+   "translation": "00阻止[01直江兼续]侵入[02西砦]！"
+  },
+  {
+   "unit_id": "T04626",
+   "translation": "11阻止[01直江兼续]侵入[02西砦]！"
+  },
+  {
+   "unit_id": "T04627",
+   "translation": "32[01直江兼续]侵入[02西砦]！"
+  },
+  {
+   "unit_id": "T04628",
+   "translation": "00阻止[01直江兼续]侵入[02中央砦]！"
+  },
+  {
+   "unit_id": "T04629",
+   "translation": "11阻止[01直江兼续]侵入[02中央砦]！"
+  },
+  {
+   "unit_id": "T04630",
+   "translation": "32[01直江兼续]侵入[02中央砦]！"
+  },
+  {
+   "unit_id": "T04631",
+   "translation": "00阻止[01直江兼续]侵入[02东砦]！"
+  },
+  {
+   "unit_id": "T04632",
+   "translation": "11阻止[01直江兼续]侵入[02东砦]！"
+  },
+  {
+   "unit_id": "T04633",
+   "translation": "32[01直江兼续]侵入[02东砦]！"
+  },
+  {
+   "unit_id": "T04634",
+   "translation": "00阻止[01真田幸村]侵入[02西砦]！"
+  },
+  {
+   "unit_id": "T04635",
+   "translation": "11阻止[01真田幸村]侵入[02西砦]！"
+  },
+  {
+   "unit_id": "T04636",
+   "translation": "32[01真田幸村]侵入[02西砦]！"
+  },
+  {
+   "unit_id": "T04637",
+   "translation": "00阻止[01真田幸村]侵入[02中央砦]！"
+  },
+  {
+   "unit_id": "T04638",
+   "translation": "11阻止[01真田幸村]侵入[02中央砦]！"
+  },
+  {
+   "unit_id": "T04639",
+   "translation": "32[01真田幸村]侵入[02中央砦]！"
+  },
+  {
+   "unit_id": "T04640",
+   "translation": "00阻止[01真田幸村]侵入[02东砦]！"
+  },
+  {
+   "unit_id": "T04641",
+   "translation": "11阻止[01真田幸村]侵入[02东砦]！"
+  },
+  {
+   "unit_id": "T04642",
+   "translation": "32[01真田幸村]侵入[02东砦]！"
+  },
+  {
+   "unit_id": "T04643",
+   "translation": "00阻止[01北条氏直]侵入[02西砦]！"
+  },
+  {
+   "unit_id": "T04644",
+   "translation": "11阻止[01北条氏直]侵入[02西砦]！"
+  },
+  {
+   "unit_id": "T04645",
+   "translation": "32[01北条氏直]侵入[02西砦]！"
+  },
+  {
+   "unit_id": "T04646",
+   "translation": "00阻止[01北条氏直]侵入[02中央砦]！"
+  },
+  {
+   "unit_id": "T04647",
+   "translation": "11阻止[01北条氏直]侵入[02中央砦]！"
+  },
+  {
+   "unit_id": "T04648",
+   "translation": "32[01北条氏直]侵入[02中央砦]！"
+  },
+  {
+   "unit_id": "T04649",
+   "translation": "00阻止[01北条氏直]侵入[02东砦]！"
+  },
+  {
+   "unit_id": "T04650",
+   "translation": "11阻止[01北条氏直]侵入[02东砦]！"
+  },
+  {
+   "unit_id": "T04651",
+   "translation": "32[01北条氏直]侵入[02东砦]！"
+  },
+  {
+   "unit_id": "T04652",
+   "translation": "00阻止[01岛津义久]侵入[02西砦]！"
+  },
+  {
+   "unit_id": "T04653",
+   "translation": "11阻止[01岛津义久]侵入[02西砦]！"
+  },
+  {
+   "unit_id": "T04654",
+   "translation": "32[01岛津义久]侵入[02西砦]！"
+  },
+  {
+   "unit_id": "T04655",
+   "translation": "00阻止[01岛津义久]侵入[02中央砦]！"
+  },
+  {
+   "unit_id": "T04656",
+   "translation": "11阻止[01岛津义久]侵入[02中央砦]！"
+  },
+  {
+   "unit_id": "T04657",
+   "translation": "32[01岛津义久]侵入[02中央砦]！"
+  },
+  {
+   "unit_id": "T04658",
+   "translation": "00阻止[01岛津义久]侵入[02东砦]！"
+  },
+  {
+   "unit_id": "T04659",
+   "translation": "11阻止[01岛津义久]侵入[02东砦]！"
+  },
+  {
+   "unit_id": "T04660",
+   "translation": "32[01岛津义久]侵入[02东砦]！"
+  },
+  {
+   "unit_id": "T04661",
+   "translation": "22杂贺之里因[01织田军]攻击，似乎已基本覆灭！"
+  },
+  {
+   "unit_id": "T04662",
+   "translation": "00[03杂贺孙市]为暗杀[01织田信长]而暂时撤退！"
+  },
+  {
+   "unit_id": "T04663",
+   "translation": "00[02东南砦]北门、西门开启！"
+  },
+  {
+   "unit_id": "T04664",
+   "translation": "00[01织田军]开始向[02东南砦]进军！"
+  },
+  {
+   "unit_id": "T04665",
+   "translation": "00[01织田军]第二阵开始向[02东南砦]进军！"
+  },
+  {
+   "unit_id": "T04666",
+   "translation": "00击破[01织田军]第二阵，使[01织田]本阵防守空虚！"
+  },
+  {
+   "unit_id": "T04667",
+   "translation": "00击破[01丹羽长秀]和[01筒井顺庆]！"
+  },
+  {
+   "unit_id": "T04668",
+   "translation": "00成功击破[01丹羽长秀]和[01筒井顺庆]！"
+  },
+  {
+   "unit_id": "T04669",
+   "translation": "00击破[01织田军]第二阵！"
+  },
+  {
+   "unit_id": "T04670",
+   "translation": "00成功击破[01织田军]第二阵！"
+  },
+  {
+   "unit_id": "T04671",
+   "translation": "00[01织田军]主力部队开始向[02东南砦]进军！"
+  },
+  {
+   "unit_id": "T04672",
+   "translation": "11成功使[01织田]本阵防守空虚！"
+  },
+  {
+   "unit_id": "T04673",
+   "translation": "00[03杂贺众]全军士气上升！"
+  },
+  {
+   "unit_id": "T04674",
+   "translation": "00[03杂贺众]士气下降！"
+  },
+  {
+   "unit_id": "T04675",
+   "translation": "00[03杂贺孙市]出现在[01织田]本阵附近！"
+  },
+  {
+   "unit_id": "T04676",
+   "translation": "32[03杂贺孙市]暗杀[01织田信长]失败！"
+  },
+  {
+   "unit_id": "T04677",
+   "translation": "22[03杂贺孙市]生死不明！"
+  },
+  {
+   "unit_id": "T04678",
+   "translation": "22因[01织田军]火计，[02中央砦]起火燃烧！"
+  },
+  {
+   "unit_id": "T04679",
+   "translation": "32[01织田军]开始总攻击！"
+  },
+  {
+   "unit_id": "T04680",
+   "translation": "00说服[03我方]部队，护卫至[02脱出地点]！"
+  },
+  {
+   "unit_id": "T04681",
+   "translation": "00成功说服中央的[03我方]部队！"
+  },
+  {
+   "unit_id": "T04682",
+   "translation": "00引导[03铃木佐太夫]至脱出地点！"
+  },
+  {
+   "unit_id": "T04683",
+   "translation": "00[03铃木佐太夫]成功脱出！"
+  },
+  {
+   "unit_id": "T04684",
+   "translation": "00引导[03铃木重朝]至脱出地点！"
+  },
+  {
+   "unit_id": "T04685",
+   "translation": "00[03铃木重朝]成功脱出！"
+  },
+  {
+   "unit_id": "T04686",
+   "translation": "00引导[03冈吉正]至脱出地点！"
+  }
+ ]
+}

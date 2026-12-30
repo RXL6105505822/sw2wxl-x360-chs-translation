@@ -1,0 +1,1605 @@
+{
+ "batch": "batch_08.json",
+ "translations": [
+  {
+   "unit_id": "T01487",
+   "translation": "00今天的对手也太弱了，算了，期待下一个吧"
+  },
+  {
+   "unit_id": "T01488",
+   "translation": "00挺有两下子的嘛…有意思"
+  },
+  {
+   "unit_id": "T01489",
+   "translation": "00有个明显很可疑的家伙…先抓起来吧"
+  },
+  {
+   "unit_id": "T01490",
+   "translation": "00辛苦了，这是送密书的谢礼，收下吧"
+  },
+  {
+   "unit_id": "T01491",
+   "translation": "00就让我看看你的实力吧"
+  },
+  {
+   "unit_id": "T01492",
+   "translation": "00为义而殉…倒也不坏"
+  },
+  {
+   "unit_id": "T01493",
+   "translation": "00那么，这里就比谁的拳头硬吧"
+  },
+  {
+   "unit_id": "T01494",
+   "translation": "00我带着高明的军略来救你了"
+  },
+  {
+   "unit_id": "T01495",
+   "translation": "00结果还是以遗憾收场啊"
+  },
+  {
+   "unit_id": "T01496",
+   "translation": "00这个请收下，算是我的一点心意"
+  },
+  {
+   "unit_id": "T01497",
+   "translation": "00就让你见识见识我高明的军略吧"
+  },
+  {
+   "unit_id": "T01498",
+   "translation": "00挺厉害嘛，呵，看来不必客气了"
+  },
+  {
+   "unit_id": "T01499",
+   "translation": "00这样一来，我的军略也无用武之地了…倒是能轻松些"
+  },
+  {
+   "unit_id": "T01500",
+   "translation": "00你的武名，已经响彻天下每一个角落"
+  },
+  {
+   "unit_id": "T01501",
+   "translation": "00不过，被击破后一声不吭地退下，也说不过去啊"
+  },
+  {
+   "unit_id": "T01502",
+   "translation": "00能胜过我们吗…算了，就请露一手吧"
+  },
+  {
+   "unit_id": "T01503",
+   "translation": "00先收下谢礼吧"
+  },
+  {
+   "unit_id": "T01504",
+   "translation": "00该在此撤退了吗"
+  },
+  {
+   "unit_id": "T01505",
+   "translation": "00如何，要不要一同击破敌人？"
+  },
+  {
+   "unit_id": "T01506",
+   "translation": "00进军，前进——！"
+  },
+  {
+   "unit_id": "T01507",
+   "translation": "00正等着你现身呢，就让鬼岛津来做你的对手"
+  },
+  {
+   "unit_id": "T01508",
+   "translation": "00鬼可不会放过你"
+  },
+  {
+   "unit_id": "T01509",
+   "translation": "00哎呀呀，竟撞见一张令人怀念的面孔"
+  },
+  {
+   "unit_id": "T01510",
+   "translation": "00这局势…乱世果然有趣啊"
+  },
+  {
+   "unit_id": "T01511",
+   "translation": "00好，去取天下吧"
+  },
+  {
+   "unit_id": "T01512",
+   "translation": "00就让他们见识我们的力量吧"
+  },
+  {
+   "unit_id": "T01513",
+   "translation": "00敌人越强，战斗才越有趣"
+  },
+  {
+   "unit_id": "T01514",
+   "translation": "00老夫是影子，看来你被骗了"
+  },
+  {
+   "unit_id": "T01515",
+   "translation": "00竟能看穿，先夸你一句吧"
+  },
+  {
+   "unit_id": "T01516",
+   "translation": "00鬼岛津前来整治那些欺压百姓的恶鬼！"
+  },
+  {
+   "unit_id": "T01517",
+   "translation": "00不逞之徒…冲啊——！"
+  },
+  {
+   "unit_id": "T01518",
+   "translation": "00是奸细吗？竟想穿过敌境，胆量不小"
+  },
+  {
+   "unit_id": "T01519",
+   "translation": "00单骑突破敌军中央…准备好了吗？"
+  },
+  {
+   "unit_id": "T01520",
+   "translation": "00呵呵，挺能干的嘛，继续前进"
+  },
+  {
+   "unit_id": "T01521",
+   "translation": "00扭转压倒性的劣势才是战斗的精髓，总算满足了…"
+  },
+  {
+   "unit_id": "T01522",
+   "translation": "00鬼岛津的作战风采，好好品味吧"
+  },
+  {
+   "unit_id": "T01523",
+   "translation": "00总算遇上个有骨气的武士，先满足了"
+  },
+  {
+   "unit_id": "T01524",
+   "translation": "00是密书吗…送得不错，赏你点东西"
+  },
+  {
+   "unit_id": "T01525",
+   "translation": "00有个棘手的家伙…去击破他！"
+  },
+  {
+   "unit_id": "T01526",
+   "translation": "00赌上天下的大战，老夫岂能袖手旁观"
+  },
+  {
+   "unit_id": "T01527",
+   "translation": "00老夫是鬼，有本事就来治住我看看"
+  },
+  {
+   "unit_id": "T01528",
+   "translation": "00就与你交手，至少给这场战斗添点兴味"
+  },
+  {
+   "unit_id": "T01529",
+   "translation": "00鬼岛津，前来援军"
+  },
+  {
+   "unit_id": "T01530",
+   "translation": "00哎呀呀，真是可笑…"
+  },
+  {
+   "unit_id": "T01531",
+   "translation": "00还算精彩，这个赏给你"
+  },
+  {
+   "unit_id": "T01532",
+   "translation": "00那么，这计策行得通吗？"
+  },
+  {
+   "unit_id": "T01533",
+   "translation": "00货真价实的强敌…高兴得身体都发抖了"
+  },
+  {
+   "unit_id": "T01534",
+   "translation": "00战鬼竟要成为太平之世的主宰吗…有意思"
+  },
+  {
+   "unit_id": "T01535",
+   "translation": "00问题在于老夫能否在太平之世安稳度日啊"
+  },
+  {
+   "unit_id": "T01536",
+   "translation": "00哎呀呀，强敌差不多都击破了吗"
+  },
+  {
+   "unit_id": "T01537",
+   "translation": "00迎战强敌也是战斗的乐趣…可愿与老夫一战？"
+  },
+  {
+   "unit_id": "T01538",
+   "translation": "00这样可满足不了啊…"
+  },
+  {
+   "unit_id": "T01539",
+   "translation": "00呵呵，先来吧…不利的战斗也很有趣哦？"
+  },
+  {
+   "unit_id": "T01540",
+   "translation": "00这里就容我先退吧"
+  },
+  {
+   "unit_id": "T01541",
+   "translation": "00计策对我无用，别小看立花！"
+  },
+  {
+   "unit_id": "T01542",
+   "translation": "00站住！"
+  },
+  {
+   "unit_id": "T01543",
+   "translation": "00纵是立花也并非无敌，快来助我一臂之力"
+  },
+  {
+   "unit_id": "T01544",
+   "translation": "00立花很强，就算被击破也无需羞愧"
+  },
+  {
+   "unit_id": "T01545",
+   "translation": "00太天真了！不会再让你前进半步！"
+  },
+  {
+   "unit_id": "T01546",
+   "translation": "00既然在战场上相遇，你可有觉悟？"
+  },
+  {
+   "unit_id": "T01547",
+   "translation": "00这是最后一战！赐予我们光荣的胜利吧！"
+  },
+  {
+   "unit_id": "T01548",
+   "translation": "00要登顶的只有眼前的武道之巅…上了！"
+  },
+  {
+   "unit_id": "T01549",
+   "translation": "00欺压柔弱百姓的外道，立花绝不饶恕！"
+  },
+  {
+   "unit_id": "T01550",
+   "translation": "00守护献给恶公家的贿赂，立花视之为卑劣！"
+  },
+  {
+   "unit_id": "T01551",
+   "translation": "00诡异的家伙…击破他！"
+  },
+  {
+   "unit_id": "T01552",
+   "translation": "00来吧，证明你有跟上立花的力量！"
+  },
+  {
+   "unit_id": "T01553",
+   "translation": "00你似乎跟得上嘛，很好"
+  },
+  {
+   "unit_id": "T01554",
+   "translation": "00呵，有两下子，但就这样结束未免扫兴"
+  },
+  {
+   "unit_id": "T01555",
+   "translation": "00岂能输给战鬼！立花也上了！"
+  },
+  {
+   "unit_id": "T01556",
+   "translation": "00立花能与你一战，也不输给战鬼，很满足！"
+  },
+  {
+   "unit_id": "T01557",
+   "translation": "00在这战场展现武士的骄傲！跟上立花！"
+  },
+  {
+   "unit_id": "T01558",
+   "translation": "00就让我看看你有几分器量"
+  },
+  {
+   "unit_id": "T01559",
+   "translation": "00你们所谓的天下，立花以骄傲起誓绝不认可！"
+  },
+  {
+   "unit_id": "T01560",
+   "translation": "00你似乎很强，但立花也很强！"
+  },
+  {
+   "unit_id": "T01561",
+   "translation": "00是啊，就稍微磨炼磨炼你，来吧"
+  },
+  {
+   "unit_id": "T01562",
+   "translation": "00立花来援军了…要取得完全的胜利！"
+  },
+  {
+   "unit_id": "T01563",
+   "translation": "00你是失败者，接受这个事实吧"
+  },
+  {
+   "unit_id": "T01564",
+   "translation": "00干得漂亮，这个赏给你"
+  },
+  {
+   "unit_id": "T01565",
+   "translation": "00设个计策吧"
+  },
+  {
+   "unit_id": "T01566",
+   "translation": "00作为立花家当主，绝不能…输！"
+  },
+  {
+   "unit_id": "T01567",
+   "translation": "00乱世终结了吗，从明日起，就必须为太平而战了"
+  },
+  {
+   "unit_id": "T01568",
+   "translation": "00真不错…臻至极致之人的眼眸，就是好啊"
+  },
+  {
+   "unit_id": "T01569",
+   "translation": "00我对你的身手来了兴趣…来与立花交手！"
+  },
+  {
+   "unit_id": "T01570",
+   "translation": "00虽然遗憾，但跟不上立花也不必耿耿于怀"
+  },
+  {
+   "unit_id": "T01571",
+   "translation": "00哪怕你在人数上处于劣势，立花也不会留情…觉悟吧！"
+  },
+  {
+   "unit_id": "T01572",
+   "translation": "00我很感谢，收下我这义之证明吧"
+  },
+  {
+   "unit_id": "T01573",
+   "translation": "00唔…撤退！请原谅我的无能！"
+  },
+  {
+   "unit_id": "T01574",
+   "translation": "00没用的！我可是继承了谦信公的军略"
+  },
+  {
+   "unit_id": "T01575",
+   "translation": "00哦！我看你是位义士，有事相求！"
+  },
+  {
+   "unit_id": "T01576",
+   "translation": "00能与我一同击破不义之徒吗？"
+  },
+  {
+   "unit_id": "T01577",
+   "translation": "00亲爱的将士们！请开始进军！"
+  },
+  {
+   "unit_id": "T01578",
+   "translation": "00绝不能输给缺乏义与爱之人！"
+  },
+  {
+   "unit_id": "T01579",
+   "translation": "00呵，捣蛋的家伙，鬼鬼祟祟在做什么？"
+  },
+  {
+   "unit_id": "T01580",
+   "translation": "00唔…只能由我来让你清醒过来了！"
+  },
+  {
+   "unit_id": "T01581",
+   "translation": "00赢下此战，义之世就会到来…胜利！胜利！"
+  },
+  {
+   "unit_id": "T01582",
+   "translation": "00这是让天下知晓你的武与我的义的一战"
+  },
+  {
+   "unit_id": "T01583",
+   "translation": "00得救了！你们的义心，我绝不会忘！"
+  },
+  {
+   "unit_id": "T01584",
+   "translation": "00好像还有敌人，分头迎击吧！"
+  },
+  {
+   "unit_id": "T01585",
+   "translation": "00竟迫害应受爱护的百姓…绝不饶恕！"
+  },
+  {
+   "unit_id": "T01586",
+   "translation": "00那货物是不义之财…绝不能让它送到！"
+  },
+  {
+   "unit_id": "T01587",
+   "translation": "00呵，这个不法之徒，就让我来让你悔改"
+  },
+  {
+   "unit_id": "T01588",
+   "translation": "00有不义的气息…把那个人抓起来！"
+  },
+  {
+   "unit_id": "T01589",
+   "translation": "00用义的铁锤，将不义之徒粉碎！"
+  },
+  {
+   "unit_id": "T01590",
+   "translation": "00直江兼续，参见！敌人啊，好好悔改吧！"
+  },
+  {
+   "unit_id": "T01591",
+   "translation": "00这次失败的原因，大概是义之心还不够吧"
+  },
+  {
+   "unit_id": "T01592",
+   "translation": "00为表彰你的义心，这个赏给你！收下吧！"
+  },
+  {
+   "unit_id": "T01593",
+   "translation": "00我受谦信公熏陶的计策，接招吧！"
+  },
+  {
+   "unit_id": "T01594",
+   "translation": "00我心中之爱啊，请赐予我力量！"
+  },
+  {
+   "unit_id": "T01595",
+   "translation": "00哦！这样一来，天下就会充满义与爱了！"
+  },
+  {
+   "unit_id": "T01596",
+   "translation": "00有句话叫日本第一的兵…说的就是你"
+  },
+  {
+   "unit_id": "T01597",
+   "translation": "00胜过我们二人，把那份爱与义昭示天下！"
+  },
+  {
+   "unit_id": "T01598",
+   "translation": "00钥匙？用宁宁忍法，轻轻松松搞定哦！"
+  },
+  {
+   "unit_id": "T01599",
+   "translation": "00给！这是谢礼哦！收下吧"
+  },
+  {
+   "unit_id": "T01600",
+   "translation": "00再撑下去可受不了…我先撤啦！"
+  },
+  {
+   "unit_id": "T01601",
+   "translation": "00喂，这种恶作剧，我早就看穿了哦！"
+  },
+  {
+   "unit_id": "T01602",
+   "translation": "00嗯，能打扰一下吗？"
+  },
+  {
+   "unit_id": "T01603",
+   "translation": "00能和我一起教训那些坏孩子吗？"
+  },
+  {
+   "unit_id": "T01604",
+   "translation": "00来，进军啦！"
+  },
+  {
+   "unit_id": "T01605",
+   "translation": "00坏孩子呢，要给你一顿狠狠的教训哦！"
+  },
+  {
+   "unit_id": "T01606",
+   "translation": "00一脸在打坏主意的样子…该说教了哦！"
+  },
+  {
+   "unit_id": "T01607",
+   "translation": "00居然在这种地方当敌将…真是个让人头疼的孩子"
+  },
+  {
+   "unit_id": "T01608",
+   "translation": "00终于到这一刻了呢，我也会加油的！"
+  },
+  {
+   "unit_id": "T01609",
+   "translation": "00赢了这一战，就是天下第一，超帅的哦！"
+  },
+  {
+   "unit_id": "T01610",
+   "translation": "00被发现了…这封密书可不会交出去哦！"
+  },
+  {
+   "unit_id": "T01611",
+   "translation": "00我是假货哦，真可惜呢"
+  },
+  {
+   "unit_id": "T01612",
+   "translation": "00被发现了…你还真努力呢"
+  },
+  {
+   "unit_id": "T01613",
+   "translation": "00欺负弱小可不行！要惩罚你哦！"
+  },
+  {
+   "unit_id": "T01614",
+   "translation": "00坏孩子，找到你了，这就去教训你！"
+  },
+  {
+   "unit_id": "T01615",
+   "translation": "00又在吵架呢，该说教了哦！"
+  },
+  {
+   "unit_id": "T01616",
+   "translation": "00坏孩子就由我来教训吧！"
+  },
+  {
+   "unit_id": "T01617",
+   "translation": "00用宁宁忍法来救你啦！"
+  },
+  {
+   "unit_id": "T01618",
+   "translation": "00喂！不好好加油可不行哦！"
+  },
+  {
+   "unit_id": "T01619",
+   "translation": "00真努力呢，来，这个给你！"
+  },
+  {
+   "unit_id": "T01620",
+   "translation": "00宁宁忍法，上了哦！"
+  },
+  {
+   "unit_id": "T01621",
+   "translation": "00真是的，不许再反抗了！要认认真真地说教了哦"
+  },
+  {
+   "unit_id": "T01622",
+   "translation": "00呵呵，大家这么努力总算有回报了呢"
+  },
+  {
+   "unit_id": "T01623",
+   "translation": "00真是努力的好孩子！天下第一，超帅的哦"
+  },
+  {
+   "unit_id": "T01624",
+   "translation": "00由我们两个人来做对手哦！要加油呢！"
+  },
+  {
+   "unit_id": "T01625",
+   "translation": "00锁吗…就让风魔用术法破坏掉吧"
+  },
+  {
+   "unit_id": "T01626",
+   "translation": "00喏…收下吧…哼哼…"
+  },
+  {
+   "unit_id": "T01627",
+   "translation": "00玩得挺尽兴…哼哼"
+  },
+  {
+   "unit_id": "T01628",
+   "translation": "00哼哼…计策对混沌是无效的…"
+  },
+  {
+   "unit_id": "T01629",
+   "translation": "00哼哼…我的声音，听得到吗…？"
+  },
+  {
+   "unit_id": "T01630",
+   "translation": "00这场余兴，你也好好享受吧"
+  },
+  {
+   "unit_id": "T01631",
+   "translation": "00进军…侵蚀一切…"
+  },
+  {
+   "unit_id": "T01632",
+   "translation": "00自己送上门来求毁灭吗…哼哼"
+  },
+  {
+   "unit_id": "T01633",
+   "translation": "00击破你，把混沌引入这战场吧"
+  },
+  {
+   "unit_id": "T01634",
+   "translation": "00哼哼…就让我揭开你心中的混沌吧"
+  },
+  {
+   "unit_id": "T01635",
+   "translation": "00漫长的余兴，也要在此战终结了吗…"
+  },
+  {
+   "unit_id": "T01636",
+   "translation": "00哼哼…在战国乱世的混沌尽头，可见武道之巅吗"
+  },
+  {
+   "unit_id": "T01637",
+   "translation": "00想要密书吗…就用蛮力夺回去吧…"
+  },
+  {
+   "unit_id": "T01638",
+   "translation": "00终结之时要到了吗…在那之前能找出真货吗"
+  },
+  {
+   "unit_id": "T01639",
+   "translation": "00呵，精彩…看来你有一双能看透真实的眼睛"
+  },
+  {
+   "unit_id": "T01640",
+   "translation": "00密使吗…哼哼，倒可以做个短暂的消遣"
+  },
+  {
+   "unit_id": "T01641",
+   "translation": "00然后影子将侵蚀…哼哼，我们的名字是「绝望」"
+  },
+  {
+   "unit_id": "T01642",
+   "translation": "00击退黑暗与混沌的武艺，好好打磨吧…哼哼…"
+  },
+  {
+   "unit_id": "T01643",
+   "translation": "00哼哼…就让我引你走向终末吧…"
+  },
+  {
+   "unit_id": "T01644",
+   "translation": "00你的傲慢，就让我把它变成恐惧吧…"
+  },
+  {
+   "unit_id": "T01645",
+   "translation": "00战乱之中不需要强者…只要有混沌就够了…"
+  },
+  {
+   "unit_id": "T01646",
+   "translation": "00从混沌中来助你一臂之力…哼哼…"
+  },
+  {
+   "unit_id": "T01647",
+   "translation": "00哼哼…不行啊"
+  },
+  {
+   "unit_id": "T01648",
+   "translation": "00哼哼…真是条好狗，赏你的就收下吧"
+  },
+  {
+   "unit_id": "T01649",
+   "translation": "00相州乱破的计策，看好了"
+  },
+  {
+   "unit_id": "T01650",
+   "translation": "00作为脆弱的人类之子，还算能干…风魔这就以秘术出阵…"
+  },
+  {
+   "unit_id": "T01651",
+   "translation": "00名为乱世的余兴结束，名为太平的闹剧就要开场了吗"
+  },
+  {
+   "unit_id": "T01652",
+   "translation": "00日本第一的兵…不过是生于乱世的一场虚幻之梦…"
+  },
+  {
+   "unit_id": "T01653",
+   "translation": "00哼哼，正好用来消磨时间…死在我手里吧"
+  },
+  {
+   "unit_id": "T01654",
+   "translation": "00哼哼，那么，你打算怎么办…？"
+  },
+  {
+   "unit_id": "T01655",
+   "translation": "00怎么说呢…谢啦，收下吧！"
+  },
+  {
+   "unit_id": "T01656",
+   "translation": "00这次先撤…但下次我绝不会输！"
+  },
+  {
+   "unit_id": "T01657",
+   "translation": "00喂！"
+  },
+  {
+   "unit_id": "T01658",
+   "translation": "00快来帮忙！光靠我压不住！"
+  },
+  {
+   "unit_id": "T01659",
+   "translation": "00好，进军！"
+  },
+  {
+   "unit_id": "T01660",
+   "translation": "00想动手吗？先说好，可不是受点伤就能了事的！"
+  },
+  {
+   "unit_id": "T01661",
+   "translation": "00无双之剑可不会放过你！"
+  },
+  {
+   "unit_id": "T01662",
+   "translation": "00就算是昔日的同伴…也非兵刃相向不可吗！"
+  },
+  {
+   "unit_id": "T01663",
+   "translation": "00让人活下去的剑…这一战我就要得到它！"
+  },
+  {
+   "unit_id": "T01664",
+   "translation": "00赢下这一战，无双之名就会响彻天下！"
+  },
+  {
+   "unit_id": "T01665",
+   "translation": "00不快点找出真货…可就来不及了！"
+  },
+  {
+   "unit_id": "T01666",
+   "translation": "00你小子，真行！多亏你才能击破真货！"
+  },
+  {
+   "unit_id": "T01667",
+   "translation": "00不可饶恕…看我用剑把你劈了！"
+  },
+  {
+   "unit_id": "T01668",
+   "translation": "00摆得倒挺了不起，结果尽是些弱鸡！"
+  },
+  {
+   "unit_id": "T01669",
+   "translation": "00你这家伙，还真强，但下次我可不会输！"
+  },
+  {
+   "unit_id": "T01670",
+   "translation": "00是小偷吗，看我用无双之剑教训你！"
+  },
+  {
+   "unit_id": "T01671",
+   "translation": "00有个奇怪的家伙在跑，我来做你的对手！"
+  },
+  {
+   "unit_id": "T01672",
+   "translation": "00能跟上无双之剑吗？我上了，单骑突击！"
+  },
+  {
+   "unit_id": "T01673",
+   "translation": "00嘿嘿…挺能干啊，再加把劲！"
+  },
+  {
+   "unit_id": "T01674",
+   "translation": "00嘿嘿，真有两下子…我这天下无双的位置也危险了"
+  },
+  {
+   "unit_id": "T01675",
+   "translation": "00别放弃！无双之剑来助你一臂之力！"
+  },
+  {
+   "unit_id": "T01676",
+   "translation": "00对身手有自信的话，就超越无双之剑试试！"
+  },
+  {
+   "unit_id": "T01677",
+   "translation": "00你也好好锻炼的话，会很有前途哦？我来陪你练练！"
+  },
+  {
+   "unit_id": "T01678",
+   "translation": "00无双之剑前来助阵！"
+  },
+  {
+   "unit_id": "T01679",
+   "translation": "00唔，还是不行吗！"
+  },
+  {
+   "unit_id": "T01680",
+   "translation": "00好，这个送给你！"
+  },
+  {
+   "unit_id": "T01681",
+   "translation": "00这可是我绞尽脑汁想出来的计策！上了！"
+  },
+  {
+   "unit_id": "T01682",
+   "translation": "00我是无双！…绝不会输！"
+  },
+  {
+   "unit_id": "T01683",
+   "translation": "00就算到了太平之世，剑道也不会终结"
+  },
+  {
+   "unit_id": "T01684",
+   "translation": "00嘿嘿，天下无双之名，莫非被夺走了？"
+  },
+  {
+   "unit_id": "T01685",
+   "translation": "00敢向我亮刀的家伙，统统用无双之剑劈了！"
+  },
+  {
+   "unit_id": "T01686",
+   "translation": "00来，再较量一场！把无双之剑的道练到极致！"
+  },
+  {
+   "unit_id": "T01687",
+   "translation": "00好，干脆就在这里决一决谁才是无双！"
+  },
+  {
+   "unit_id": "T01688",
+   "translation": "00果然，天下无双的强者就只有我一个啊…"
+  },
+  {
+   "unit_id": "T01689",
+   "translation": "00啧，居然两个打一个，我最讨厌这样了…"
+  },
+  {
+   "unit_id": "T01690",
+   "translation": "00谢礼，收下吧"
+  },
+  {
+   "unit_id": "T01691",
+   "translation": "00啧…抱歉，我先撤了！"
+  },
+  {
+   "unit_id": "T01692",
+   "translation": "00喂，站住！"
+  },
+  {
+   "unit_id": "T01693",
+   "translation": "00去击破眼前的敌人…能来帮个忙吗"
+  },
+  {
+   "unit_id": "T01694",
+   "translation": "00上啊！进军！"
+  },
+  {
+   "unit_id": "T01695",
+   "translation": "00看来到了做个了断的时候…准备好了吗！"
+  },
+  {
+   "unit_id": "T01696",
+   "translation": "00好啊，就让你领教领教我的仁义！"
+  },
+  {
+   "unit_id": "T01697",
+   "translation": "00义理与人情，还是义理更重，这就是武士的仁义…上了！"
+  },
+  {
+   "unit_id": "T01698",
+   "translation": "00我们的时代，就在眼前了！"
+  },
+  {
+   "unit_id": "T01699",
+   "translation": "00你来把武艺练到极致…我就做你的垫脚石"
+  },
+  {
+   "unit_id": "T01700",
+   "translation": "00这种做法…我无法认同！"
+  },
+  {
+   "unit_id": "T01701",
+   "translation": "00百姓都在受苦，哪有贪图享乐的仁义！"
+  },
+  {
+   "unit_id": "T01702",
+   "translation": "00仁义站不住脚，身手也拿不出手…根本没法谈！"
+  },
+  {
+   "unit_id": "T01703",
+   "translation": "00嘿，能胜过我，你是头一个"
+  },
+  {
+   "unit_id": "T01704",
+   "translation": "00…真是的，这哪还有什么仁义可言"
+  },
+  {
+   "unit_id": "T01705",
+   "translation": "00是密书吗！干得好，给你赏赐"
+  },
+  {
+   "unit_id": "T01706",
+   "translation": "00站在这些人一边，就是我的仁义！上了！"
+  },
+  {
+   "unit_id": "T01707",
+   "translation": "00尽管挣扎吧，这就是我贯彻仁义的方式！"
+  },
+  {
+   "unit_id": "T01708",
+   "translation": "00你到底有多少斤两…就由我来试试！"
+  },
+  {
+   "unit_id": "T01709",
+   "translation": "00前田利家，参见！眼前的敌人交给我！"
+  },
+  {
+   "unit_id": "T01710",
+   "translation": "00啧，这笔账，你要怎么给我个交代…"
+  },
+  {
+   "unit_id": "T01711",
+   "translation": "00挺有两下子，收下吧"
+  },
+  {
+   "unit_id": "T01712",
+   "translation": "00要动手就得趁现在！"
+  },
+  {
+   "unit_id": "T01713",
+   "translation": "00嘿，还真有两下子…那，这样如何！"
+  },
+  {
+   "unit_id": "T01714",
+   "translation": "00总算能对那些梦想太平的亡者们抬起头了"
+  },
+  {
+   "unit_id": "T01715",
+   "translation": "00真高兴啊，能把你推上日本第一的兵之位"
+  },
+  {
+   "unit_id": "T01716",
+   "translation": "00干得漂亮啊！再来一决胜负！"
+  },
+  {
+   "unit_id": "T01717",
+   "translation": "00别吼什么不利不利的，快点上吧！"
+  },
+  {
+   "unit_id": "T01718",
+   "translation": "00被锁挡住了吗…呵，那就由我来打开"
+  },
+  {
+   "unit_id": "T01719",
+   "translation": "00这是谢礼，收下吧"
+  },
+  {
+   "unit_id": "T01720",
+   "translation": "00撤退…壮烈地"
+  },
+  {
+   "unit_id": "T01721",
+   "translation": "00我的反骨之魂，不容我中你的计"
+  },
+  {
+   "unit_id": "T01722",
+   "translation": "00是个值得抵抗的敌人…你也一起反抗吧"
+  },
+  {
+   "unit_id": "T01723",
+   "translation": "00将士们，前进…壮烈地前进"
+  },
+  {
+   "unit_id": "T01724",
+   "translation": "00是来击破我的吗…正合我意"
+  },
+  {
+   "unit_id": "T01725",
+   "translation": "00我的对手就是你吗…正合我意"
+  },
+  {
+   "unit_id": "T01726",
+   "translation": "00正好，让我试试你的觉悟"
+  },
+  {
+   "unit_id": "T01727",
+   "translation": "00我们的天下已在眼前，就用这一战做个了结"
+  },
+  {
+   "unit_id": "T01728",
+   "translation": "00赢下这一战，由你来开创全新的时代"
+  },
+  {
+   "unit_id": "T01729",
+   "translation": "00就用蝙蝠之牙，向时代挑战"
+  },
+  {
+   "unit_id": "T01730",
+   "translation": "00这一战，将以壮绝之姿铭刻于时代"
+  },
+  {
+   "unit_id": "T01731",
+   "translation": "00时限逼近了吗…正好，在那之前定要斩掉真货…"
+  },
+  {
+   "unit_id": "T01732",
+   "translation": "00正合我意…能击破真货，也是多亏了你…吧"
+  },
+  {
+   "unit_id": "T01733",
+   "translation": "00要把抵抗者全部排除吗…正合我意"
+  },
+  {
+   "unit_id": "T01734",
+   "translation": "00想要我的财宝吗，那就更不可能交给你了"
+  },
+  {
+   "unit_id": "T01735",
+   "translation": "00你说想突破敌阵，那我就只管阻止你"
+  },
+  {
+   "unit_id": "T01736",
+   "translation": "00单骑在敌阵中杀开一条血路…壮烈地"
+  },
+  {
+   "unit_id": "T01737",
+   "translation": "00跟上了吗…呵，正合我意"
+  },
+  {
+   "unit_id": "T01738",
+   "translation": "00抵抗并制服了上千敌人吗…呵呵，正合我意"
+  },
+  {
+   "unit_id": "T01739",
+   "translation": "00密书收下了，也得还你一份礼才行"
+  },
+  {
+   "unit_id": "T01740",
+   "translation": "00那个敌人看起来很强…正因如此，先击破他"
+  },
+  {
+   "unit_id": "T01741",
+   "translation": "00我会继续抗争…哪怕把这战场染成血海…"
+  },
+  {
+   "unit_id": "T01742",
+   "translation": "00用你的獠牙来咬我吧…让我量量有多深"
+  },
+  {
+   "unit_id": "T01743",
+   "translation": "00就让你来承担这份责任…壮烈地"
+  },
+  {
+   "unit_id": "T01744",
+   "translation": "00长宗我部元亲，为壮烈地抗争而来"
+  },
+  {
+   "unit_id": "T01745",
+   "translation": "00真难看"
+  },
+  {
+   "unit_id": "T01746",
+   "translation": "00这个给你，配得上你的武艺吧"
+  },
+  {
+   "unit_id": "T01747",
+   "translation": "00就在蝙蝠之牙上，涂上名为计略的毒"
+  },
+  {
+   "unit_id": "T01748",
+   "translation": "00就这样被击破，我的反骨之魂可不答应"
+  },
+  {
+   "unit_id": "T01749",
+   "translation": "00我们的时代，壮烈地奏响吧…这是献给乱世的镇魂歌"
+  },
+  {
+   "unit_id": "T01750",
+   "translation": "00愿乱世中逝去之人的心愿，能延续到下一个时代"
+  },
+  {
+   "unit_id": "T01751",
+   "translation": "00精彩…为了你，我就奏一曲吧"
+  },
+  {
+   "unit_id": "T01752",
+   "translation": "00呵，要反抗我吗？正合我意，绝不饶你"
+  },
+  {
+   "unit_id": "T01753",
+   "translation": "00我的反骨之魂想与这样的你一战，上了"
+  },
+  {
+   "unit_id": "T01754",
+   "translation": "00不行啊，这样我的反骨之魂可不会满足…"
+  },
+  {
+   "unit_id": "T01755",
+   "translation": "00人数上你处于劣势，即便如此还要抵抗吗…正合我意"
+  },
+  {
+   "unit_id": "T01756",
+   "translation": "00这是谢礼！不必客气"
+  },
+  {
+   "unit_id": "T01757",
+   "translation": "00唔唔…虽然好失落，但得撤退啦！"
+  },
+  {
+   "unit_id": "T01758",
+   "translation": "00这计略的破解之法，我早就学过啦！"
+  },
+  {
+   "unit_id": "T01759",
+   "translation": "00喂，等一下！"
+  },
+  {
+   "unit_id": "T01760",
+   "translation": "00和我一起战斗吧！好不好？"
+  },
+  {
+   "unit_id": "T01761",
+   "translation": "00众人听令，进军吧！"
+  },
+  {
+   "unit_id": "T01762",
+   "translation": "00此战的大将是我，可不能输"
+  },
+  {
+   "unit_id": "T01763",
+   "translation": "00阻止你，就是我的职责"
+  },
+  {
+   "unit_id": "T01764",
+   "translation": "00唔唔？这一战，你是敌人吗？为什么呀？"
+  },
+  {
+   "unit_id": "T01765",
+   "translation": "00但愿这一战，就是最后的战斗"
+  },
+  {
+   "unit_id": "T01766",
+   "translation": "00原来如此，赢了这一战，武名就会响彻天下吧"
+  },
+  {
+   "unit_id": "T01767",
+   "translation": "00唔唔！为什么想要密书？告诉我！"
+  },
+  {
+   "unit_id": "T01768",
+   "translation": "00猜错啦，真货在别处哦"
+  },
+  {
+   "unit_id": "T01769",
+   "translation": "00唔唔！你怎么知道我就是真货？"
+  },
+  {
+   "unit_id": "T01770",
+   "translation": "00为什么？为什么要袭击百姓？告诉我！"
+  },
+  {
+   "unit_id": "T01771",
+   "translation": "00唔唔，可疑的家伙！你是什么人？告诉我！"
+  },
+  {
+   "unit_id": "T01772",
+   "translation": "00嗯！轮到我出场了吗？那，我上了！"
+  },
+  {
+   "unit_id": "T01773",
+   "translation": "00援军参上！那么，我该做什么呢？"
+  },
+  {
+   "unit_id": "T01774",
+   "translation": "00唔唔…结果好让人失落…"
+  },
+  {
+   "unit_id": "T01775",
+   "translation": "00有两下子嘛！这个赏你！"
+  },
+  {
+   "unit_id": "T01776",
+   "translation": "00把上次学到的计策，马上用起来！"
+  },
+  {
+   "unit_id": "T01777",
+   "translation": "00好强啊…但可不能输！"
+  },
+  {
+   "unit_id": "T01778",
+   "translation": "00太平之世比什么都重要！我是这么想的"
+  },
+  {
+   "unit_id": "T01779",
+   "translation": "00哦哦，我从你身上感受到了日本第一的威严与沉稳"
+  },
+  {
+   "unit_id": "T01780",
+   "translation": "00告诉我！你与我们，谁更强？"
+  },
+  {
+   "unit_id": "T01781",
+   "translation": "00喏，赏你的"
+  },
+  {
+   "unit_id": "T01782",
+   "translation": "00被击破啦"
+  },
+  {
+   "unit_id": "T01783",
+   "translation": "00这种程度的计略，连我都看得穿哦"
+  },
+  {
+   "unit_id": "T01784",
+   "translation": "00呐、呐，希望你看看这边！"
+  },
+  {
+   "unit_id": "T01785",
+   "translation": "00希望你来救救我，啦！"
+  },
+  {
+   "unit_id": "T01786",
+   "translation": "00进军，开始啦"
+  },
+  {
+   "unit_id": "T01787",
+   "translation": "00想看我练到极致的蹴鞠妙技吗？"
+  },
+  {
+   "unit_id": "T01788",
+   "translation": "00别板着脸过来这边嘛"
+  },
+  {
+   "unit_id": "T01789",
+   "translation": "00在个好地方碰上了，来来，来蹴鞠吧？"
+  },
+  {
+   "unit_id": "T01790",
+   "translation": "00一个大家都能蹴鞠的世道…就由我来建立！"
+  },
+  {
+   "unit_id": "T01791",
+   "translation": "00大家都能蹴鞠的世道…就快到了哦！"
+  },
+  {
+   "unit_id": "T01792",
+   "translation": "00快点赢下战斗，大家一起蹴鞠吧！"
+  },
+  {
+   "unit_id": "T01793",
+   "translation": "00我也要在此战中，把蹴鞠之道练得更精"
+  },
+  {
+   "unit_id": "T01794",
+   "translation": "00找到了重要的球，好开心哦！"
+  },
+  {
+   "unit_id": "T01795",
+   "translation": "00没时间啦！没时间了，啦、啦、啦～！"
+  },
+  {
+   "unit_id": "T01796",
+   "translation": "00能击破真货真开心，要谢谢你哦"
+  },
+  {
+   "unit_id": "T01797",
+   "translation": "00一揆吗…真头疼…总之希望你去击破他们！"
+  },
+  {
+   "unit_id": "T01798",
+   "translation": "00多亏你才得救啦！将军也很高兴哦！"
+  },
+  {
+   "unit_id": "T01799",
+   "translation": "00是送东西给我的吗？那我就不客气地收下啦，啦"
+  },
+  {
+   "unit_id": "T01800",
+   "translation": "00你是什么人？是来和我蹴鞠的吗？"
+  },
+  {
+   "unit_id": "T01801",
+   "translation": "00有人在吗？能和我一起蹴鞠吗！？"
+  },
+  {
+   "unit_id": "T01802",
+   "translation": "00若能在战场上单骑突击，我也算真正的武士啦"
+  },
+  {
+   "unit_id": "T01803",
+   "translation": "00好、好害羞…但能和你一起真开心！"
+  },
+  {
+   "unit_id": "T01804",
+   "translation": "00好、好厉害！你才是真正的武士啊！"
+  },
+  {
+   "unit_id": "T01805",
+   "translation": "00是给我的信吗？赏你点东西哦！"
+  },
+  {
+   "unit_id": "T01806",
+   "translation": "00就让我试试你的蹴鞠天赋吧"
+  },
+  {
+   "unit_id": "T01807",
+   "translation": "00希望你去击破那个人，让他来做我的蹴鞠对手"
+  },
+  {
+   "unit_id": "T01808",
+   "translation": "00何不扔掉刀剑，和我一起以蹴鞠为生呢？"
+  },
+  {
+   "unit_id": "T01809",
+   "translation": "00至少击破你，让自己朝真正的武士靠近一步！"
+  },
+  {
+   "unit_id": "T01810",
+   "translation": "00我会来助阵，之后一起蹴鞠吧"
+  },
+  {
+   "unit_id": "T01811",
+   "translation": "00失败啦！我也经常失败哦！"
+  },
+  {
+   "unit_id": "T01812",
+   "translation": "00精彩！希望你能收下这个！"
+  },
+  {
+   "unit_id": "T01813",
+   "translation": "00是、是计略哦！"
+  },
+  {
+   "unit_id": "T01814",
+   "translation": "00看来到了展示蹴鞠精髓的时候啦"
+  },
+  {
+   "unit_id": "T01815",
+   "translation": "00来来，全日本一起蹴鞠吧！"
+  },
+  {
+   "unit_id": "T01816",
+   "translation": "00为庆祝天下统一，大家痛痛快快地蹴鞠吧！"
+  },
+  {
+   "unit_id": "T01817",
+   "translation": "00真想和日本第一的兵大人踢一场蹴鞠啊！"
+  },
+  {
+   "unit_id": "T01818",
+   "translation": "00你、你、你是想和我打吗～！！"
+  },
+  {
+   "unit_id": "T01819",
+   "translation": "00击破你，我也就成为真正的武士了！"
+  },
+  {
+   "unit_id": "T01820",
+   "translation": "00好头疼、好头疼，这样可成不了真正的武士啊"
+  },
+  {
+   "unit_id": "T01821",
+   "translation": "00希望你看看！我的朋友可不只有球哦！"
+  },
+  {
+   "unit_id": "T01822",
+   "translation": "00谢礼…是我的一点心意，收下吧！"
+  },
+  {
+   "unit_id": "T01823",
+   "translation": "00已经斩够了吧…我回去了"
+  },
+  {
+   "unit_id": "T01824",
+   "translation": "00呐，可以吗"
+  },
+  {
+   "unit_id": "T01825",
+   "translation": "00得把他们漂漂亮亮地斩了…来帮我？"
+  },
+  {
+   "unit_id": "T01826",
+   "translation": "00让士兵前进吧"
+  },
+  {
+   "unit_id": "T01827",
+   "translation": "00对手是你吗…来，互相斩吧？"
+  },
+  {
+   "unit_id": "T01828",
+   "translation": "00呵呵，靠近的话，我会斩的哦？"
+  },
+  {
+   "unit_id": "T01829",
+   "translation": "00是你啊…噗嗤，我正想斩你呢"
+  },
+  {
+   "unit_id": "T01830",
+   "translation": "00这场仗结束后，会有什么改变吗？"
+  },
+  {
+   "unit_id": "T01831",
+   "translation": "00赢了这一战就是天下第一的武士了呢…好想互相斩啊"
+  },
+  {
+   "unit_id": "T01832",
+   "translation": "00弱得让人悲伤…就没有别人了吗？"
+  },
+  {
+   "unit_id": "T01833",
+   "translation": "00你很强呢，再互相斩吧"
+  },
+  {
+   "unit_id": "T01834",
+   "translation": "00有强者的气味呢，我得去斩了他才行…"
+  },
+  {
+   "unit_id": "T01835",
+   "translation": "00你很强呢，能再和我互相斩一次吗？"
+  },
+  {
+   "unit_id": "T01836",
+   "translation": "00你们所见的梦，就由我来终结…"
+  },
+  {
+   "unit_id": "T01837",
+   "translation": "00弱的人我已经看腻了，希望你是强的人"
+  },
+  {
+   "unit_id": "T01838",
+   "translation": "00你带着的那把利刃，能不能给我呢"
+  },
+  {
+   "unit_id": "T01839",
+   "translation": "00呐，还有留给我斩的人吗？"
+  },
+  {
+   "unit_id": "T01840",
+   "translation": "00总觉得，好失望啊…"
+  },
+  {
+   "unit_id": "T01841",
+   "translation": "00噗嗤，精彩呢，这个送你"
+  },
+  {
+   "unit_id": "T01842",
+   "translation": "00呵呵，设个计策或许也挺有趣"
+  },
+  {
+   "unit_id": "T01843",
+   "translation": "00噗嗤，你值得一斩…看来能好好享受…"
+  },
+  {
+   "unit_id": "T01844",
+   "translation": "00但愿大家的悲伤，能因此少一些…"
+  },
+  {
+   "unit_id": "T01845",
+   "translation": "00来吧，天下无双的强者先生，之后要和我互相斩哦"
+  },
+  {
+   "unit_id": "T01846",
+   "translation": "00被击破后反倒燃起来了…好想斩你啊"
+  },
+  {
+   "unit_id": "T01847",
+   "translation": "00呵呵，比起这个人，你看起来更值得一斩"
+  },
+  {
+   "unit_id": "T01848",
+   "translation": "00不必多言，收下！"
+  },
+  {
+   "unit_id": "T01849",
+   "translation": "00大意了…撤退！"
+  },
+  {
+   "unit_id": "T01850",
+   "translation": "00拜托了！"
+  },
+  {
+   "unit_id": "T01851",
+   "translation": "00眼前的敌人，与我一同击破！"
+  },
+  {
+   "unit_id": "T01852",
+   "translation": "00开始进军！"
+  },
+  {
+   "unit_id": "T01853",
+   "translation": "00柴田的志气，就让我贯彻到底！"
+  },
+  {
+   "unit_id": "T01854",
+   "translation": "00鬼柴田挡在面前，你就后悔吧！"
+  },
+  {
+   "unit_id": "T01855",
+   "translation": "00不必多言…只管跨过柴田的尸首前进！"
+  },
+  {
+   "unit_id": "T01856",
+   "translation": "00顺应时代的召唤，终于走到这一步了吗…"
+  },
+  {
+   "unit_id": "T01857",
+   "translation": "00与寻常战斗并无不同…只需击破眼前的敌人"
+  },
+  {
+   "unit_id": "T01858",
+   "translation": "00所剩时间不多了…得抓紧…"
+  },
+  {
+   "unit_id": "T01859",
+   "translation": "00多亏了你，才能击破真货…我可不会道谢哦"
+  },
+  {
+   "unit_id": "T01860",
+   "translation": "00得罪了…柴田凭自己的志气，站在百姓一边"
+  },
+  {
+   "unit_id": "T01861",
+   "translation": "00盗贼绝不饶恕"
+  },
+  {
+   "unit_id": "T01862",
+   "translation": "00真吵…击破！"
+  },
+  {
+   "unit_id": "T01863",
+   "translation": "00闭嘴击破眼前的敌人…单骑突击，上了！"
+  },
+  {
+   "unit_id": "T01864",
+   "translation": "00别叽叽喳喳！到最后一刻都不可大意！"
+  },
+  {
+   "unit_id": "T01865",
+   "translation": "00还算有两下子…不，不愧是老夫看中的武士"
+  },
+  {
+   "unit_id": "T01866",
+   "translation": "00猴子，吵死了！闭嘴击破眼前的敌人！"
+  },
+  {
+   "unit_id": "T01867",
+   "translation": "00竟能击破我们，真是好本事"
+  },
+  {
+   "unit_id": "T01868",
+   "translation": "00你们的时代，就超越柴田去开创吧！"
+  },
+  {
+   "unit_id": "T01869",
+   "translation": "00鬼柴田亲自来给你重新磨炼！来吧！"
+  },
+  {
+   "unit_id": "T01870",
+   "translation": "00鬼柴田，前来参上"
+  },
+  {
+   "unit_id": "T01871",
+   "translation": "00哼，就这点程度吗"
+  },
+  {
+   "unit_id": "T01872",
+   "translation": "00总之，收下吧"
+  },
+  {
+   "unit_id": "T01873",
+   "translation": "00设下计策"
+  },
+  {
+   "unit_id": "T01874",
+   "translation": "00要跨越的墙必须够高…哦哦哦！"
+  },
+  {
+   "unit_id": "T01875",
+   "translation": "00乱世…一个时代，要终结了吗"
+  },
+  {
+   "unit_id": "T01876",
+   "translation": "00不可懈怠修行…为了下一位日本第一出现之时"
+  },
+  {
+   "unit_id": "T01877",
+   "translation": "00向我亮刀意味着什么，就让我刻进你的身体里"
+  },
+  {
+   "unit_id": "T01878",
+   "translation": "00既然如此，就超越鬼柴田，让你的武名响彻天下！"
+  },
+  {
+   "unit_id": "T01879",
+   "translation": "00还差得远吗…看来是老夫看走眼了"
+  },
+  {
+   "unit_id": "T01880",
+   "translation": "00若能超越我们，便是货真价实的无双强者"
+  },
+  {
+   "unit_id": "T01881",
+   "translation": "00真是飞蛾扑火啊！"
+  },
+  {
+   "unit_id": "T01882",
+   "translation": "00吃我一计吧！"
+  },
+  {
+   "unit_id": "T01883",
+   "translation": "00这个还请您收下"
+  },
+  {
+   "unit_id": "T01884",
+   "translation": "00唔…撤退！"
+  },
+  {
+   "unit_id": "T01885",
+   "translation": "00请留步！"
+  },
+  {
+   "unit_id": "T01886",
+   "translation": "00这危急关头，能与我并肩作战吗"
+  }
+ ]
+}

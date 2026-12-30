@@ -1,0 +1,2002 @@
+[
+ {
+  "unit_id": "T03087",
+  "category": "scenario",
+  "source_text": "00[01津田信春]、詰所侵入！"
+ },
+ {
+  "unit_id": "T03088",
+  "category": "scenario",
+  "source_text": "00[01明智軍]、[01阿閉貞征]、出現！"
+ },
+ {
+  "unit_id": "T03089",
+  "category": "scenario",
+  "source_text": "00[01阿閉貞征]、[01雑賀孫市]を包囲！"
+ },
+ {
+  "unit_id": "T03090",
+  "category": "scenario",
+  "source_text": "00[01阿閉貞征]を撃破し、[01敵]軍の包囲を突破せよ！"
+ },
+ {
+  "unit_id": "T03091",
+  "category": "scenario",
+  "source_text": "00[01敵]軍の包囲の突破に成功！"
+ },
+ {
+  "unit_id": "T03092",
+  "category": "scenario",
+  "source_text": "00[01松田政近]の要請により、詰所より[01敵]軍大量出現！"
+ },
+ {
+  "unit_id": "T03093",
+  "category": "scenario",
+  "source_text": "00[01松田政近]を撃破し、[01敵]詰所を制圧せよ！"
+ },
+ {
+  "unit_id": "T03094",
+  "category": "scenario",
+  "source_text": "00[01敵]詰所を制圧せよ！"
+ },
+ {
+  "unit_id": "T03095",
+  "category": "scenario",
+  "source_text": "00[01敵]詰所の制圧に成功！"
+ },
+ {
+  "unit_id": "T03096",
+  "category": "scenario",
+  "source_text": "00[03民兵]、[02退却地点]へ移動開始！"
+ },
+ {
+  "unit_id": "T03097",
+  "category": "scenario",
+  "source_text": "00[03民兵]の退却を護衛せよ！"
+ },
+ {
+  "unit_id": "T03098",
+  "category": "scenario",
+  "source_text": "00[03民兵]、退却！"
+ },
+ {
+  "unit_id": "T03099",
+  "category": "scenario",
+  "source_text": "00[03民兵]の退却の護衛に成功！"
+ },
+ {
+  "unit_id": "T03100",
+  "category": "scenario",
+  "source_text": "00[03民兵]、[02退却地点]に移動開始！"
+ },
+ {
+  "unit_id": "T03101",
+  "category": "scenario",
+  "source_text": "00[01明智軍]の追っ手、出現！"
+ },
+ {
+  "unit_id": "T03102",
+  "category": "scenario",
+  "source_text": "00[01明智軍]の追撃を突破せよ！"
+ },
+ {
+  "unit_id": "T03103",
+  "category": "scenario",
+  "source_text": "00[01明智軍]の追撃突破に成功！"
+ },
+ {
+  "unit_id": "T03104",
+  "category": "scenario",
+  "source_text": "00[01織田軍]が京への街道を守っている模様！"
+ },
+ {
+  "unit_id": "T03105",
+  "category": "scenario",
+  "source_text": "00京への街道を封鎖せよ！"
+ },
+ {
+  "unit_id": "T03106",
+  "category": "scenario",
+  "source_text": "00京への街道の封鎖に成功！"
+ },
+ {
+  "unit_id": "T03107",
+  "category": "scenario",
+  "source_text": "32[01織田信長]、京への街道へ移動開始！"
+ },
+ {
+  "unit_id": "T03108",
+  "category": "scenario",
+  "source_text": "00伏兵を殲滅せよ！"
+ },
+ {
+  "unit_id": "T03109",
+  "category": "scenario",
+  "source_text": "00[03味方]の被害を抑え、伏兵を殲滅せよ！"
+ },
+ {
+  "unit_id": "T03110",
+  "category": "scenario",
+  "source_text": "00伏兵の殲滅に成功！"
+ },
+ {
+  "unit_id": "T03111",
+  "category": "scenario",
+  "source_text": "32[01織田信長]、[02南西詰所]へ移動開始！"
+ },
+ {
+  "unit_id": "T03112",
+  "category": "scenario",
+  "source_text": "00[01朝倉軍]から[03織田信長]を守護せよ！"
+ },
+ {
+  "unit_id": "T03113",
+  "category": "scenario",
+  "source_text": "00[01朝倉軍]から[03お市]を守護せよ！"
+ },
+ {
+  "unit_id": "T03114",
+  "category": "scenario",
+  "source_text": "00[01朝倉軍]から[03お市]を救援せよ！"
+ },
+ {
+  "unit_id": "T03115",
+  "category": "scenario",
+  "source_text": "00[02中央広場]東門、開門！"
+ },
+ {
+  "unit_id": "T03116",
+  "category": "scenario",
+  "source_text": "00この場から逃げるな！"
+ },
+ {
+  "unit_id": "T03117",
+  "category": "scenario",
+  "source_text": "00[01傾奇者]を牽制せよ！"
+ },
+ {
+  "unit_id": "T03118",
+  "category": "scenario",
+  "source_text": "00[01傾奇者]の士気上昇！　"
+ },
+ {
+  "unit_id": "T03119",
+  "category": "scenario",
+  "source_text": "33[01ねね]、援軍として出現！"
+ },
+ {
+  "unit_id": "T03120",
+  "category": "scenario",
+  "source_text": "33[01服部半蔵]、援軍として出現！"
+ },
+ {
+  "unit_id": "T03121",
+  "category": "scenario",
+  "source_text": "00[01河合吉統]、[01朝倉景健]を撃破せよ！"
+ },
+ {
+  "unit_id": "T03122",
+  "category": "scenario",
+  "source_text": "00[01敵]の撃破に失敗！"
+ },
+ {
+  "unit_id": "T03123",
+  "category": "scenario",
+  "source_text": "00[03光秀]と共に、[01敵]を撃破せよ！"
+ },
+ {
+  "unit_id": "T03124",
+  "category": "scenario",
+  "source_text": "00[01新庄直頼]、[01遠藤直経]を撃破せよ！"
+ },
+ {
+  "unit_id": "T03125",
+  "category": "scenario",
+  "source_text": "00[03秀吉]と共に[01敵]を撃破せよ！"
+ },
+ {
+  "unit_id": "T03126",
+  "category": "scenario",
+  "source_text": "00[01富田長繁]、[01真柄直隆]を撃破せよ！"
+ },
+ {
+  "unit_id": "T03127",
+  "category": "scenario",
+  "source_text": "00[01前波新八郎]、[01前波吉継]を撃破せよ！"
+ },
+ {
+  "unit_id": "T03128",
+  "category": "scenario",
+  "source_text": "00[03織田信長]を[02退却地点]まで到達させよ！"
+ },
+ {
+  "unit_id": "T03129",
+  "category": "scenario",
+  "source_text": "00[03織田信長]、[02退却地点]へ移動開始！"
+ },
+ {
+  "unit_id": "T03130",
+  "category": "scenario",
+  "source_text": "00[03織田信長]、中央門へ移動開始！"
+ },
+ {
+  "unit_id": "T03131",
+  "category": "scenario",
+  "source_text": "00中央門、閉門！"
+ },
+ {
+  "unit_id": "T03132",
+  "category": "scenario",
+  "source_text": "00[01朝倉軍]、火を放ち新たに通路を作った模様！"
+ },
+ {
+  "unit_id": "T03133",
+  "category": "scenario",
+  "source_text": "00[01朝倉軍]、[03織田信長]を狙い進軍開始！"
+ },
+ {
+  "unit_id": "T03134",
+  "category": "scenario",
+  "source_text": "00[03織田信長]の救援に向かえ！"
+ },
+ {
+  "unit_id": "T03135",
+  "category": "scenario",
+  "source_text": "00[03織田信長]を護衛せよ！"
+ },
+ {
+  "unit_id": "T03136",
+  "category": "scenario",
+  "source_text": "00[03織田信長]、北西へ移動開始！"
+ },
+ {
+  "unit_id": "T03137",
+  "category": "scenario",
+  "source_text": "00[03織田信長]、南へ移動開始！"
+ },
+ {
+  "unit_id": "T03138",
+  "category": "scenario",
+  "source_text": "00[03前田利家]、奮闘！"
+ },
+ {
+  "unit_id": "T03139",
+  "category": "scenario",
+  "source_text": "11[03織田軍]、士気上昇！"
+ },
+ {
+  "unit_id": "T03140",
+  "category": "scenario",
+  "source_text": "00利家　わしらの目的は信長様を逃がすことじゃ"
+ },
+ {
+  "unit_id": "T03141",
+  "category": "scenario",
+  "source_text": "00どうすりゃこの絶体絶命の状況でそれができんだ？"
+ },
+ {
+  "unit_id": "T03142",
+  "category": "scenario",
+  "source_text": "00教えてやるわ、利家…目の前の敵を討て　それが…"
+ },
+ {
+  "unit_id": "T03143",
+  "category": "scenario",
+  "source_text": "00それが戦場ですべきこと、か…納得したぜ、秀吉！"
+ },
+ {
+  "unit_id": "T03144",
+  "category": "scenario",
+  "source_text": "00俺が鬼柴田ン下で仁義張ってる前田利家だ！"
+ },
+ {
+  "unit_id": "T03145",
+  "category": "scenario",
+  "source_text": "00命要らねえ奴からかかってきな！"
+ },
+ {
+  "unit_id": "T03146",
+  "category": "scenario",
+  "source_text": "00さすがは槍の又左ですね"
+ },
+ {
+  "unit_id": "T03147",
+  "category": "scenario",
+  "source_text": "00褒められっと嬉しいぜ！"
+ },
+ {
+  "unit_id": "T03148",
+  "category": "scenario",
+  "source_text": "00叔父貴は俺ンこと褒めねえし…褒められてえな…"
+ },
+ {
+  "unit_id": "T03149",
+  "category": "scenario",
+  "source_text": "00ほれ、おいでだ　叩くで、利家！"
+ },
+ {
+  "unit_id": "T03150",
+  "category": "scenario",
+  "source_text": "00お前と一緒だとやりやすいぜ、敵に集中できてよ"
+ },
+ {
+  "unit_id": "T03151",
+  "category": "scenario",
+  "source_text": "00そりゃよかった…さ、信長様の下へ急ぐんさ"
+ },
+ {
+  "unit_id": "T03152",
+  "category": "scenario",
+  "source_text": "00おお、やっと来たか！　信長めを討てい！"
+ },
+ {
+  "unit_id": "T03153",
+  "category": "scenario",
+  "source_text": "00あとは、浅井がいつ出てくるかですね…"
+ },
+ {
+  "unit_id": "T03154",
+  "category": "scenario",
+  "source_text": "00そう簡単に逃がすと思うたか！"
+ },
+ {
+  "unit_id": "T03155",
+  "category": "scenario",
+  "source_text": "00そう簡単に逃がすつもりはないようだな"
+ },
+ {
+  "unit_id": "T03156",
+  "category": "scenario",
+  "source_text": "00やばい！　信長様を助けにいかんと！"
+ },
+ {
+  "unit_id": "T03157",
+  "category": "scenario",
+  "source_text": "00利家　すまん！　ここはお前に任せた！"
+ },
+ {
+  "unit_id": "T03158",
+  "category": "scenario",
+  "source_text": "00信長様　助けに参りましたあ！"
+ },
+ {
+  "unit_id": "T03159",
+  "category": "scenario",
+  "source_text": "00黙って目の前の敵を討ちゃあ…"
+ },
+ {
+  "unit_id": "T03160",
+  "category": "scenario",
+  "source_text": "00自然、鬼柴田が軍の魂、見せつけられる…か"
+ },
+ {
+  "unit_id": "T03161",
+  "category": "scenario",
+  "source_text": "00さすがだな、利家！"
+ },
+ {
+  "unit_id": "T03162",
+  "category": "scenario",
+  "source_text": "00その調子で信長様を脱出地点までお連れしようや！"
+ },
+ {
+  "unit_id": "T03163",
+  "category": "scenario",
+  "source_text": "00長政様本隊もすぐに来る…終わりだな、信長！"
+ },
+ {
+  "unit_id": "T03164",
+  "category": "scenario",
+  "source_text": "00槍の又左の出番さ！　ちゃちゃっと片付けてくれや"
+ },
+ {
+  "unit_id": "T03165",
+  "category": "scenario",
+  "source_text": "00秀吉！　お前と組めば千人相手にしてもいけらあ！"
+ },
+ {
+  "unit_id": "T03166",
+  "category": "scenario",
+  "source_text": "00お前と一緒だと乗って戦えるぜ、秀吉！"
+ },
+ {
+  "unit_id": "T03167",
+  "category": "scenario",
+  "source_text": "00そういうふうに戦って貰えるようにするのも仕事よ"
+ },
+ {
+  "unit_id": "T03168",
+  "category": "scenario",
+  "source_text": "00出世すんならそんな仕事もできんとな…さ、いくで"
+ },
+ {
+  "unit_id": "T03169",
+  "category": "scenario",
+  "source_text": "00秀吉…前に叔父貴のやり方は古いっつったよな"
+ },
+ {
+  "unit_id": "T03170",
+  "category": "scenario",
+  "source_text": "00さあな、そんなことわしが言ったか？"
+ },
+ {
+  "unit_id": "T03171",
+  "category": "scenario",
+  "source_text": "00ま、柴田殿には柴田殿のやり方があるからな"
+ },
+ {
+  "unit_id": "T03172",
+  "category": "scenario",
+  "source_text": "00無論、お前にも前田利家だけのやり方があるじゃろ"
+ },
+ {
+  "unit_id": "T03173",
+  "category": "scenario",
+  "source_text": "00天網恢恢疎にして漏らさず…ついに浅井軍到着よ！"
+ },
+ {
+  "unit_id": "T03174",
+  "category": "scenario",
+  "source_text": "00全軍勇猛に進撃…信長の下郎を撲滅するのだ！"
+ },
+ {
+  "unit_id": "T03175",
+  "category": "scenario",
+  "source_text": "00森焼くたあ、敵も手を選んでらんねえってこったな"
+ },
+ {
+  "unit_id": "T03176",
+  "category": "scenario",
+  "source_text": "00てめえが敵ン大将・浅井長政か…倒させてもらう！"
+ },
+ {
+  "unit_id": "T03177",
+  "category": "scenario",
+  "source_text": "00長政殿を倒さんとならんとはなあ"
+ },
+ {
+  "unit_id": "T03178",
+  "category": "scenario",
+  "source_text": "00戦いの時にンなこと考えてもしゃあねえ"
+ },
+ {
+  "unit_id": "T03179",
+  "category": "scenario",
+  "source_text": "00目ン前の敵を倒す…それでいいじゃねえか"
+ },
+ {
+  "unit_id": "T03180",
+  "category": "scenario",
+  "source_text": "00ああ、そうだといいんだがなあ"
+ },
+ {
+  "unit_id": "T03181",
+  "category": "scenario",
+  "source_text": "00熱いぜ！　秀吉、お前と一緒に戦うのは面白え"
+ },
+ {
+  "unit_id": "T03182",
+  "category": "scenario",
+  "source_text": "00そうか、そりゃよかった　…利家、どうじゃ？"
+ },
+ {
+  "unit_id": "T03183",
+  "category": "scenario",
+  "source_text": "00今後、わしんとこで動いてみるっちゅうのは？"
+ },
+ {
+  "unit_id": "T03184",
+  "category": "scenario",
+  "source_text": "00…さっきン話で、ひとつ言っときてえことがある"
+ },
+ {
+  "unit_id": "T03185",
+  "category": "scenario",
+  "source_text": "00叔父貴は不器用だ　けど俺はそんな叔父貴が好きだ"
+ },
+ {
+  "unit_id": "T03186",
+  "category": "scenario",
+  "source_text": "00だから今までもこれからも…"
+ },
+ {
+  "unit_id": "T03187",
+  "category": "scenario",
+  "source_text": "00わーっとる　柴田殿のために来るんで構わん"
+ },
+ {
+  "unit_id": "T03188",
+  "category": "scenario",
+  "source_text": "00それでもわしには、お前が必要じゃ"
+ },
+ {
+  "unit_id": "T03189",
+  "category": "scenario",
+  "source_text": "00利家ー！　派手にやっとるのう！"
+ },
+ {
+  "unit_id": "T03190",
+  "category": "scenario",
+  "source_text": "00目の前の敵討ち尽くし、鬼柴田が軍の魂見せてやる"
+ },
+ {
+  "unit_id": "T03191",
+  "category": "scenario",
+  "source_text": "00その調子だ！　熱い戦にして熱い魂見せるんじゃ！"
+ },
+ {
+  "unit_id": "T03192",
+  "category": "scenario",
+  "source_text": "00義理と人情、義理が重くて朝倉につくのは納得いく"
+ },
+ {
+  "unit_id": "T03193",
+  "category": "scenario",
+  "source_text": "00だがてめえは己の決断に覚悟を持ててねえ…"
+ },
+ {
+  "unit_id": "T03194",
+  "category": "scenario",
+  "source_text": "00長政…俺はそこが納得いかねえンだよ！"
+ },
+ {
+  "unit_id": "T03195",
+  "category": "scenario",
+  "source_text": "00お市様…義理と人情じゃ、義理が重いンが武士ス"
+ },
+ {
+  "unit_id": "T03196",
+  "category": "scenario",
+  "source_text": "00つれえことも多いだろうが、義理貫いてる旦那に"
+ },
+ {
+  "unit_id": "T03197",
+  "category": "scenario",
+  "source_text": "00愛、貫いてください…ンで、生きてください"
+ },
+ {
+  "unit_id": "T03198",
+  "category": "scenario",
+  "source_text": "00[02海津城]の制圧に成功！"
+ },
+ {
+  "unit_id": "T03199",
+  "category": "scenario",
+  "source_text": "00[02海津城]の制圧を中止！"
+ },
+ {
+  "unit_id": "T03200",
+  "category": "scenario",
+  "source_text": "00[02西砦]に布陣する[01敵]武将、進軍開始！"
+ },
+ {
+  "unit_id": "T03201",
+  "category": "scenario",
+  "source_text": "00[01武田軍]騎馬隊、第一陣進軍開始！"
+ },
+ {
+  "unit_id": "T03202",
+  "category": "scenario",
+  "source_text": "00[01武田義信]軍団、進軍開始！"
+ },
+ {
+  "unit_id": "T03203",
+  "category": "scenario",
+  "source_text": "00[01山県昌景]軍団、進軍開始！"
+ },
+ {
+  "unit_id": "T03204",
+  "category": "scenario",
+  "source_text": "00[01武田軍]全軍、進軍開始！"
+ },
+ {
+  "unit_id": "T03205",
+  "category": "scenario",
+  "source_text": "00[01武田軍]別働隊に追いついた模様！"
+ },
+ {
+  "unit_id": "T03206",
+  "category": "scenario",
+  "source_text": "00[02上杉謙信]、[01武田軍]別働隊へ進軍開始！"
+ },
+ {
+  "unit_id": "T03207",
+  "category": "scenario",
+  "source_text": "00[01武田軍]、再び[03上杉]本陣へ進軍開始！"
+ },
+ {
+  "unit_id": "T03208",
+  "category": "scenario",
+  "source_text": "00[01武田軍]、[02八幡原]を包囲するように進軍開始！"
+ },
+ {
+  "unit_id": "T03209",
+  "category": "scenario",
+  "source_text": "00[01山本勘助]、討死！"
+ },
+ {
+  "unit_id": "T03210",
+  "category": "scenario",
+  "source_text": "00[03柿崎景家]軍団、[02南東砦]へ進軍開始！"
+ },
+ {
+  "unit_id": "T03211",
+  "category": "scenario",
+  "source_text": "00[03村上義清]軍団、[02西砦]へ進軍開始！"
+ },
+ {
+  "unit_id": "T03212",
+  "category": "scenario",
+  "source_text": "00[01武田軍]別働隊、進軍開始！"
+ },
+ {
+  "unit_id": "T03213",
+  "category": "scenario",
+  "source_text": "00[01武田軍]、[03上杉軍]の背後より迫っている模様！"
+ },
+ {
+  "unit_id": "T03214",
+  "category": "scenario",
+  "source_text": "32[03上杉軍]、士気低下！"
+ },
+ {
+  "unit_id": "T03215",
+  "category": "scenario",
+  "source_text": "00[03上杉謙信]、[01武田信玄]を目指し進軍開始！"
+ },
+ {
+  "unit_id": "T03216",
+  "category": "scenario",
+  "source_text": "00[03武田義信]を援護し、[01甘粕景持]を撃破せよ！"
+ },
+ {
+  "unit_id": "T03217",
+  "category": "scenario",
+  "source_text": "00[01甘粕景持]の撃破に成功！"
+ },
+ {
+  "unit_id": "T03218",
+  "category": "scenario",
+  "source_text": "33[03味方]本陣、陥落の危機！"
+ },
+ {
+  "unit_id": "T03219",
+  "category": "scenario",
+  "source_text": "00[01敵]援軍より[03味方]本陣を防衛せよ！"
+ },
+ {
+  "unit_id": "T03220",
+  "category": "scenario",
+  "source_text": "32[01敵]援軍、本陣侵入！"
+ },
+ {
+  "unit_id": "T03221",
+  "category": "scenario",
+  "source_text": "00[01上杉謙信]、一時撤退！"
+ },
+ {
+  "unit_id": "T03222",
+  "category": "scenario",
+  "source_text": "00[01柿崎景家]、出現！"
+ },
+ {
+  "unit_id": "T03223",
+  "category": "scenario",
+  "source_text": "00[01柿崎景家]の[02海津城]侵入を阻止せよ！"
+ },
+ {
+  "unit_id": "T03224",
+  "category": "scenario",
+  "source_text": "00[01柿崎景家]の[02海津城]侵入阻止に成功！"
+ },
+ {
+  "unit_id": "T03225",
+  "category": "scenario",
+  "source_text": "32[01柿崎景家]、[02海津城]侵入！"
+ },
+ {
+  "unit_id": "T03226",
+  "category": "scenario",
+  "source_text": "00[02海津城]、陥落の危機！"
+ },
+ {
+  "unit_id": "T03227",
+  "category": "scenario",
+  "source_text": "00[03穴山信君]、撤退！"
+ },
+ {
+  "unit_id": "T03228",
+  "category": "scenario",
+  "source_text": "00[03内藤昌豊]、救援のため[02南東砦]へ進軍開始！"
+ },
+ {
+  "unit_id": "T03229",
+  "category": "scenario",
+  "source_text": "00[01上杉謙信]、[02善光寺]方面へ移動開始！"
+ },
+ {
+  "unit_id": "T03230",
+  "category": "scenario",
+  "source_text": "00[01上杉謙信]の退却を阻止せよ！"
+ },
+ {
+  "unit_id": "T03231",
+  "category": "scenario",
+  "source_text": "00[02善光寺]付近に[02霧]発生！"
+ },
+ {
+  "unit_id": "T03232",
+  "category": "scenario",
+  "source_text": "00[01上杉謙信]の退却阻止に成功！"
+ },
+ {
+  "unit_id": "T03233",
+  "category": "scenario",
+  "source_text": "00[01上杉謙信]、[02退却地点]に到達！"
+ },
+ {
+  "unit_id": "T03234",
+  "category": "scenario",
+  "source_text": "00[01上杉]本陣南の門、開門！"
+ },
+ {
+  "unit_id": "T03235",
+  "category": "scenario",
+  "source_text": "00[03山本勘助]、[03武田本陣]へ進軍開始！"
+ },
+ {
+  "unit_id": "T03236",
+  "category": "scenario",
+  "source_text": "00[01上杉謙信]、[02善光寺]入り口に出現！"
+ },
+ {
+  "unit_id": "T03237",
+  "category": "scenario",
+  "source_text": "00[03武田義信]、撤退！"
+ },
+ {
+  "unit_id": "T03238",
+  "category": "scenario",
+  "source_text": "00[01上杉謙信]、[02善光寺]にて[03武田信玄]を待ち受ける模様！"
+ },
+ {
+  "unit_id": "T03239",
+  "category": "scenario",
+  "source_text": "11[03武田軍]、戦況を優位に展開！"
+ },
+ {
+  "unit_id": "T03240",
+  "category": "scenario",
+  "source_text": "32[03上杉軍]、戦況を優位に展開！"
+ },
+ {
+  "unit_id": "T03241",
+  "category": "scenario",
+  "source_text": "00[03武田義信]、[03武田]本陣に帰還開始！"
+ },
+ {
+  "unit_id": "T03242",
+  "category": "scenario",
+  "source_text": "11[03武田軍]、[02西砦]を制圧！"
+ },
+ {
+  "unit_id": "T03243",
+  "category": "scenario",
+  "source_text": "00[02妻女山]、すべて閉門！"
+ },
+ {
+  "unit_id": "T03244",
+  "category": "scenario",
+  "source_text": "00[01上杉軍]伏兵、出現！"
+ },
+ {
+  "unit_id": "T03245",
+  "category": "scenario",
+  "source_text": "00[01安田長秀]と[01水原親憲]を撃破し[02妻女山]の門を開けよ！"
+ },
+ {
+  "unit_id": "T03246",
+  "category": "scenario",
+  "source_text": "00[02妻女山]を制圧せよ！"
+ },
+ {
+  "unit_id": "T03247",
+  "category": "scenario",
+  "source_text": "00[02妻女山]の制圧に成功！"
+ },
+ {
+  "unit_id": "T03248",
+  "category": "scenario",
+  "source_text": "00[02妻女山]の制圧に失敗！"
+ },
+ {
+  "unit_id": "T03249",
+  "category": "scenario",
+  "source_text": "00戦を早う終わらせるため、頑張るの"
+ },
+ {
+  "unit_id": "T03250",
+  "category": "scenario",
+  "source_text": "00我は宿敵と決着をつけねばならぬ…どけ"
+ },
+ {
+  "unit_id": "T03251",
+  "category": "scenario",
+  "source_text": "00け…謙信公、怖い顔じゃ、の？"
+ },
+ {
+  "unit_id": "T03252",
+  "category": "scenario",
+  "source_text": "00兼続殿、蹴鞠の極意はの"
+ },
+ {
+  "unit_id": "T03253",
+  "category": "scenario",
+  "source_text": "00蹴りやすい球を渡す和の心…"
+ },
+ {
+  "unit_id": "T03254",
+  "category": "scenario",
+  "source_text": "00和の心は義と愛の心にも通じる、の？"
+ },
+ {
+  "unit_id": "T03255",
+  "category": "scenario",
+  "source_text": "00押しつけがましい解説を！"
+ },
+ {
+  "unit_id": "T03256",
+  "category": "scenario",
+  "source_text": "00婿殿、婿殿、ともに蹴鞠ろうの？　の？　の？"
+ },
+ {
+  "unit_id": "T03257",
+  "category": "scenario",
+  "source_text": "00し、舅殿…　戦場で…困りまする…"
+ },
+ {
+  "unit_id": "T03258",
+  "category": "scenario",
+  "source_text": "00こたびの援軍、誠に感謝する、義元公"
+ },
+ {
+  "unit_id": "T03259",
+  "category": "scenario",
+  "source_text": "00信玄公、まろのことはお義兄様と呼んでよいの"
+ },
+ {
+  "unit_id": "T03260",
+  "category": "scenario",
+  "source_text": "00それなら、たまにはそう呼んじゃおうかね"
+ },
+ {
+  "unit_id": "T03261",
+  "category": "scenario",
+  "source_text": "00義元の亡き妻は信玄の姉…義元の娘は信玄の子の妻"
+ },
+ {
+  "unit_id": "T03262",
+  "category": "scenario",
+  "source_text": "00謙信公に勝つため、一族ぐるみで来たか、信玄！"
+ },
+ {
+  "unit_id": "T03263",
+  "category": "scenario",
+  "source_text": "00義元はあれでも海道一の弓取り…諸君、侮るな！"
+ },
+ {
+  "unit_id": "T03264",
+  "category": "scenario",
+  "source_text": "00勘助や、策が当たらずとも、落ち込むでないの"
+ },
+ {
+  "unit_id": "T03265",
+  "category": "scenario",
+  "source_text": "00戦が果てたら、まろと蹴鞠をしてスッとしようの？"
+ },
+ {
+  "unit_id": "T03266",
+  "category": "scenario",
+  "source_text": "00…励ましたいとの想いだけは伝わりもうした"
+ },
+ {
+  "unit_id": "T03267",
+  "category": "scenario",
+  "source_text": "00戦は終わったの！　皆で蹴鞠を楽しもうの！"
+ },
+ {
+  "unit_id": "T03268",
+  "category": "scenario",
+  "source_text": "00謙信、蹴鞠るか？"
+ },
+ {
+  "unit_id": "T03269",
+  "category": "scenario",
+  "source_text": "32[01春日元忠]、伏兵として出現！"
+ },
+ {
+  "unit_id": "T03270",
+  "category": "scenario",
+  "source_text": "00[01真田軍]から[02善光寺]を防衛せよ！"
+ },
+ {
+  "unit_id": "T03271",
+  "category": "scenario",
+  "source_text": "11[01真田軍]から[02善光寺]を防衛することに成功！"
+ },
+ {
+  "unit_id": "T03272",
+  "category": "scenario",
+  "source_text": "00[01真田幸村]を撃破し、[03松平忠政]を救援せよ！"
+ },
+ {
+  "unit_id": "T03273",
+  "category": "scenario",
+  "source_text": "00[03松平忠政]を救援せよ！"
+ },
+ {
+  "unit_id": "T03274",
+  "category": "scenario",
+  "source_text": "11[03松平忠政]の救援に成功！"
+ },
+ {
+  "unit_id": "T03275",
+  "category": "scenario",
+  "source_text": "00[03後続]部隊到着まで、[03味方]武将を守り抜け！"
+ },
+ {
+  "unit_id": "T03276",
+  "category": "scenario",
+  "source_text": "00布陣する[01徳川軍]を掃討し、[02西砦]を突破せよ！"
+ },
+ {
+  "unit_id": "T03277",
+  "category": "scenario",
+  "source_text": "00[01服部半蔵]と[01井伊直政]を撃破し、[02中央砦]を突破せよ！"
+ },
+ {
+  "unit_id": "T03278",
+  "category": "scenario",
+  "source_text": "11[03上杉景勝]、進軍開始！"
+ },
+ {
+  "unit_id": "T03279",
+  "category": "scenario",
+  "source_text": "32[01%s]、[03前田慶次]軍団と戦闘開始！"
+ },
+ {
+  "unit_id": "T03280",
+  "category": "scenario",
+  "source_text": "00[02鶴賀城]を攻めよ！"
+ },
+ {
+  "unit_id": "T03281",
+  "category": "scenario",
+  "source_text": "00[01島津]四兄弟を撃破せよ！"
+ },
+ {
+  "unit_id": "T03282",
+  "category": "scenario",
+  "source_text": "11[01島津]四兄弟の撃破に成功！"
+ },
+ {
+  "unit_id": "T03283",
+  "category": "scenario",
+  "source_text": "00閉じ込められた模様！"
+ },
+ {
+  "unit_id": "T03284",
+  "category": "scenario",
+  "source_text": "00[01敵]を撃破し、脱出せよ！"
+ },
+ {
+  "unit_id": "T03285",
+  "category": "scenario",
+  "source_text": "00[03長宗我部信親]隊、潜伏！"
+ },
+ {
+  "unit_id": "T03286",
+  "category": "scenario",
+  "source_text": "32[01島津]軍、伏兵で[03長宗我部元親]を奇襲！"
+ },
+ {
+  "unit_id": "T03287",
+  "category": "scenario",
+  "source_text": "22[03長宗我部信親]、[03元親]をかばい、死亡！"
+ },
+ {
+  "unit_id": "T03288",
+  "category": "scenario",
+  "source_text": "32[03長宗我部信親]、敗走！"
+ },
+ {
+  "unit_id": "T03289",
+  "category": "scenario",
+  "source_text": "22[03立花誾千代]、敗走！"
+ },
+ {
+  "unit_id": "T03290",
+  "category": "scenario",
+  "source_text": "22[03立花誾千代]敗走につき、敗北！"
+ },
+ {
+  "unit_id": "T03291",
+  "category": "scenario",
+  "source_text": "00義元殿、何でここにおるんか分からんが、頼んだぞ"
+ },
+ {
+  "unit_id": "T03292",
+  "category": "scenario",
+  "source_text": "00皆で笑って暮らせる世築くため、頑張ってくれや"
+ },
+ {
+  "unit_id": "T03293",
+  "category": "scenario",
+  "source_text": "00皆が笑って暮らせる世…かの？"
+ },
+ {
+  "unit_id": "T03294",
+  "category": "scenario",
+  "source_text": "00大きな金槌じゃの"
+ },
+ {
+  "unit_id": "T03295",
+  "category": "scenario",
+  "source_text": "00そんな金槌では釘は打てぬのではないか、の？"
+ },
+ {
+  "unit_id": "T03296",
+  "category": "scenario",
+  "source_text": "00だが、貴様は討てる"
+ },
+ {
+  "unit_id": "T03297",
+  "category": "scenario",
+  "source_text": "00暑いの…三成殿、その扇であおいでくれぬかの"
+ },
+ {
+  "unit_id": "T03298",
+  "category": "scenario",
+  "source_text": "00嫌だ"
+ },
+ {
+  "unit_id": "T03299",
+  "category": "scenario",
+  "source_text": "00暑いの、暑いの"
+ },
+ {
+  "unit_id": "T03300",
+  "category": "scenario",
+  "source_text": "00脱げ"
+ },
+ {
+  "unit_id": "T03301",
+  "category": "scenario",
+  "source_text": "00あんた見てると、和むねえ"
+ },
+ {
+  "unit_id": "T03302",
+  "category": "scenario",
+  "source_text": "00まろはいつでも和んでおるの"
+ },
+ {
+  "unit_id": "T03303",
+  "category": "scenario",
+  "source_text": "00だろうねえ"
+ },
+ {
+  "unit_id": "T03304",
+  "category": "scenario",
+  "source_text": "00き、貴様…その頬…何とぽよぽよしているのだ…"
+ },
+ {
+  "unit_id": "T03305",
+  "category": "scenario",
+  "source_text": "00触りたいかの？"
+ },
+ {
+  "unit_id": "T03306",
+  "category": "scenario",
+  "source_text": "00べ、別にいい！　触りたいわけでは…ない…"
+ },
+ {
+  "unit_id": "T03307",
+  "category": "scenario",
+  "source_text": "00島津の伏兵…釣り野伏には気をつけるといい…"
+ },
+ {
+  "unit_id": "T03308",
+  "category": "scenario",
+  "source_text": "00もう、ひっかかったの"
+ },
+ {
+  "unit_id": "T03309",
+  "category": "scenario",
+  "source_text": "00だまし討ちが流行っておるのか　京でも流行るかの"
+ },
+ {
+  "unit_id": "T03310",
+  "category": "scenario",
+  "source_text": "00山が火を噴いておる！　富士も火を噴くのかの？"
+ },
+ {
+  "unit_id": "T03311",
+  "category": "scenario",
+  "source_text": "00虎穴に入るか　面白い　門を閉じてしまえ！"
+ },
+ {
+  "unit_id": "T03312",
+  "category": "scenario",
+  "source_text": "00まろを閉じ込めるとは…まろも人気者じゃの"
+ },
+ {
+  "unit_id": "T03313",
+  "category": "scenario",
+  "source_text": "00これで皆が笑って暮らせる世に一歩近づいたわ！"
+ },
+ {
+  "unit_id": "T03314",
+  "category": "scenario",
+  "source_text": "00の、皆が笑って暮らせる世？　のー！"
+ },
+ {
+  "unit_id": "T03315",
+  "category": "scenario",
+  "source_text": "00まろは皆が笑って蹴鞠れる世を目指すの！"
+ },
+ {
+  "unit_id": "T03316",
+  "category": "scenario",
+  "source_text": "00今日、悲しみが襲いくる…こりゃもう避けられん"
+ },
+ {
+  "unit_id": "T03317",
+  "category": "scenario",
+  "source_text": "00元親よ、それでも四国で言ったようにできるのか"
+ },
+ {
+  "unit_id": "T03318",
+  "category": "scenario",
+  "source_text": "00見せてもらう…怒りや諦めに囚われずにいられるか"
+ },
+ {
+  "unit_id": "T03319",
+  "category": "scenario",
+  "source_text": "00お前が時代を変える意志を強固に持ち続けられるか"
+ },
+ {
+  "unit_id": "T03320",
+  "category": "scenario",
+  "source_text": "00信親は別働隊を率い潜行か…別行動になるな"
+ },
+ {
+  "unit_id": "T03321",
+  "category": "scenario",
+  "source_text": "00ご武運を、元親様なら時代を変えられます"
+ },
+ {
+  "unit_id": "T03322",
+  "category": "scenario",
+  "source_text": "00死にに行くようなことを言うな…また会おう"
+ },
+ {
+  "unit_id": "T03323",
+  "category": "scenario",
+  "source_text": "00意固地で同胞の血を流すのは賢明か？"
+ },
+ {
+  "unit_id": "T03324",
+  "category": "scenario",
+  "source_text": "00賢愚の沙汰ではないわ　要は…愉しめるか否か"
+ },
+ {
+  "unit_id": "T03325",
+  "category": "scenario",
+  "source_text": "00…上等！"
+ },
+ {
+  "unit_id": "T03326",
+  "category": "scenario",
+  "source_text": "00信親…、俺の身代わりに、死なせてしまった…"
+ },
+ {
+  "unit_id": "T03327",
+  "category": "scenario",
+  "source_text": "00…許さん！"
+ },
+ {
+  "unit_id": "T03328",
+  "category": "scenario",
+  "source_text": "00貴様らのせいで信親は死んだ！　俺は貴様を…！"
+ },
+ {
+  "unit_id": "T03329",
+  "category": "scenario",
+  "source_text": "00許せぬか？　ハッ！　戦とばくちは失うもの"
+ },
+ {
+  "unit_id": "T03330",
+  "category": "scenario",
+  "source_text": "00それが分からぬと駄々っ子のようにぬかすなら去れ"
+ },
+ {
+  "unit_id": "T03331",
+  "category": "scenario",
+  "source_text": "00信親は気の毒だったな"
+ },
+ {
+  "unit_id": "T03332",
+  "category": "scenario",
+  "source_text": "00あんたには見えてたんだな…いずれこうなると"
+ },
+ {
+  "unit_id": "T03333",
+  "category": "scenario",
+  "source_text": "00そして、あんたはそれが来る日を今日にした"
+ },
+ {
+  "unit_id": "T03334",
+  "category": "scenario",
+  "source_text": "00わしを憎め、元親…それで気が済むならな"
+ },
+ {
+  "unit_id": "T03335",
+  "category": "scenario",
+  "source_text": "00わしを憎め、元親…それで気が済むならな…だと？"
+ },
+ {
+  "unit_id": "T03336",
+  "category": "scenario",
+  "source_text": "00気が済んで…どうなる"
+ },
+ {
+  "unit_id": "T03337",
+  "category": "scenario",
+  "source_text": "00私は立花…立花は多くの者を島津に殺された"
+ },
+ {
+  "unit_id": "T03338",
+  "category": "scenario",
+  "source_text": "00同行しよう、長宗我部元親"
+ },
+ {
+  "unit_id": "T03339",
+  "category": "scenario",
+  "source_text": "00無用だ…俺はやるべきことは見えている"
+ },
+ {
+  "unit_id": "T03340",
+  "category": "scenario",
+  "source_text": "00了解している…だが今の貴様は危うすぎる"
+ },
+ {
+  "unit_id": "T03341",
+  "category": "scenario",
+  "source_text": "00殺すな、元親…悲しみに、飲まれるな…"
+ },
+ {
+  "unit_id": "T03342",
+  "category": "scenario",
+  "source_text": "00倒した敵は乱暴にするな"
+ },
+ {
+  "unit_id": "T03343",
+  "category": "scenario",
+  "source_text": "00敵の心を攻め取れんかったら、この戦、意味がねえ"
+ },
+ {
+  "unit_id": "T03344",
+  "category": "scenario",
+  "source_text": "00甘い…だが正しい、そしてそれが出来る者も少ない"
+ },
+ {
+  "unit_id": "T03345",
+  "category": "scenario",
+  "source_text": "00秀吉はそれを四国でやり遂げた"
+ },
+ {
+  "unit_id": "T03346",
+  "category": "scenario",
+  "source_text": "00吹いているだけではダメだと秀吉が四国で言った"
+ },
+ {
+  "unit_id": "T03347",
+  "category": "scenario",
+  "source_text": "00そして今日か…"
+ },
+ {
+  "unit_id": "T03348",
+  "category": "scenario",
+  "source_text": "00時代を意志する覚悟、か…見せてやる…"
+ },
+ {
+  "unit_id": "T03349",
+  "category": "scenario",
+  "source_text": "00秀吉様、面目ござらぬ　この失策、死をもって…！"
+ },
+ {
+  "unit_id": "T03350",
+  "category": "scenario",
+  "source_text": "00たわけが！　…背負って、生きろ"
+ },
+ {
+  "unit_id": "T03351",
+  "category": "scenario",
+  "source_text": "00甘い…だが発憤した仙石は活き活きと生きるだろう"
+ },
+ {
+  "unit_id": "T03352",
+  "category": "scenario",
+  "source_text": "00秀吉は凄絶に時代に求めている…生を"
+ },
+ {
+  "unit_id": "T03353",
+  "category": "scenario",
+  "source_text": "00秀吉…その慧眼…そして何よりその志"
+ },
+ {
+  "unit_id": "T03354",
+  "category": "scenario",
+  "source_text": "00あれが天下人…時代を築く男か…"
+ },
+ {
+  "unit_id": "T03355",
+  "category": "scenario",
+  "source_text": "00わしを討て…信親の復讐を果たすがいい"
+ },
+ {
+  "unit_id": "T03356",
+  "category": "scenario",
+  "source_text": "00俺が怒りや悲しみに囚われてしまう器ならば"
+ },
+ {
+  "unit_id": "T03357",
+  "category": "scenario",
+  "source_text": "00命を捨て俺を救った信親は間違いだったことになる"
+ },
+ {
+  "unit_id": "T03358",
+  "category": "scenario",
+  "source_text": "00俺は、お前を殺さない…凄絶に時代を意志し続ける"
+ },
+ {
+  "unit_id": "T03359",
+  "category": "scenario",
+  "source_text": "00[02南東砦]を制圧し、[02鶴賀城]を背後より奇襲せよ！"
+ },
+ {
+  "unit_id": "T03360",
+  "category": "scenario",
+  "source_text": "11[03武田信玄]、[02中央砦]を制圧！"
+ },
+ {
+  "unit_id": "T03361",
+  "category": "scenario",
+  "source_text": "32[02鶴賀城]の制圧を断念！"
+ },
+ {
+  "unit_id": "T03362",
+  "category": "scenario",
+  "source_text": "00[02鶴賀城]、閉鎖！"
+ },
+ {
+  "unit_id": "T03363",
+  "category": "scenario",
+  "source_text": "33[03武田信玄]、[03武田]本陣への退路を断たれた模様！"
+ },
+ {
+  "unit_id": "T03364",
+  "category": "scenario",
+  "source_text": "00[02鶴賀城]を制圧し、[03武田信玄]を救援せよ！"
+ },
+ {
+  "unit_id": "T03365",
+  "category": "scenario",
+  "source_text": "33[01島津]本陣に閉じ込められた模様！"
+ },
+ {
+  "unit_id": "T03366",
+  "category": "scenario",
+  "source_text": "00[03武田信玄]に加勢せよ！"
+ },
+ {
+  "unit_id": "T03367",
+  "category": "scenario",
+  "source_text": "00[03上杉謙信]に加勢せよ！"
+ },
+ {
+  "unit_id": "T03368",
+  "category": "scenario",
+  "source_text": "32[01森蘭丸]、[03武田信玄]へ進軍開始！"
+ },
+ {
+  "unit_id": "T03369",
+  "category": "scenario",
+  "source_text": "00[01島津家久]、[03武田]本陣に侵入！"
+ },
+ {
+  "unit_id": "T03370",
+  "category": "scenario",
+  "source_text": "32[01島津歳久]、[03上杉]本陣に侵入！"
+ },
+ {
+  "unit_id": "T03371",
+  "category": "scenario",
+  "source_text": "00[01明智光秀]を迎撃せよ！"
+ },
+ {
+  "unit_id": "T03372",
+  "category": "scenario",
+  "source_text": "00[01明智光秀]の迎撃に成功！"
+ },
+ {
+  "unit_id": "T03373",
+  "category": "scenario",
+  "source_text": "00[01森蘭丸]を迎撃せよ！"
+ },
+ {
+  "unit_id": "T03374",
+  "category": "scenario",
+  "source_text": "11[01森蘭丸]の迎撃に成功！"
+ },
+ {
+  "unit_id": "T03375",
+  "category": "scenario",
+  "source_text": "00[01織田信忠]、[01濃姫]を撃破し、[01織田]本陣を制圧せよ！"
+ },
+ {
+  "unit_id": "T03376",
+  "category": "scenario",
+  "source_text": "00[01織田]本陣を制圧せよ！"
+ },
+ {
+  "unit_id": "T03377",
+  "category": "scenario",
+  "source_text": "11[01織田]本陣の制圧に成功！"
+ },
+ {
+  "unit_id": "T03378",
+  "category": "scenario",
+  "source_text": "00[02鶴賀城]の[01島津軍]を殲滅せよ！"
+ },
+ {
+  "unit_id": "T03379",
+  "category": "scenario",
+  "source_text": "11[02鶴賀城]の[01島津軍]の殲滅に成功！"
+ },
+ {
+  "unit_id": "T03380",
+  "category": "scenario",
+  "source_text": "00[01島津]本陣南門、開門！"
+ },
+ {
+  "unit_id": "T03381",
+  "category": "scenario",
+  "source_text": "00[02南西砦]南門、開門！"
+ },
+ {
+  "unit_id": "T03382",
+  "category": "scenario",
+  "source_text": "00[02南東砦]南門、開門！"
+ },
+ {
+  "unit_id": "T03383",
+  "category": "scenario",
+  "source_text": "33[02火山]噴火、開始！"
+ },
+ {
+  "unit_id": "T03384",
+  "category": "scenario",
+  "source_text": "00[02北西砦]は固く閉ざされている模様！"
+ },
+ {
+  "unit_id": "T03385",
+  "category": "scenario",
+  "source_text": "33[02鶴賀城]苦戦！　救援に向かえ！"
+ },
+ {
+  "unit_id": "T03386",
+  "category": "scenario",
+  "source_text": "00[03風魔]本陣を防衛せよ！"
+ },
+ {
+  "unit_id": "T03387",
+  "category": "scenario",
+  "source_text": "00[03風魔]本陣の防衛に成功！"
+ },
+ {
+  "unit_id": "T03388",
+  "category": "scenario",
+  "source_text": "00[03破城槌]を破壊されるな！"
+ },
+ {
+  "unit_id": "T03389",
+  "category": "scenario",
+  "source_text": "32[01羽柴軍]奇襲部隊、[02小牧山城]付近に出現！"
+ },
+ {
+  "unit_id": "T03390",
+  "category": "scenario",
+  "source_text": "00[03徳川軍]、反撃開始！"
+ },
+ {
+  "unit_id": "T03391",
+  "category": "scenario",
+  "source_text": "00[01真田幸村]を撃破し、本陣と[02清洲城]侵入を阻止せよ！"
+ },
+ {
+  "unit_id": "T03392",
+  "category": "scenario",
+  "source_text": "00[02清洲城]付近の[01真田幸村]、撤退！"
+ },
+ {
+  "unit_id": "T03393",
+  "category": "scenario",
+  "source_text": "00[01敵]先手の撃破に成功！"
+ },
+ {
+  "unit_id": "T03394",
+  "category": "scenario",
+  "source_text": "00[03宮本武蔵]、敗走！"
+ },
+ {
+  "unit_id": "T03395",
+  "category": "scenario",
+  "source_text": "00[01ガラシャ]を撃破せよ！"
+ },
+ {
+  "unit_id": "T03396",
+  "category": "scenario",
+  "source_text": "00[01ガラシャ]の撃破に成功！"
+ },
+ {
+  "unit_id": "T03397",
+  "category": "scenario",
+  "source_text": "00[03宮本武蔵]と[01敵]武将の撃破数を競え！"
+ },
+ {
+  "unit_id": "T03398",
+  "category": "scenario",
+  "source_text": "00[03佐々木小次郎]の勝ち！"
+ },
+ {
+  "unit_id": "T03399",
+  "category": "scenario",
+  "source_text": "00引き分け！"
+ },
+ {
+  "unit_id": "T03400",
+  "category": "scenario",
+  "source_text": "00[03宮本武蔵]の勝ち！"
+ },
+ {
+  "unit_id": "T03401",
+  "category": "scenario",
+  "source_text": "00本気の[01前田利家]を撃破せよ！"
+ },
+ {
+  "unit_id": "T03402",
+  "category": "scenario",
+  "source_text": "00[01前田利家]の撃破に成功！"
+ },
+ {
+  "unit_id": "T03403",
+  "category": "scenario",
+  "source_text": "00[03宮本武蔵]と共に[02５０人]撃破せよ！"
+ },
+ {
+  "unit_id": "T03404",
+  "category": "scenario",
+  "source_text": "00[02５０人]撃破に成功！"
+ },
+ {
+  "unit_id": "T03405",
+  "category": "scenario",
+  "source_text": "00時間切れ、[02５０人]撃破に失敗！"
+ },
+ {
+  "unit_id": "T03406",
+  "category": "scenario",
+  "source_text": "00[02３分]以内に[01敵]牢人を全員撃破せよ！"
+ },
+ {
+  "unit_id": "T03407",
+  "category": "scenario",
+  "source_text": "00全ての[01敵]牢人の撃破に成功！"
+ },
+ {
+  "unit_id": "T03408",
+  "category": "scenario",
+  "source_text": "00時間切れ、[01敵]牢人の撃破に失敗！"
+ },
+ {
+  "unit_id": "T03409",
+  "category": "scenario",
+  "source_text": "00[01敵]兵を[02１００人]撃破せよ！"
+ },
+ {
+  "unit_id": "T03410",
+  "category": "scenario",
+  "source_text": "00[02１００人]撃破に失敗！"
+ },
+ {
+  "unit_id": "T03411",
+  "category": "scenario",
+  "source_text": "00[01明智光秀]の配下を全員味方にせよ！"
+ },
+ {
+  "unit_id": "T03412",
+  "category": "scenario",
+  "source_text": "00[01光秀]配下を味方にすることに成功！"
+ },
+ {
+  "unit_id": "T03413",
+  "category": "scenario",
+  "source_text": "00[01光秀]配下を味方にすることに失敗！"
+ },
+ {
+  "unit_id": "T03414",
+  "category": "scenario",
+  "source_text": "00[01勝家と秀吉]を撃破せよ！"
+ },
+ {
+  "unit_id": "T03415",
+  "category": "scenario",
+  "source_text": "00[01勝家と秀吉]の撃破に成功！"
+ },
+ {
+  "unit_id": "T03416",
+  "category": "scenario",
+  "source_text": "00[03武蔵]と共に[01織田信長]を撃破せよ！"
+ },
+ {
+  "unit_id": "T03417",
+  "category": "scenario",
+  "source_text": "00[03宮本武蔵]とともに、戦場を駆け抜けろ！"
+ },
+ {
+  "unit_id": "T03418",
+  "category": "scenario",
+  "source_text": "00[01%s]、撃破！"
+ },
+ {
+  "unit_id": "T03419",
+  "category": "scenario",
+  "source_text": "00[01敵]先手武将、残り[02%d人]！"
+ },
+ {
+  "unit_id": "T03420",
+  "category": "scenario",
+  "source_text": "00各城門、開門！"
+ },
+ {
+  "unit_id": "T03421",
+  "category": "scenario",
+  "source_text": "32[01細川忠興]率いる、鉄砲隊出現！"
+ },
+ {
+  "unit_id": "T03422",
+  "category": "scenario",
+  "source_text": "32剣豪・[01柳生宗矩]、[01小野忠明]、豪傑・[01薄田兼相]出現！"
+ },
+ {
+  "unit_id": "T03423",
+  "category": "scenario",
+  "source_text": "11[03%s]、[01柳生宗矩]を撃破！"
+ },
+ {
+  "unit_id": "T03424",
+  "category": "scenario",
+  "source_text": "11[03%s]、[01薄田兼相]を撃破！"
+ },
+ {
+  "unit_id": "T03425",
+  "category": "scenario",
+  "source_text": "11[03%s]、[01小野忠明]を撃破！"
+ },
+ {
+  "unit_id": "T03426",
+  "category": "scenario",
+  "source_text": "11[03%s]、[01徳川秀忠]を撃破！"
+ },
+ {
+  "unit_id": "T03427",
+  "category": "scenario",
+  "source_text": "32[01前田利家]、復活！"
+ },
+ {
+  "unit_id": "T03428",
+  "category": "scenario",
+  "source_text": "32牢人集団、出現！"
+ },
+ {
+  "unit_id": "T03429",
+  "category": "scenario",
+  "source_text": "00１分以内に[02５０人]撃破せよ！"
+ },
+ {
+  "unit_id": "T03430",
+  "category": "scenario",
+  "source_text": "00[02２５人]撃破！"
+ },
+ {
+  "unit_id": "T03431",
+  "category": "scenario",
+  "source_text": "00残り[02１５秒]！"
+ },
+ {
+  "unit_id": "T03432",
+  "category": "scenario",
+  "source_text": "00残った牢人、全員撤退！"
+ },
+ {
+  "unit_id": "T03433",
+  "category": "scenario",
+  "source_text": "00城門、開門！"
+ },
+ {
+  "unit_id": "T03434",
+  "category": "scenario",
+  "source_text": "32[01今川義元]、出現！"
+ },
+ {
+  "unit_id": "T03435",
+  "category": "scenario",
+  "source_text": "00[01敵]兵を[02１００人]撃破して、[01義元]を怯えさせよ！"
+ },
+ {
+  "unit_id": "T03436",
+  "category": "scenario",
+  "source_text": "11[01今川義元]、逃走開始！"
+ },
+ {
+  "unit_id": "T03437",
+  "category": "scenario",
+  "source_text": "00[01今川義元]を逃がすな！"
+ },
+ {
+  "unit_id": "T03438",
+  "category": "scenario",
+  "source_text": "00[01今川義元]、退却！"
+ },
+ {
+  "unit_id": "T03439",
+  "category": "scenario",
+  "source_text": "00[01光秀]の配下武将は危機におちいると寝返る模様！"
+ },
+ {
+  "unit_id": "T03440",
+  "category": "scenario",
+  "source_text": "11[01小早川秀秋]、裏切り！"
+ },
+ {
+  "unit_id": "T03441",
+  "category": "scenario",
+  "source_text": "11[01小川祐忠]、裏切り！"
+ },
+ {
+  "unit_id": "T03442",
+  "category": "scenario",
+  "source_text": "11[01赤座直保]、裏切り！"
+ },
+ {
+  "unit_id": "T03443",
+  "category": "scenario",
+  "source_text": "11[01脇坂安治]、裏切り！"
+ },
+ {
+  "unit_id": "T03444",
+  "category": "scenario",
+  "source_text": "00皆で[01明智光秀]を撃破せよ！"
+ },
+ {
+  "unit_id": "T03445",
+  "category": "scenario",
+  "source_text": "00倒した[01柴田勝家]は影武者だった模様！"
+ },
+ {
+  "unit_id": "T03446",
+  "category": "scenario",
+  "source_text": "00倒した[01豊臣秀吉]は影武者だった模様！"
+ },
+ {
+  "unit_id": "T03447",
+  "category": "scenario",
+  "source_text": "32[01柴田勝家]と[01豊臣秀吉]、出現！"
+ },
+ {
+  "unit_id": "T03448",
+  "category": "scenario",
+  "source_text": "32[01織田信長]、出現！"
+ },
+ {
+  "unit_id": "T03449",
+  "category": "scenario",
+  "source_text": "00[01宮本武蔵]と[03佐々木小次郎]、戦闘開始！"
+ },
+ {
+  "unit_id": "T03450",
+  "category": "scenario",
+  "source_text": "11[03宮本武蔵]、敗走！"
+ },
+ {
+  "unit_id": "T03451",
+  "category": "scenario",
+  "source_text": "00[03宮本武蔵]、奮起！"
+ },
+ {
+  "unit_id": "T03452",
+  "category": "scenario",
+  "source_text": "00[03佐々木小次郎]の体力が回復！"
+ },
+ {
+  "unit_id": "T03453",
+  "category": "scenario",
+  "source_text": "00体力が回復！"
+ },
+ {
+  "unit_id": "T03454",
+  "category": "scenario",
+  "source_text": "00[04豊臣秀吉]、[01柴田勝家]と合流！"
+ },
+ {
+  "unit_id": "T03455",
+  "category": "scenario",
+  "source_text": "00小次郎、俺と一緒に戦いたいってのは…"
+ },
+ {
+  "unit_id": "T03456",
+  "category": "scenario",
+  "source_text": "00僕はただ君の剣を間近で感じたいだけさ"
+ },
+ {
+  "unit_id": "T03457",
+  "category": "scenario",
+  "source_text": "00乱入者か、大殿を恐れぬ不届き者め…！"
+ },
+ {
+  "unit_id": "T03458",
+  "category": "scenario",
+  "source_text": "00剣なんて古いねえ…これからは銃の時代だぜ？"
+ },
+ {
+  "unit_id": "T03459",
+  "category": "scenario",
+  "source_text": "00銃でも超えられない剣の壁を見せてあげる"
+ },
+ {
+  "unit_id": "T03460",
+  "category": "scenario",
+  "source_text": "00銃に負けるようじゃ剣の道は究められねえぜ"
+ },
+ {
+  "unit_id": "T03461",
+  "category": "scenario",
+  "source_text": "00君は何をするって聞いてたね…僕に斬られるのさ"
+ },
+ {
+  "unit_id": "T03462",
+  "category": "scenario",
+  "source_text": "00俺は…俺も負けちゃいねえ！"
+ },
+ {
+  "unit_id": "T03463",
+  "category": "scenario",
+  "source_text": "00何かうるせえ女だな…俺の剣で吹き飛ばしてやるぜ"
+ },
+ {
+  "unit_id": "T03464",
+  "category": "scenario",
+  "source_text": "00しょんぼりなのじゃ"
+ },
+ {
+  "unit_id": "T03465",
+  "category": "scenario",
+  "source_text": "00いずれも腕に覚えのある面々よ…打ち破れるかな？"
+ },
+ {
+  "unit_id": "T03466",
+  "category": "scenario",
+  "source_text": "00すげえ面子だ…腕が鳴るぜ！"
+ },
+ {
+  "unit_id": "T03467",
+  "category": "scenario",
+  "source_text": "00武蔵、どちらが多く倒せるか勝負しようよ"
+ },
+ {
+  "unit_id": "T03468",
+  "category": "scenario",
+  "source_text": "00相変わらず、てめえの剣は冴えてんな、小次郎！"
+ },
+ {
+  "unit_id": "T03469",
+  "category": "scenario",
+  "source_text": "00そんな剣じゃ宮本武蔵は超えられねえ！"
+ },
+ {
+  "unit_id": "T03470",
+  "category": "scenario",
+  "source_text": "00てめえ…粋がってんじゃねえ！"
+ },
+ {
+  "unit_id": "T03471",
+  "category": "scenario",
+  "source_text": "00あんた、口だけじゃねえな…剣交えて分かったぜ！"
+ },
+ {
+  "unit_id": "T03472",
+  "category": "scenario",
+  "source_text": "00叔父貴が見てんだ…かっこ悪いトコ見せられっかよ"
+ },
+ {
+  "unit_id": "T03473",
+  "category": "scenario",
+  "source_text": "00今度は本気でいくぜ！"
+ },
+ {
+  "unit_id": "T03474",
+  "category": "scenario",
+  "source_text": "00叔父貴ばっか…叔父貴いなくなったらどうすんの？"
+ },
+ {
+  "unit_id": "T03475",
+  "category": "scenario",
+  "source_text": "00可哀想だし、叔父貴より先に送ってあげるよ"
+ },
+ {
+  "unit_id": "T03476",
+  "category": "scenario",
+  "source_text": "00くうっ…悔しいぜえええ！"
+ },
+ {
+  "unit_id": "T03477",
+  "category": "scenario",
+  "source_text": "00束になんねえと戦えねえとはよ！"
+ },
+ {
+  "unit_id": "T03478",
+  "category": "scenario",
+  "source_text": "00武蔵、一緒にここにいる奴倒しちゃお"
+ },
+ {
+  "unit_id": "T03479",
+  "category": "scenario",
+  "source_text": "00１分もありゃ十分だろ"
+ },
+ {
+  "unit_id": "T03480",
+  "category": "scenario",
+  "source_text": "00あれ、おかしいな…　ま、いっか"
+ },
+ {
+  "unit_id": "T03481",
+  "category": "scenario",
+  "source_text": "00もうダメだ！　に、逃げろ！"
+ },
+ {
+  "unit_id": "T03482",
+  "category": "scenario",
+  "source_text": "00まろと蹴鞠ろうの？　まろと蹴鞠ろうの？"
+ },
+ {
+  "unit_id": "T03483",
+  "category": "scenario",
+  "source_text": "00緊張感が無い人だなあ…僕が教えてあげるよ"
+ },
+ {
+  "unit_id": "T03484",
+  "category": "scenario",
+  "source_text": "00恐怖という名の緊張感をね"
+ },
+ {
+  "unit_id": "T03485",
+  "category": "scenario",
+  "source_text": "00あれ、逃げるんだ？　どうしよっかなあ"
+ },
+ {
+  "unit_id": "T03486",
+  "category": "scenario",
+  "source_text": "00むしろかわいいの"
+ }
+]

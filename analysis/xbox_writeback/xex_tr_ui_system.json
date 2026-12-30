@@ -1,0 +1,414 @@
+[
+ {
+  "offset": 97352,
+  "final_text": "由于对战对手正在使用\n『战国无双２』，所以\n『战国无双２　猛将传』中新增的\n角色将无法选择。"
+ },
+ {
+  "offset": 97464,
+  "final_text": "玩家设定档已变更\n将返回标题画面"
+ },
+ {
+  "offset": 97528,
+  "final_text": "虽未选择存储设备，\n是否确定？\n要进行数据的储存和载入，\n必须选择存储设备。"
+ },
+ {
+  "offset": 97656,
+  "final_text": "存储设备的选择、变更\n可在各种设定的储存／载入画面进行"
+ },
+ {
+  "offset": 97728,
+  "final_text": "存储设备已移除\n要进行数据的保存、读取\n必须选择存储设备"
+ },
+ {
+  "offset": 139560,
+  "final_text": "是否要储存到目前的进度？"
+ },
+ {
+  "offset": 139592,
+  "final_text": "若选择佣兵演武，\n其他演武的中断记录将会消失，\n是否确定要开始？"
+ },
+ {
+  "offset": 139676,
+  "final_text": "是否要放弃最强武器？"
+ },
+ {
+  "offset": 139716,
+  "final_text": "[04%s外传]\n已可选择。"
+ },
+ {
+  "offset": 139752,
+  "final_text": "在此画面可选择杂货店。\n在杂货店中，可用游戏里收集到的金钱\n购买商品。"
+ },
+ {
+  "offset": 139852,
+  "final_text": "[16%s]\n已可使用。"
+ },
+ {
+  "offset": 139888,
+  "final_text": "获得特典后，若在主菜单选择「继续」\n特典将会被取消\n存在中断记录时使用MobileJOY\n敬请注意"
+ },
+ {
+  "offset": 140032,
+  "final_text": "当前的MobileJOY密钥\n将失效\n是否确定？"
+ },
+ {
+  "offset": 140088,
+  "final_text": "当前的MobileJOY密钥\n将失效，数据不会被保存\n是否确定？"
+ },
+ {
+  "offset": 140168,
+  "final_text": "若不保存，MobileJOY密钥\n将不会更新，数据也不会保存\n是否确定？"
+ },
+ {
+  "offset": 140248,
+  "final_text": "当前的MobileJOY密钥\n将被保存\n是否确定？"
+ },
+ {
+  "offset": 140300,
+  "final_text": "更新MobileJOY密钥\n并保存数据\n是否确定？"
+ },
+ {
+  "offset": 140360,
+  "final_text": "密码错误"
+ },
+ {
+  "offset": 140388,
+  "final_text": "因存在中断记录，\n无法使用MobileJOY。"
+ },
+ {
+  "offset": 140444,
+  "final_text": "已无法再增加金钱。"
+ },
+ {
+  "offset": 140472,
+  "final_text": "获得了%s两。"
+ },
+ {
+  "offset": 140496,
+  "final_text": "%s已被雇用。"
+ },
+ {
+  "offset": 140528,
+  "final_text": "%s已可雇用\n请在杂货店的护卫武将雇用画面确认"
+ },
+ {
+  "offset": 140600,
+  "final_text": "%s已经可以使用。"
+ },
+ {
+  "offset": 140624,
+  "final_text": "%s现已可以使用。"
+ },
+ {
+  "offset": 140656,
+  "final_text": "将返回主菜单\n若中途没有保存，\n数据将不会被保存，\n是否确定？"
+ },
+ {
+  "offset": 140748,
+  "final_text": "是否要结束战国事典？"
+ },
+ {
+  "offset": 140776,
+  "final_text": "将进行中断记录的无效化，\n是否确定？"
+ },
+ {
+  "offset": 140820,
+  "final_text": "并无中断记录。"
+ },
+ {
+  "offset": 140844,
+  "final_text": "中断记录已无效化。"
+ },
+ {
+  "offset": 140872,
+  "final_text": "是否要将能力初始化？"
+ },
+ {
+  "offset": 140896,
+  "final_text": "是否要将目前的进度储存，\n并中断无限城？"
+ },
+ {
+  "offset": 140940,
+  "final_text": "是否要储存无限城的记录？"
+ },
+ {
+  "offset": 140972,
+  "final_text": "是否要储存？"
+ },
+ {
+  "offset": 140992,
+  "final_text": "将返回上一个画面，\n是否确定？"
+ },
+ {
+  "offset": 141032,
+  "final_text": "若选择大富翁，\n则现有的中断记录将会消失，\n是否确定要开始？"
+ },
+ {
+  "offset": 141112,
+  "final_text": "若选择无限城，\n则现有的中断记录将会消失，\n是否确定要开始？"
+ },
+ {
+  "offset": 141192,
+  "final_text": "若选择模拟演武，\n则现有的中断记录将会消失，\n是否确定要开始？"
+ },
+ {
+  "offset": 141280,
+  "final_text": "若选择无双演武，\n则现有的中断记录将会消失，\n是否确定要开始？"
+ },
+ {
+  "offset": 141368,
+  "final_text": "从目前的状况继续游玩无限城，\n前往%d楼的通行费要%d两，\n是否确定？"
+ },
+ {
+  "offset": 141456,
+  "final_text": "从目前的状况继续游玩无限城，\n如果继续的话，现有的中断记录将会消失，\n是否确定？"
+ },
+ {
+  "offset": 141552,
+  "final_text": "从目前的状况继续游玩模拟演武，\n是否确定？"
+ },
+ {
+  "offset": 141604,
+  "final_text": "从目前的状况继续游玩无双演武，\n是否确定？"
+ },
+ {
+  "offset": 141656,
+  "final_text": "要进行数据的储存和载入，\n必须选择存储设备。"
+ },
+ {
+  "offset": 141728,
+  "final_text": "\n（变更存储设备）"
+ },
+ {
+  "offset": 141756,
+  "final_text": "请选择要载入的位置"
+ },
+ {
+  "offset": 141788,
+  "final_text": "请选择要储存的位置"
+ },
+ {
+  "offset": 141820,
+  "final_text": "要使用哪个数据开始？\n　　　　　　（新建存档）"
+ },
+ {
+  "offset": 141876,
+  "final_text": "请设置##DEVICE##"
+ },
+ {
+  "offset": 141908,
+  "final_text": "数据储存失败。"
+ },
+ {
+  "offset": 141944,
+  "final_text": "是否要在##DEVICE##中\n新建『战国无双２　猛将传』的数据？"
+ },
+ {
+  "offset": 142008,
+  "final_text": "尚未新建数据，\n是否就这样开始游戏？"
+ },
+ {
+  "offset": 142072,
+  "final_text": "可用空间不足"
+ },
+ {
+  "offset": 142088,
+  "final_text": "新建存档"
+ },
+ {
+  "offset": 142100,
+  "final_text": "游戏数据已损坏"
+ },
+ {
+  "offset": 142124,
+  "final_text": "没有游戏数据"
+ },
+ {
+  "offset": 142144,
+  "final_text": "请选择要载入的位置\n编号　可使用武将　　　　总游玩时间"
+ },
+ {
+  "offset": 142216,
+  "final_text": "请选择要储存的位置\n编号　可使用武将　　　　总游玩时间"
+ },
+ {
+  "offset": 142288,
+  "final_text": "请选择要载入的位置\n（新建存档　继承战国无双２数据）\n编号　可使用武将　　　　总游玩时间"
+ },
+ {
+  "offset": 142408,
+  "final_text": "动作游戏初学者\n建议将难度设为「简单」来游玩\n是否以难度「简单」开始游戏？\n（难度可中途更改）"
+ },
+ {
+  "offset": 142560,
+  "final_text": "##DEVICE##中的\n『战国无双２』数据已损坏\n无法将数据继承到『战国无双２　猛将传』"
+ },
+ {
+  "offset": 142672,
+  "final_text": "如果##DEVICE##中\n有『战国无双２』的数据，\n就能将角色成长、技能、武器、\n护卫武将、军马、金钱等数据，\n继承到『战国无双２　猛将传』\n并创建专用数据。"
+ },
+ {
+  "offset": 142848,
+  "final_text": "##DEVICE##的\n可用空间不足"
+ },
+ {
+  "offset": 142888,
+  "final_text": "%s\n储存『战国无双２　猛将传』的数据\n需要%dＫＢ以上\n%s"
+ },
+ {
+  "offset": 142960,
+  "final_text": "照这样无法储存，\n是否要开始游戏？"
+ },
+ {
+  "offset": 143016,
+  "final_text": "\n##DEVICE##\n请设置"
+ },
+ {
+  "offset": 143052,
+  "final_text": "\n请勿关闭主机电源。"
+ },
+ {
+  "offset": 143084,
+  "final_text": "\n是否要载入？"
+ },
+ {
+  "offset": 143104,
+  "final_text": "\n是否要覆盖？"
+ },
+ {
+  "offset": 143124,
+  "final_text": "\n是否要新建存档？"
+ },
+ {
+  "offset": 143144,
+  "final_text": "\n是否格式化并创建存档？"
+ },
+ {
+  "offset": 143184,
+  "final_text": "##DEVICE##\n未设置"
+ },
+ {
+  "offset": 143220,
+  "final_text": "##DEVICE##\n已损坏"
+ },
+ {
+  "offset": 143248,
+  "final_text": "载入中……"
+ },
+ {
+  "offset": 143264,
+  "final_text": "正在储存。\n请勿关闭主机电源。"
+ },
+ {
+  "offset": 143312,
+  "final_text": "##DEVICE##\n正在格式化"
+ },
+ {
+  "offset": 143344,
+  "final_text": "此编号处已有数据"
+ },
+ {
+  "offset": 143380,
+  "final_text": "此编号处没有数据"
+ },
+ {
+  "offset": 143420,
+  "final_text": "##DEVICE##中\n没有『战国无双２　猛将传』的数据"
+ },
+ {
+  "offset": 143476,
+  "final_text": "##DEVICE##\n未格式化"
+ },
+ {
+  "offset": 143520,
+  "final_text": "数据载入失败\n数据可能已损坏"
+ },
+ {
+  "offset": 143584,
+  "final_text": "数据储存失败\n保存文件已损坏\n的可能性很高"
+ },
+ {
+  "offset": 143660,
+  "final_text": "已取消载入。"
+ },
+ {
+  "offset": 143688,
+  "final_text": "已取消储存。"
+ },
+ {
+  "offset": 143716,
+  "final_text": "已取消格式化。"
+ },
+ {
+  "offset": 143752,
+  "final_text": "##DEVICE##的\n『战国无双２　猛将传』的数据已损坏\n无法储存"
+ },
+ {
+  "offset": 224200,
+  "final_text": "第二秘藏武器"
+ },
+ {
+  "offset": 224216,
+  "final_text": "第一秘藏武器"
+ },
+ {
+  "offset": 224232,
+  "final_text": "秒"
+ },
+ {
+  "offset": 224236,
+  "final_text": "获得合计　%4d两"
+ },
+ {
+  "offset": 224276,
+  "final_text": "缴纳金　　%4d两"
+ },
+ {
+  "offset": 224292,
+  "final_text": "俸禄　　　%4d两"
+ },
+ {
+  "offset": 224308,
+  "final_text": "等级上升！"
+ },
+ {
+  "offset": 224324,
+  "final_text": "赏金"
+ },
+ {
+  "offset": 224332,
+  "final_text": "得分"
+ },
+ {
+  "offset": 224340,
+  "final_text": "%6d两"
+ },
+ {
+  "offset": 224348,
+  "final_text": "　　无"
+ },
+ {
+  "offset": 224360,
+  "final_text": "D\n－－－－－－"
+ },
+ {
+  "offset": 224376,
+  "final_text": "C\n－－－－－－"
+ },
+ {
+  "offset": 224392,
+  "final_text": "B\n－－－－－－"
+ },
+ {
+  "offset": 224408,
+  "final_text": "A\n－－－－－－"
+ },
+ {
+  "offset": 224424,
+  "final_text": "S\n－－－－－－"
+ },
+ {
+  "offset": 224440,
+  "final_text": "%s之章"
+ }
+]

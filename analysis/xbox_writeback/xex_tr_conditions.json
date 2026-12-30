@@ -1,0 +1,182 @@
+[
+ {
+  "offset": 129808,
+  "final_text": "0无"
+ },
+ {
+  "offset": 129816,
+  "final_text": "2[03民兵]全灭，\\\n或者%s任何一处沦陷"
+ },
+ {
+  "offset": 129860,
+  "final_text": "1%s救援失败"
+ },
+ {
+  "offset": 129876,
+  "final_text": "0在限时内全灭[01敌军]武将失败"
+ },
+ {
+  "offset": 129908,
+  "final_text": "1在限时内击破%s失败"
+ },
+ {
+  "offset": 129932,
+  "final_text": "0在限时内歼灭[01敌军]失败"
+ },
+ {
+  "offset": 129960,
+  "final_text": "0[03我方]部队脱离失败"
+ },
+ {
+  "offset": 129984,
+  "final_text": "0任务失败"
+ },
+ {
+  "offset": 130008,
+  "final_text": "1[03我方]武将任何一人败退，\\\n或者[01敌军]武将任何一人抵达%s"
+ },
+ {
+  "offset": 130076,
+  "final_text": "3%s沦陷，\\\n或者%s抵达%s"
+ },
+ {
+  "offset": 130108,
+  "final_text": "2%s败退，%s沦陷，\\\n或者[03民兵]全灭"
+ },
+ {
+  "offset": 130156,
+  "final_text": "5%s、%s或者%s败退，\\\n或者%s抵达%s"
+ },
+ {
+  "offset": 130200,
+  "final_text": "4%s、%s或者%s败退，\\\n或者%s沦陷"
+ },
+ {
+  "offset": 130244,
+  "final_text": "4%s沦陷，%s败退，\\\n或者%s击破%s"
+ },
+ {
+  "offset": 130292,
+  "final_text": "4%s或者%s败退，\\\n或者%s击破%s"
+ },
+ {
+  "offset": 130340,
+  "final_text": "4%s或者%s败退，\\\n或者%s任何一处沦陷"
+ },
+ {
+  "offset": 130388,
+  "final_text": "0[03民兵]全灭"
+ },
+ {
+  "offset": 130404,
+  "final_text": "5%s、%s、%s以及\\\n%s全灭，或者%s败退"
+ },
+ {
+  "offset": 130456,
+  "final_text": "1[03自己]以外的[03我方]全武将败退，\\\n或者[01敌军]武将任何一人抵达%s"
+ },
+ {
+  "offset": 130532,
+  "final_text": "2%s任何一处沦陷"
+ },
+ {
+  "offset": 130552,
+  "final_text": "3%s或者%s败退，\\\n或者%s沦陷"
+ },
+ {
+  "offset": 130592,
+  "final_text": "2%s败退，\\\n或者%s沦陷"
+ },
+ {
+  "offset": 130624,
+  "final_text": "1%s的沦陷"
+ },
+ {
+  "offset": 130636,
+  "final_text": "4%s或者%s败退，\\\n或者%s抵达%s"
+ },
+ {
+  "offset": 130676,
+  "final_text": "3%s败退，\\\n或者%s抵达%s"
+ },
+ {
+  "offset": 130708,
+  "final_text": "2%s以及%s以外的\\\n[03我方]全武将败退"
+ },
+ {
+  "offset": 130748,
+  "final_text": "1%s以外的[03我方]全武将败退"
+ },
+ {
+  "offset": 130780,
+  "final_text": "0[03我方]武将任何一人败退"
+ },
+ {
+  "offset": 130808,
+  "final_text": "4%s、%s、\\\n%s或者%s败退"
+ },
+ {
+  "offset": 130836,
+  "final_text": "3%s、%s\\\n或者%s败退"
+ },
+ {
+  "offset": 130860,
+  "final_text": "2%s或者%s败退"
+ },
+ {
+  "offset": 130880,
+  "final_text": "1%s败退"
+ },
+ {
+  "offset": 130892,
+  "final_text": "0占位符"
+ },
+ {
+  "offset": 130900,
+  "final_text": "3将%s击破，\\\n以及%s抵达%s"
+ },
+ {
+  "offset": 130932,
+  "final_text": "1%s抵达[02撤退地点]"
+ },
+ {
+  "offset": 130956,
+  "final_text": "1[03我方]武将抵达%s"
+ },
+ {
+  "offset": 130980,
+  "final_text": "6将%s、%s、%s、\\\n%s、%s以及%s击破"
+ },
+ {
+  "offset": 131016,
+  "final_text": "4将%s击破，或者\\\n%s以及%s抵达%s"
+ },
+ {
+  "offset": 131056,
+  "final_text": "3将%s击破，\\\n或者%s抵达%s"
+ },
+ {
+  "offset": 131088,
+  "final_text": "2%s抵达%s"
+ },
+ {
+  "offset": 131100,
+  "final_text": "0击破[01敌军]全武将"
+ },
+ {
+  "offset": 131120,
+  "final_text": "4将%s、%s、\\\n%s以及%s击破"
+ },
+ {
+  "offset": 131148,
+  "final_text": "3将%s、%s\\\n以及%s击破"
+ },
+ {
+  "offset": 131172,
+  "final_text": "2将%s以及%s击破"
+ },
+ {
+  "offset": 131192,
+  "final_text": "1将%s击破"
+ }
+]

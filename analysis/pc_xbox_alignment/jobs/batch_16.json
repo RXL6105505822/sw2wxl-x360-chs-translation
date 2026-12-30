@@ -1,0 +1,2002 @@
+[
+ {
+  "unit_id": "T04687",
+  "category": "scenario",
+  "source_text": "00[03岡吉正]、脱出に成功！"
+ },
+ {
+  "unit_id": "T04688",
+  "category": "scenario",
+  "source_text": "00[03土橋守重]を脱出地点へ誘導せよ！"
+ },
+ {
+  "unit_id": "T04689",
+  "category": "scenario",
+  "source_text": "00[03土橋守重]、脱出に成功！"
+ },
+ {
+  "unit_id": "T04690",
+  "category": "scenario",
+  "source_text": "32[01明智光秀]、[01並河易家]、[01織田軍]援軍として登場！"
+ },
+ {
+  "unit_id": "T04691",
+  "category": "scenario",
+  "source_text": "32[02中央砦]東門、開門！"
+ },
+ {
+  "unit_id": "T04692",
+  "category": "scenario",
+  "source_text": "32[02中央砦]西門、開門！"
+ },
+ {
+  "unit_id": "T04693",
+  "category": "scenario",
+  "source_text": "32[02中央砦]北門、開門！"
+ },
+ {
+  "unit_id": "T04694",
+  "category": "scenario",
+  "source_text": "32[02中央砦]南門、開門！"
+ },
+ {
+  "unit_id": "T04695",
+  "category": "scenario",
+  "source_text": "00[01織田]本陣、閉門！"
+ },
+ {
+  "unit_id": "T04696",
+  "category": "scenario",
+  "source_text": "00[01羽柴秀吉]、撤退！"
+ },
+ {
+  "unit_id": "T04697",
+  "category": "scenario",
+  "source_text": "00北関所、開門！"
+ },
+ {
+  "unit_id": "T04698",
+  "category": "scenario",
+  "source_text": "11[03%s]、退却地点に到達！"
+ },
+ {
+  "unit_id": "T04699",
+  "category": "scenario",
+  "source_text": "11[03%s]、撤退完了！"
+ },
+ {
+  "unit_id": "T04700",
+  "category": "scenario",
+  "source_text": "00[03雑賀孫六]を脱出地点へ誘導せよ！"
+ },
+ {
+  "unit_id": "T04701",
+  "category": "scenario",
+  "source_text": "00[03雑賀孫六]、脱出に成功！"
+ },
+ {
+  "unit_id": "T04702",
+  "category": "scenario",
+  "source_text": "00孫、行け！　わらわがここで敵を引きつける！"
+ },
+ {
+  "unit_id": "T04703",
+  "category": "scenario",
+  "source_text": "00俺のせいでこうなった！　俺のケツは俺だけで…！"
+ },
+ {
+  "unit_id": "T04704",
+  "category": "scenario",
+  "source_text": "00孫、ダチとはその者のため命も張れる相手のことぞ"
+ },
+ {
+  "unit_id": "T04705",
+  "category": "scenario",
+  "source_text": "00…だが、今の俺は！"
+ },
+ {
+  "unit_id": "T04706",
+  "category": "scenario",
+  "source_text": "00孫！　約束じゃ…生きて、生きてまた会おうぞ"
+ },
+ {
+  "unit_id": "T04707",
+  "category": "scenario",
+  "source_text": "00…今は…答えらんねえよ…"
+ },
+ {
+  "unit_id": "T04708",
+  "category": "scenario",
+  "source_text": "00孫のため、ここで敵をおびきよせるのじゃ！"
+ },
+ {
+  "unit_id": "T04709",
+  "category": "scenario",
+  "source_text": "00孫についてゆきたいが…それはならぬ！"
+ },
+ {
+  "unit_id": "T04710",
+  "category": "scenario",
+  "source_text": "00敵をおびき寄せるが、わらわの役目…約束じゃ！"
+ },
+ {
+  "unit_id": "T04711",
+  "category": "scenario",
+  "source_text": "00申し上げます　南東砦が何者かに制圧された模様！"
+ },
+ {
+  "unit_id": "T04712",
+  "category": "scenario",
+  "source_text": "00…潰せ"
+ },
+ {
+  "unit_id": "T04713",
+  "category": "scenario",
+  "source_text": "00はっ！　丹羽隊、筒井隊、南東砦へ進発します！"
+ },
+ {
+  "unit_id": "T04714",
+  "category": "scenario",
+  "source_text": "00孫がどんなになろうと、わらわと孫はダチじゃ…"
+ },
+ {
+  "unit_id": "T04715",
+  "category": "scenario",
+  "source_text": "00わらわは…孫のため、ここで命を張ろうぞ…！"
+ },
+ {
+  "unit_id": "T04716",
+  "category": "scenario",
+  "source_text": "00この織田って樹にゃ無数の奴らが肥やしンなってる"
+ },
+ {
+  "unit_id": "T04717",
+  "category": "scenario",
+  "source_text": "00そいつに泥塗らせてちゃ亡者どもへの仁義が廃らあ"
+ },
+ {
+  "unit_id": "T04718",
+  "category": "scenario",
+  "source_text": "00死んだ奴らに悪くておちおち地獄にも落ちらんねえ"
+ },
+ {
+  "unit_id": "T04719",
+  "category": "scenario",
+  "source_text": "00まだ信長の周囲は動かぬか…だがこやつらを倒さば"
+ },
+ {
+  "unit_id": "T04720",
+  "category": "scenario",
+  "source_text": "00…勝家、次はうぬらが行け"
+ },
+ {
+  "unit_id": "T04721",
+  "category": "scenario",
+  "source_text": "00やったぞ　信長本陣の敵が動いた"
+ },
+ {
+  "unit_id": "T04722",
+  "category": "scenario",
+  "source_text": "00あとは孫、うまくやるのじゃぞ…！"
+ },
+ {
+  "unit_id": "T04723",
+  "category": "scenario",
+  "source_text": "00信長、のど元ががら空きだぜ…！"
+ },
+ {
+  "unit_id": "T04724",
+  "category": "scenario",
+  "source_text": "00そうかな？"
+ },
+ {
+  "unit_id": "T04725",
+  "category": "scenario",
+  "source_text": "00俺は決して…諦め…な…"
+ },
+ {
+  "unit_id": "T04726",
+  "category": "scenario",
+  "source_text": "00クク…アハハ…アハハハ！"
+ },
+ {
+  "unit_id": "T04727",
+  "category": "scenario",
+  "source_text": "00囮が近づきすぎては我が目をごまかしようもない…"
+ },
+ {
+  "unit_id": "T04728",
+  "category": "scenario",
+  "source_text": "00そこにおるか…出てこい、雑賀、孫市？"
+ },
+ {
+  "unit_id": "T04729",
+  "category": "scenario",
+  "source_text": "00孫？　孫！？　どうしたのじゃ？　答えよ！　孫？"
+ },
+ {
+  "unit_id": "T04730",
+  "category": "scenario",
+  "source_text": "00砦に火をかけよ…小娘が興を削いだ、その罰だ"
+ },
+ {
+  "unit_id": "T04731",
+  "category": "scenario",
+  "source_text": "00全軍、進軍を開始せよ"
+ },
+ {
+  "unit_id": "T04732",
+  "category": "scenario",
+  "source_text": "00わらわは孫と約束した…生きてまた会おうと…"
+ },
+ {
+  "unit_id": "T04733",
+  "category": "scenario",
+  "source_text": "00わらわが約束を守らば…絶対孫も約束を守る…"
+ },
+ {
+  "unit_id": "T04734",
+  "category": "scenario",
+  "source_text": "00わらわは諦めぬ…わらわは孫の仲間を守る！"
+ },
+ {
+  "unit_id": "T04735",
+  "category": "scenario",
+  "source_text": "00皆、生きることを諦めるな！"
+ },
+ {
+  "unit_id": "T04736",
+  "category": "scenario",
+  "source_text": "00それが孫の…雑賀の生き方であろう！"
+ },
+ {
+  "unit_id": "T04737",
+  "category": "scenario",
+  "source_text": "00俺、まだ死にたく…ねえ…！"
+ },
+ {
+  "unit_id": "T04738",
+  "category": "scenario",
+  "source_text": "00そうだ…んなところで死ねるかあ！"
+ },
+ {
+  "unit_id": "T04739",
+  "category": "scenario",
+  "source_text": "00…本意ではない…だが、これもあのお方の命"
+ },
+ {
+  "unit_id": "T04740",
+  "category": "scenario",
+  "source_text": "00そして、これで戦なき地平が見られるならば…！"
+ },
+ {
+  "unit_id": "T04741",
+  "category": "scenario",
+  "source_text": "00信長様！　蘭が参ります！"
+ },
+ {
+  "unit_id": "T04742",
+  "category": "scenario",
+  "source_text": "00中央砦に敵が…！　早くせねば、孫の仲間が…！"
+ },
+ {
+  "unit_id": "T04743",
+  "category": "scenario",
+  "source_text": "00可哀想だがよ、仁義は通さなきゃなんねえんだ！"
+ },
+ {
+  "unit_id": "T04744",
+  "category": "scenario",
+  "source_text": "00よく聞きなさい　孫市らしき亡骸が見つかりました"
+ },
+ {
+  "unit_id": "T04745",
+  "category": "scenario",
+  "source_text": "00…嘘じゃ！　それは孫ではない！"
+ },
+ {
+  "unit_id": "T04746",
+  "category": "scenario",
+  "source_text": "00そのそばには彼の持ち物もありました…諦めなさい"
+ },
+ {
+  "unit_id": "T04747",
+  "category": "scenario",
+  "source_text": "00嫌じゃ…孫は決して諦めなんだ…わらわも諦めぬ！"
+ },
+ {
+  "unit_id": "T04748",
+  "category": "scenario",
+  "source_text": "00よき目です…大事な者のため、命を懸けておられる"
+ },
+ {
+  "unit_id": "T04749",
+  "category": "scenario",
+  "source_text": "00…教えよ、孫は死んだのか？"
+ },
+ {
+  "unit_id": "T04750",
+  "category": "scenario",
+  "source_text": "00違う！　孫はいつも答えをくれた！"
+ },
+ {
+  "unit_id": "T04751",
+  "category": "scenario",
+  "source_text": "00依存よな…孫市を失わばうぬは生を失うか？"
+ },
+ {
+  "unit_id": "T04752",
+  "category": "scenario",
+  "source_text": "00違う！　孫は…違うのだ！"
+ },
+ {
+  "unit_id": "T04753",
+  "category": "scenario",
+  "source_text": "00証明して見せよ"
+ },
+ {
+  "unit_id": "T04754",
+  "category": "scenario",
+  "source_text": "00大坂から、秀吉にはこうなると見えていたのじゃな"
+ },
+ {
+  "unit_id": "T04755",
+  "category": "scenario",
+  "source_text": "00ああ、だから止めようとした　だが…"
+ },
+ {
+  "unit_id": "T04756",
+  "category": "scenario",
+  "source_text": "00もう無理じゃというのか…だからダチを討つのか！"
+ },
+ {
+  "unit_id": "T04757",
+  "category": "scenario",
+  "source_text": "00ダチに無理なんてない　ダチはいつまでもダチじゃ"
+ },
+ {
+  "unit_id": "T04758",
+  "category": "scenario",
+  "source_text": "00ああ…そうだな"
+ },
+ {
+  "unit_id": "T04759",
+  "category": "scenario",
+  "source_text": "00一緒におった男は死んだろうて…諦めて投降されよ"
+ },
+ {
+  "unit_id": "T04760",
+  "category": "scenario",
+  "source_text": "00孫…すまぬ…！"
+ },
+ {
+  "unit_id": "T04761",
+  "category": "scenario",
+  "source_text": "00孫　魔王は退けた…もう大丈夫じゃ…出て参れ"
+ },
+ {
+  "unit_id": "T04762",
+  "category": "scenario",
+  "source_text": "00孫…どこに隠れておる？　答えよ、孫…"
+ },
+ {
+  "unit_id": "T04763",
+  "category": "scenario",
+  "source_text": "00孫の仲間は全員救えた…"
+ },
+ {
+  "unit_id": "T04764",
+  "category": "scenario",
+  "source_text": "00あとは…魔王を倒さば、孫はきっと約束を守って…"
+ },
+ {
+  "unit_id": "T04765",
+  "category": "scenario",
+  "source_text": "00[03織田信長]を、京より退却させよ！"
+ },
+ {
+  "unit_id": "T04766",
+  "category": "scenario",
+  "source_text": "00[01お市]と[01濃姫]を撃破せよ！"
+ },
+ {
+  "unit_id": "T04767",
+  "category": "scenario",
+  "source_text": "00[01お市]と[01濃姫]の撃破に成功！"
+ },
+ {
+  "unit_id": "T04768",
+  "category": "scenario",
+  "source_text": "00[04伏兵]部隊を掃討せよ！"
+ },
+ {
+  "unit_id": "T04769",
+  "category": "scenario",
+  "source_text": "00[04伏兵]部隊の掃討に成功！"
+ },
+ {
+  "unit_id": "T04770",
+  "category": "scenario",
+  "source_text": "00[04牢人衆]を掃討せよ！"
+ },
+ {
+  "unit_id": "T04771",
+  "category": "scenario",
+  "source_text": "00[04牢人衆]の掃討に成功！"
+ },
+ {
+  "unit_id": "T04772",
+  "category": "scenario",
+  "source_text": "00[03真田幸村]、出現！"
+ },
+ {
+  "unit_id": "T04773",
+  "category": "scenario",
+  "source_text": "00[01本多忠勝]と[03真田幸村]が戦闘中！"
+ },
+ {
+  "unit_id": "T04774",
+  "category": "scenario",
+  "source_text": "00[01徳川軍]、[02退却地点]へ移動開始！"
+ },
+ {
+  "unit_id": "T04775",
+  "category": "scenario",
+  "source_text": "00[02退却地点]前に[01本多忠勝]が布陣！"
+ },
+ {
+  "unit_id": "T04776",
+  "category": "scenario",
+  "source_text": "00[04牢人衆]、進軍開始！"
+ },
+ {
+  "unit_id": "T04777",
+  "category": "scenario",
+  "source_text": "00[03真田幸村]を救援し、[04牢人衆]を殲滅せよ！"
+ },
+ {
+  "unit_id": "T04778",
+  "category": "scenario",
+  "source_text": "00[04佐々木小次郎]、戦意を失った模様！"
+ },
+ {
+  "unit_id": "T04779",
+  "category": "scenario",
+  "source_text": "00全詰所、退却！"
+ },
+ {
+  "unit_id": "T04780",
+  "category": "scenario",
+  "source_text": "00[04牢人衆]を掃討し、[04佐々木小次郎]の戦意を削げ！"
+ },
+ {
+  "unit_id": "T04781",
+  "category": "scenario",
+  "source_text": "00[02脱出地点]を目指せ！"
+ },
+ {
+  "unit_id": "T04782",
+  "category": "scenario",
+  "source_text": "00[01敵]軍、[03ガラシャ]捕縛のため進軍開始！"
+ },
+ {
+  "unit_id": "T04783",
+  "category": "scenario",
+  "source_text": "22[02大坂屋敷]一円、炎上！"
+ },
+ {
+  "unit_id": "T04784",
+  "category": "scenario",
+  "source_text": "22がれきにより道が通れなくなった模様！"
+ },
+ {
+  "unit_id": "T04785",
+  "category": "scenario",
+  "source_text": "32[01敵]軍、総攻撃開始！"
+ },
+ {
+  "unit_id": "T04786",
+  "category": "scenario",
+  "source_text": "32[01西軍]鉄砲部隊、出現！"
+ },
+ {
+  "unit_id": "T04787",
+  "category": "scenario",
+  "source_text": "00[01敵]部隊を撃破し、[03雑賀孫市]を救出せよ！"
+ },
+ {
+  "unit_id": "T04788",
+  "category": "scenario",
+  "source_text": "00[01敵]部隊を撃破し、[03小笠原少斎]を救出せよ！"
+ },
+ {
+  "unit_id": "T04789",
+  "category": "scenario",
+  "source_text": "00[01敵]部隊を撃破し、[03河喜多石見]を救出せよ！"
+ },
+ {
+  "unit_id": "T04790",
+  "category": "scenario",
+  "source_text": "00[01敵]部隊を撃破し、[03松井康之]を救出せよ！"
+ },
+ {
+  "unit_id": "T04791",
+  "category": "scenario",
+  "source_text": "00[01島津義弘]を撃破し、退路を切り開け！"
+ },
+ {
+  "unit_id": "T04792",
+  "category": "scenario",
+  "source_text": "00[01長宗我部元親]、[01長宗我部盛親]を撃破せよ！"
+ },
+ {
+  "unit_id": "T04793",
+  "category": "scenario",
+  "source_text": "00[03雑賀孫市]を救出せよ！"
+ },
+ {
+  "unit_id": "T04794",
+  "category": "scenario",
+  "source_text": "00[03雑賀孫市]の救出に成功！"
+ },
+ {
+  "unit_id": "T04795",
+  "category": "scenario",
+  "source_text": "00[03雑賀孫市]の救出を断念！"
+ },
+ {
+  "unit_id": "T04796",
+  "category": "scenario",
+  "source_text": "00[03小笠原少斎]を救出せよ！"
+ },
+ {
+  "unit_id": "T04797",
+  "category": "scenario",
+  "source_text": "00[03小笠原少斎]の救出に成功！"
+ },
+ {
+  "unit_id": "T04798",
+  "category": "scenario",
+  "source_text": "00[03小笠原少斎]の救出を断念！"
+ },
+ {
+  "unit_id": "T04799",
+  "category": "scenario",
+  "source_text": "00[03河喜多石見]を救出せよ！"
+ },
+ {
+  "unit_id": "T04800",
+  "category": "scenario",
+  "source_text": "00[03河喜多石見]の救出に成功！"
+ },
+ {
+  "unit_id": "T04801",
+  "category": "scenario",
+  "source_text": "00[03河喜多石見]の救出を断念！"
+ },
+ {
+  "unit_id": "T04802",
+  "category": "scenario",
+  "source_text": "00[03松井康之]を救出せよ！"
+ },
+ {
+  "unit_id": "T04803",
+  "category": "scenario",
+  "source_text": "00[03松井康之]の救出に成功！"
+ },
+ {
+  "unit_id": "T04804",
+  "category": "scenario",
+  "source_text": "00[03松井康之]の救出を断念！"
+ },
+ {
+  "unit_id": "T04805",
+  "category": "scenario",
+  "source_text": "00[03雑賀孫市]、隠密行動開始！"
+ },
+ {
+  "unit_id": "T04806",
+  "category": "scenario",
+  "source_text": "11[02大坂屋敷]一円の火災、鎮火！"
+ },
+ {
+  "unit_id": "T04807",
+  "category": "scenario",
+  "source_text": "00[03雑賀孫市]、再び隠密行動開始！"
+ },
+ {
+  "unit_id": "T04808",
+  "category": "scenario",
+  "source_text": "11[03小笠原少斎]、[01敵]の進路を封鎖！"
+ },
+ {
+  "unit_id": "T04809",
+  "category": "scenario",
+  "source_text": "00[03河喜多石見]、工作を開始！"
+ },
+ {
+  "unit_id": "T04810",
+  "category": "scenario",
+  "source_text": "11[03河喜多石見]の工作により、がれきが移動した模様！"
+ },
+ {
+  "unit_id": "T04811",
+  "category": "scenario",
+  "source_text": "00[03松井康之]、策謀のため移動開始！"
+ },
+ {
+  "unit_id": "T04812",
+  "category": "scenario",
+  "source_text": "11[01小早川秀秋]、撤退！"
+ },
+ {
+  "unit_id": "T04813",
+  "category": "scenario",
+  "source_text": "32[01西軍]伏兵、出現！"
+ },
+ {
+  "unit_id": "T04814",
+  "category": "scenario",
+  "source_text": "22[03小笠原少斎]、討死！"
+ },
+ {
+  "unit_id": "T04815",
+  "category": "scenario",
+  "source_text": "22[03河喜多石見]、討死！"
+ },
+ {
+  "unit_id": "T04816",
+  "category": "scenario",
+  "source_text": "22[03松井康之]、討死！"
+ },
+ {
+  "unit_id": "T04817",
+  "category": "scenario",
+  "source_text": "00[01島津義弘]を撃破せよ！"
+ },
+ {
+  "unit_id": "T04818",
+  "category": "scenario",
+  "source_text": "00[01長宗我部軍]を撃破せよ！"
+ },
+ {
+  "unit_id": "T04819",
+  "category": "scenario",
+  "source_text": "00[01長宗我部軍]の撃破に成功！"
+ },
+ {
+  "unit_id": "T04820",
+  "category": "scenario",
+  "source_text": "32[01敵]の伏兵部隊、出現！"
+ },
+ {
+  "unit_id": "T04821",
+  "category": "scenario",
+  "source_text": "11[03雑賀孫市]、ダチの危機に出現！"
+ },
+ {
+  "unit_id": "T04822",
+  "category": "scenario",
+  "source_text": "00寺院の西門、開門！"
+ },
+ {
+  "unit_id": "T04823",
+  "category": "scenario",
+  "source_text": "00寺院の東門、開門！"
+ },
+ {
+  "unit_id": "T04824",
+  "category": "scenario",
+  "source_text": "00逃げてる途中で、門で分断されちまうとはね…"
+ },
+ {
+  "unit_id": "T04825",
+  "category": "scenario",
+  "source_text": "00ダチを待たせ過ぎた罰かな？　ま、好都合だ"
+ },
+ {
+  "unit_id": "T04826",
+  "category": "scenario",
+  "source_text": "00ここで俺は敵を防ぐ…お前だけでも逃げるんだ！"
+ },
+ {
+  "unit_id": "T04827",
+  "category": "scenario",
+  "source_text": "00様子を見にきたら、案の定、騒ぎになってますかい"
+ },
+ {
+  "unit_id": "T04828",
+  "category": "scenario",
+  "source_text": "00やれやれ、殿のため、この失策、挽回しとくかね"
+ },
+ {
+  "unit_id": "T04829",
+  "category": "scenario",
+  "source_text": "00以後の指揮は左近が執る！　逃走経路を抑えるんだ"
+ },
+ {
+  "unit_id": "T04830",
+  "category": "scenario",
+  "source_text": "00俺はいい！　…長い間ダチを待たせた罰だ　行け！"
+ },
+ {
+  "unit_id": "T04831",
+  "category": "scenario",
+  "source_text": "00…孫には言っておかねばならぬことがあるようじゃ"
+ },
+ {
+  "unit_id": "T04832",
+  "category": "scenario",
+  "source_text": "00さて、炎で退路を塞ぎますか"
+ },
+ {
+  "unit_id": "T04833",
+  "category": "scenario",
+  "source_text": "00これで、敵の逃げ道が限られるってわけだ"
+ },
+ {
+  "unit_id": "T04834",
+  "category": "scenario",
+  "source_text": "00敵の狙いはわらわ…突出すれば一斉に押し寄せよう"
+ },
+ {
+  "unit_id": "T04835",
+  "category": "scenario",
+  "source_text": "00ここは孫たちと手を合わせつつ逃げたほうがよいな"
+ },
+ {
+  "unit_id": "T04836",
+  "category": "scenario",
+  "source_text": "00そうやすやすと抜かせませんて…全軍で包囲せよ！"
+ },
+ {
+  "unit_id": "T04837",
+  "category": "scenario",
+  "source_text": "00案外てこずるね…第一陣は包囲を狭めてくれ"
+ },
+ {
+  "unit_id": "T04838",
+  "category": "scenario",
+  "source_text": "00ま、そっち行きますわな…東側の部隊、移動だ"
+ },
+ {
+  "unit_id": "T04839",
+  "category": "scenario",
+  "source_text": "00そこは狙い撃ちだ　鉄砲隊を伏せてたんでね"
+ },
+ {
+  "unit_id": "T04840",
+  "category": "scenario",
+  "source_text": "00何で逃げねえんだ！　俺のことはいいっつったろ？"
+ },
+ {
+  "unit_id": "T04841",
+  "category": "scenario",
+  "source_text": "00孫にどうしても一言、言っておきたくてな…"
+ },
+ {
+  "unit_id": "T04842",
+  "category": "scenario",
+  "source_text": "00孫、申すぞ…"
+ },
+ {
+  "unit_id": "T04843",
+  "category": "scenario",
+  "source_text": "00ダチのために命を張る、それがわらわの約束じゃ！"
+ },
+ {
+  "unit_id": "T04844",
+  "category": "scenario",
+  "source_text": "00あと、待たせすぎの罰などあるか！　たわけ者！"
+ },
+ {
+  "unit_id": "T04845",
+  "category": "scenario",
+  "source_text": "00孫にも事情があろうゆえ、遅くなるじゃろうが…"
+ },
+ {
+  "unit_id": "T04846",
+  "category": "scenario",
+  "source_text": "00絶対約束を守って、また会えると信じておったわ！"
+ },
+ {
+  "unit_id": "T04847",
+  "category": "scenario",
+  "source_text": "00おいおい、二言になってるぜ？"
+ },
+ {
+  "unit_id": "T04848",
+  "category": "scenario",
+  "source_text": "00うるさい！　さっさと逃げるのじゃ！"
+ },
+ {
+  "unit_id": "T04849",
+  "category": "scenario",
+  "source_text": "00約束か…俺のダチはどいつもソレばっかだな…"
+ },
+ {
+  "unit_id": "T04850",
+  "category": "scenario",
+  "source_text": "00だが、その約束で俺は今も生きてる　果報モンだ"
+ },
+ {
+  "unit_id": "T04851",
+  "category": "scenario",
+  "source_text": "00その俺が約束守らなきゃ…嘘だぜ！"
+ },
+ {
+  "unit_id": "T04852",
+  "category": "scenario",
+  "source_text": "00奥方様、実は我ら、殿より、かような場合には…"
+ },
+ {
+  "unit_id": "T04853",
+  "category": "scenario",
+  "source_text": "00奥方様の命、お縮めせよと言いつかっております"
+ },
+ {
+  "unit_id": "T04854",
+  "category": "scenario",
+  "source_text": "00そんな我らなど捨てて、なにとぞお逃げくだされ！"
+ },
+ {
+  "unit_id": "T04855",
+  "category": "scenario",
+  "source_text": "00たわけ者！　わらわは先刻承知じゃ！"
+ },
+ {
+  "unit_id": "T04856",
+  "category": "scenario",
+  "source_text": "00我が夫が、わらわを殺すように命じておることも…"
+ },
+ {
+  "unit_id": "T04857",
+  "category": "scenario",
+  "source_text": "00そのあと、そちたちに自害を命じておることもな"
+ },
+ {
+  "unit_id": "T04858",
+  "category": "scenario",
+  "source_text": "00じゃが、諦めるな！　わらわが、道を、開く…！"
+ },
+ {
+  "unit_id": "T04859",
+  "category": "scenario",
+  "source_text": "00諦めるな、か…"
+ },
+ {
+  "unit_id": "T04860",
+  "category": "scenario",
+  "source_text": "00ダチの顔を見るまで忘れておった…大事なことをな"
+ },
+ {
+  "unit_id": "T04861",
+  "category": "scenario",
+  "source_text": "00ずいぶん成長したんだな…大人になった"
+ },
+ {
+  "unit_id": "T04862",
+  "category": "scenario",
+  "source_text": "00それじゃ、俺も少しはいいとこ見せないとな"
+ },
+ {
+  "unit_id": "T04863",
+  "category": "scenario",
+  "source_text": "00孫！　どこに行っておったのじゃ？"
+ },
+ {
+  "unit_id": "T04864",
+  "category": "scenario",
+  "source_text": "00たき火には早いと思ったんでね…ま、黙って見てな"
+ },
+ {
+  "unit_id": "T04865",
+  "category": "scenario",
+  "source_text": "00頃合いだな…俺は仕上げにもうひと仕事してくるぜ"
+ },
+ {
+  "unit_id": "T04866",
+  "category": "scenario",
+  "source_text": "00これが…孫の言っておった仕上げ…か"
+ },
+ {
+  "unit_id": "T04867",
+  "category": "scenario",
+  "source_text": "00ありがとう…孫"
+ },
+ {
+  "unit_id": "T04868",
+  "category": "scenario",
+  "source_text": "00奥方様…我らごときの者まで救ってくださるとは…"
+ },
+ {
+  "unit_id": "T04869",
+  "category": "scenario",
+  "source_text": "00この進入路、少斎めが抑えます…早くお逃げを！"
+ },
+ {
+  "unit_id": "T04870",
+  "category": "scenario",
+  "source_text": "00某までお救いくださるとは…石見、感じ入りました"
+ },
+ {
+  "unit_id": "T04871",
+  "category": "scenario",
+  "source_text": "00奥方様のため、石見も一肌脱ぎまする！"
+ },
+ {
+  "unit_id": "T04872",
+  "category": "scenario",
+  "source_text": "00奥方様…ありがとうござりまする…！"
+ },
+ {
+  "unit_id": "T04873",
+  "category": "scenario",
+  "source_text": "00某も奥方様のため、一働きさせてくだされ！"
+ },
+ {
+  "unit_id": "T04874",
+  "category": "scenario",
+  "source_text": "00小早川殿、包囲軍は次々と壊滅しておるぞ"
+ },
+ {
+  "unit_id": "T04875",
+  "category": "scenario",
+  "source_text": "00敵はそんなにも強いのか…！　ひ、退くのだ！"
+ },
+ {
+  "unit_id": "T04876",
+  "category": "scenario",
+  "source_text": "00奥方様、お逃げくだされ！　なにとぞご無事で！"
+ },
+ {
+  "unit_id": "T04877",
+  "category": "scenario",
+  "source_text": "00そこを通るのは、お見通しだ"
+ },
+ {
+  "unit_id": "T04878",
+  "category": "scenario",
+  "source_text": "00よし、敵の手勢は減った　一気に決めようか"
+ },
+ {
+  "unit_id": "T04879",
+  "category": "scenario",
+  "source_text": "00鬼島津が他人の奥方を捕らえて人質にしようとはな"
+ },
+ {
+  "unit_id": "T04880",
+  "category": "scenario",
+  "source_text": "00気持ちは分かるが、ぼやかないでくれ"
+ },
+ {
+  "unit_id": "T04881",
+  "category": "scenario",
+  "source_text": "00政治は百鬼夜行だ、世知長けた将ならば…"
+ },
+ {
+  "unit_id": "T04882",
+  "category": "scenario",
+  "source_text": "00わざと妻を死なせ、三成への反感をあおるかもな"
+ },
+ {
+  "unit_id": "T04883",
+  "category": "scenario",
+  "source_text": "00そこまでする奴はいない…と思いたいんだがねえ？"
+ },
+ {
+  "unit_id": "T04884",
+  "category": "scenario",
+  "source_text": "00お嬢、逃げて何とする、そこに道はあるまい"
+ },
+ {
+  "unit_id": "T04885",
+  "category": "scenario",
+  "source_text": "00知っておる"
+ },
+ {
+  "unit_id": "T04886",
+  "category": "scenario",
+  "source_text": "00ただわらわは、それを言い訳に歩みを止めぬよ"
+ },
+ {
+  "unit_id": "T04887",
+  "category": "scenario",
+  "source_text": "00あの乱入者に会ってそれを思い出したか"
+ },
+ {
+  "unit_id": "T04888",
+  "category": "scenario",
+  "source_text": "00行け、お嬢…たとえ先にあるものが敗北であろうと"
+ },
+ {
+  "unit_id": "T04889",
+  "category": "scenario",
+  "source_text": "00お主の歩みには価値があるのだから"
+ },
+ {
+  "unit_id": "T04890",
+  "category": "scenario",
+  "source_text": "00時代の流れに従っていれば楽に生きられたものを"
+ },
+ {
+  "unit_id": "T04891",
+  "category": "scenario",
+  "source_text": "00わらわは時代に流される特権はすでに放棄した！"
+ },
+ {
+  "unit_id": "T04892",
+  "category": "scenario",
+  "source_text": "00父・光秀に倣い、生がため、時代に叛逆しておる！"
+ },
+ {
+  "unit_id": "T04893",
+  "category": "scenario",
+  "source_text": "00それだぜ　"
+ },
+ {
+  "unit_id": "T04894",
+  "category": "scenario",
+  "source_text": "00おやおや、ここまで突破されるとはね"
+ },
+ {
+  "unit_id": "T04895",
+  "category": "scenario",
+  "source_text": "00ま、歓迎の準備は整ってるんで…観念してください"
+ },
+ {
+  "unit_id": "T04896",
+  "category": "scenario",
+  "source_text": "00おおーっと、そうはさせねえぜ！"
+ },
+ {
+  "unit_id": "T04897",
+  "category": "scenario",
+  "source_text": "00何とか逃げおおせたようじゃな"
+ },
+ {
+  "unit_id": "T04898",
+  "category": "scenario",
+  "source_text": "[00[03徳川家康]を護衛せよ！"
+ },
+ {
+  "unit_id": "T04899",
+  "category": "scenario",
+  "source_text": "00[03徳川家康]の護衛に成功！"
+ },
+ {
+  "unit_id": "T04900",
+  "category": "scenario",
+  "source_text": "00[03徳川頼宣]を護衛せよ！"
+ },
+ {
+  "unit_id": "T04901",
+  "category": "scenario",
+  "source_text": "00[03徳川頼宣]の護衛に成功！"
+ },
+ {
+  "unit_id": "T04902",
+  "category": "scenario",
+  "source_text": "00[03徳川軍]の退路を確保せよ！"
+ },
+ {
+  "unit_id": "T04903",
+  "category": "scenario",
+  "source_text": "00[03徳川軍]の退路の確保に成功！"
+ },
+ {
+  "unit_id": "T04904",
+  "category": "scenario",
+  "source_text": "00[04敵牢人]から[01秀頼]の情報を入手せよ！"
+ },
+ {
+  "unit_id": "T04905",
+  "category": "scenario",
+  "source_text": "00[01豊臣秀頼]の情報の入手に成功！"
+ },
+ {
+  "unit_id": "T04906",
+  "category": "scenario",
+  "source_text": "00[01豊臣秀頼]の情報の入手に失敗！"
+ },
+ {
+  "unit_id": "T04907",
+  "category": "scenario",
+  "source_text": "00[01豊臣秀頼]を捜し出せ！"
+ },
+ {
+  "unit_id": "T04908",
+  "category": "scenario",
+  "source_text": "00[01豊臣秀頼]を捜し出すことに成功！"
+ },
+ {
+  "unit_id": "T04909",
+  "category": "scenario",
+  "source_text": "00[01加藤清正]の逃走を阻止せよ！"
+ },
+ {
+  "unit_id": "T04910",
+  "category": "scenario",
+  "source_text": "00[01加藤清正]の撃破に失敗！"
+ },
+ {
+  "unit_id": "T04911",
+  "category": "scenario",
+  "source_text": "00[04敵牢人]を[02２００人]撃破せよ！"
+ },
+ {
+  "unit_id": "T04912",
+  "category": "scenario",
+  "source_text": "00[02２００人]撃破に成功！"
+ },
+ {
+  "unit_id": "T04913",
+  "category": "scenario",
+  "source_text": "00[01豊臣秀頼]を捜し出すことに失敗！"
+ },
+ {
+  "unit_id": "T04914",
+  "category": "scenario",
+  "source_text": "00[03味方]総大将を護衛せよ！"
+ },
+ {
+  "unit_id": "T04915",
+  "category": "scenario",
+  "source_text": "00[01豊臣秀頼]と[01加藤清正]、二条城から脱出！"
+ },
+ {
+  "unit_id": "T04916",
+  "category": "scenario",
+  "source_text": "00[03徳川軍]、退却開始！"
+ },
+ {
+  "unit_id": "T04917",
+  "category": "scenario",
+  "source_text": "11[03徳川軍]援軍、出現！"
+ },
+ {
+  "unit_id": "T04918",
+  "category": "scenario",
+  "source_text": "32[01豊臣軍]援軍、出現！"
+ },
+ {
+  "unit_id": "T04919",
+  "category": "scenario",
+  "source_text": "00[03徳川家康]を退却地点まで護衛せよ！"
+ },
+ {
+  "unit_id": "T04920",
+  "category": "scenario",
+  "source_text": "11[03徳川家康]、退却地点に到達！"
+ },
+ {
+  "unit_id": "T04921",
+  "category": "scenario",
+  "source_text": "00[03徳川頼宣]を退却地点まで護衛せよ！"
+ },
+ {
+  "unit_id": "T04922",
+  "category": "scenario",
+  "source_text": "11[03徳川頼宣]、退却地点に到達！"
+ },
+ {
+  "unit_id": "T04923",
+  "category": "scenario",
+  "source_text": "00[01敵]を撃破して、[03徳川軍]の退路を確保せよ！"
+ },
+ {
+  "unit_id": "T04924",
+  "category": "scenario",
+  "source_text": "00[03徳川軍]、全軍撤退！"
+ },
+ {
+  "unit_id": "T04925",
+  "category": "scenario",
+  "source_text": "32[04敵牢人]増援、出現！"
+ },
+ {
+  "unit_id": "T04926",
+  "category": "scenario",
+  "source_text": "32[04敵牢人]援軍、出現！"
+ },
+ {
+  "unit_id": "T04927",
+  "category": "scenario",
+  "source_text": "00[04牢人]に紛れた間者を倒し、[01豊臣秀頼]の情報を入手せよ！"
+ },
+ {
+  "unit_id": "T04928",
+  "category": "scenario",
+  "source_text": "00[01豊臣秀頼]の逃亡には、[01加藤清正]が絡んでいる模様！"
+ },
+ {
+  "unit_id": "T04929",
+  "category": "scenario",
+  "source_text": "00[01豊臣秀頼]を逃亡させるため、時間稼ぎが行われる模様！"
+ },
+ {
+  "unit_id": "T04930",
+  "category": "scenario",
+  "source_text": "00[01豊臣秀頼]の逃亡方向に気をつける必要あり！"
+ },
+ {
+  "unit_id": "T04931",
+  "category": "scenario",
+  "source_text": "00何の手がかりも得られず！"
+ },
+ {
+  "unit_id": "T04932",
+  "category": "scenario",
+  "source_text": "32本能寺北の路地に、[01加藤清正]出現！"
+ },
+ {
+  "unit_id": "T04933",
+  "category": "scenario",
+  "source_text": "00[01加藤清正]、退却開始！"
+ },
+ {
+  "unit_id": "T04934",
+  "category": "scenario",
+  "source_text": "00[01豊臣秀頼]は[02東の路地]に潜んでいる模様！"
+ },
+ {
+  "unit_id": "T04935",
+  "category": "scenario",
+  "source_text": "00[02東の路地]を調べ、[01豊臣秀頼]を捜し出せ！"
+ },
+ {
+  "unit_id": "T04936",
+  "category": "scenario",
+  "source_text": "00[01豊臣秀頼]を発見！"
+ },
+ {
+  "unit_id": "T04937",
+  "category": "scenario",
+  "source_text": "00[01豊臣秀頼]は見当たらず、他の場所を探せ！"
+ },
+ {
+  "unit_id": "T04938",
+  "category": "scenario",
+  "source_text": "32[01豊臣秀頼]、出現！"
+ },
+ {
+  "unit_id": "T04939",
+  "category": "scenario",
+  "source_text": "00[01加藤清正]が退却する前に撃破せよ！"
+ },
+ {
+  "unit_id": "T04940",
+  "category": "scenario",
+  "source_text": "00[01加藤清正]、退却地点へ到達！"
+ },
+ {
+  "unit_id": "T04941",
+  "category": "scenario",
+  "source_text": "00[04敵牢人]を[02２００人]撃破し、[04敵]の士気をくじけ！"
+ },
+ {
+  "unit_id": "T04942",
+  "category": "scenario",
+  "source_text": "11[04敵牢人]士気、低下！"
+ },
+ {
+  "unit_id": "T04943",
+  "category": "scenario",
+  "source_text": "00[02２００人]撃破！"
+ },
+ {
+  "unit_id": "T04944",
+  "category": "scenario",
+  "source_text": "00[01豊臣秀頼]は影武者だった模様！"
+ },
+ {
+  "unit_id": "T04945",
+  "category": "scenario",
+  "source_text": "22[03味方総大将]敗走につき敗北！"
+ },
+ {
+  "unit_id": "T04946",
+  "category": "scenario",
+  "source_text": "32[04敵牢人]伏兵、出現！"
+ },
+ {
+  "unit_id": "T04947",
+  "category": "scenario",
+  "source_text": "00ごめんね、武蔵？　けどまだダメ…今はお仕事が先"
+ },
+ {
+  "unit_id": "T04948",
+  "category": "scenario",
+  "source_text": "00その後、君には最高の死をあげるよ　宣言通りにね"
+ },
+ {
+  "unit_id": "T04949",
+  "category": "scenario",
+  "source_text": "00父上、二条城を牢人衆が取り囲んでおります！"
+ },
+ {
+  "unit_id": "T04950",
+  "category": "scenario",
+  "source_text": "00笑止なり、狸！　秀頼様暗殺の謀、露見しておるわ"
+ },
+ {
+  "unit_id": "T04951",
+  "category": "scenario",
+  "source_text": "00むっ！　これは…閉じ込められたか！"
+ },
+ {
+  "unit_id": "T04952",
+  "category": "scenario",
+  "source_text": "00ささ、あとは兵たちに任せて、秀頼様はこちらへ…"
+ },
+ {
+  "unit_id": "T04953",
+  "category": "scenario",
+  "source_text": "00正信お爺さんの策を破るなんて豊臣にも人がいるね"
+ },
+ {
+  "unit_id": "T04954",
+  "category": "scenario",
+  "source_text": "00ま、いいや、人斬りついでに助けにいくかな"
+ },
+ {
+  "unit_id": "T04955",
+  "category": "scenario",
+  "source_text": "00よく煽動したかいあって、牢人どもは大混乱だね"
+ },
+ {
+  "unit_id": "T04956",
+  "category": "scenario",
+  "source_text": "00でも大混乱でも向かう相手は選ばないと…斬るよ？"
+ },
+ {
+  "unit_id": "T04957",
+  "category": "scenario",
+  "source_text": "00このままではまずい…半蔵、門を破るのじゃ！"
+ },
+ {
+  "unit_id": "T04958",
+  "category": "scenario",
+  "source_text": "00よし、急いで京を離れるぞ"
+ },
+ {
+  "unit_id": "T04959",
+  "category": "scenario",
+  "source_text": "00徳川の援軍だと！？　味方の援軍はまだか！"
+ },
+ {
+  "unit_id": "T04960",
+  "category": "scenario",
+  "source_text": "00徳川の援軍じゃと！？　洛外の正則を急がせい！"
+ },
+ {
+  "unit_id": "T04961",
+  "category": "scenario",
+  "source_text": "00清正、豊臣に仇なす古狸狩り、俺に任せろ！"
+ },
+ {
+  "unit_id": "T04962",
+  "category": "scenario",
+  "source_text": "00ああ、こんなんじゃ物足りないよ…"
+ },
+ {
+  "unit_id": "T04963",
+  "category": "scenario",
+  "source_text": "00武蔵、我慢ならないよ　早く君と斬り合いたい…"
+ },
+ {
+  "unit_id": "T04964",
+  "category": "scenario",
+  "source_text": "00敵に追いつかれたか！"
+ },
+ {
+  "unit_id": "T04965",
+  "category": "scenario",
+  "source_text": "00秀頼に殿暗殺の嫌疑をかけようとした我らの策…"
+ },
+ {
+  "unit_id": "T04966",
+  "category": "scenario",
+  "source_text": "00まさか裏をかかれて本当に狙われようとは…"
+ },
+ {
+  "unit_id": "T04967",
+  "category": "scenario",
+  "source_text": "00気にしないでいいよ…僕が全員斬れば済むことだし"
+ },
+ {
+  "unit_id": "T04968",
+  "category": "scenario",
+  "source_text": "00家康、退くの？　敵は僕がみんな斬ってあげるのに"
+ },
+ {
+  "unit_id": "T04969",
+  "category": "scenario",
+  "source_text": "00牢人に豊臣方の強者が潜んでおるやもしれぬでな"
+ },
+ {
+  "unit_id": "T04970",
+  "category": "scenario",
+  "source_text": "00強者以外の偉～い誰かがいても斬っといてあげるよ"
+ },
+ {
+  "unit_id": "T04971",
+  "category": "scenario",
+  "source_text": "00では、あとは任せたぞ"
+ },
+ {
+  "unit_id": "T04972",
+  "category": "scenario",
+  "source_text": "00二条城は徳川の城…豊臣は大きな仕掛けを施せない"
+ },
+ {
+  "unit_id": "T04973",
+  "category": "scenario",
+  "source_text": "00だが城外から短い抜け穴を掘るくらいは可能か"
+ },
+ {
+  "unit_id": "T04974",
+  "category": "scenario",
+  "source_text": "00北には徳川軍がいた…逃げるなら南の方角、か"
+ },
+ {
+  "unit_id": "T04975",
+  "category": "scenario",
+  "source_text": "00まあ牢人たちを斬ってれば、そのうち見つかるよね"
+ },
+ {
+  "unit_id": "T04976",
+  "category": "scenario",
+  "source_text": "00どのみち全部斬っちゃうんだから、関係ないけど"
+ },
+ {
+  "unit_id": "T04977",
+  "category": "scenario",
+  "source_text": "00秀頼様、なにとぞご無事…で…！"
+ },
+ {
+  "unit_id": "T04978",
+  "category": "scenario",
+  "source_text": "00秀頼様、ね…豊臣の間者が牢人に紛れてたんだ"
+ },
+ {
+  "unit_id": "T04979",
+  "category": "scenario",
+  "source_text": "00牢人を斬ってけば、秀頼の居場所が分かるかもね"
+ },
+ {
+  "unit_id": "T04980",
+  "category": "scenario",
+  "source_text": "00貴様…あの佐々木小次郎だな！？"
+ },
+ {
+  "unit_id": "T04981",
+  "category": "scenario",
+  "source_text": "00無念…だが、清正公ならきっと秀頼様を…"
+ },
+ {
+  "unit_id": "T04982",
+  "category": "scenario",
+  "source_text": "00佐々木小次郎！　ええい、もはやこれまで！"
+ },
+ {
+  "unit_id": "T04983",
+  "category": "scenario",
+  "source_text": "00気付いたときには…もう手遅れよ…"
+ },
+ {
+  "unit_id": "T04984",
+  "category": "scenario",
+  "source_text": "00徳川の犬・佐々木小次郎！　気付かれたか！"
+ },
+ {
+  "unit_id": "T04985",
+  "category": "scenario",
+  "source_text": "00徳川の犬め…せいぜいあらぬ方向を走り回るがいい"
+ },
+ {
+  "unit_id": "T04986",
+  "category": "scenario",
+  "source_text": "00なんでえ、弱そうな奴がうろつくんじゃねえ！"
+ },
+ {
+  "unit_id": "T04987",
+  "category": "scenario",
+  "source_text": "00ぐへえ、強すぎる…"
+ },
+ {
+  "unit_id": "T04988",
+  "category": "scenario",
+  "source_text": "00おう兄ちゃん、死にてえのか、ああん！"
+ },
+ {
+  "unit_id": "T04989",
+  "category": "scenario",
+  "source_text": "00俺は…死にたくねえ…！"
+ },
+ {
+  "unit_id": "T04990",
+  "category": "scenario",
+  "source_text": "00何だその面？　気に入らねえな！"
+ },
+ {
+  "unit_id": "T04991",
+  "category": "scenario",
+  "source_text": "00何だその強さ…気に入らねえな…"
+ },
+ {
+  "unit_id": "T04992",
+  "category": "scenario",
+  "source_text": "00僕の名を知ってる牢人…豊臣の間者だね"
+ },
+ {
+  "unit_id": "T04993",
+  "category": "scenario",
+  "source_text": "00今ぞ！　今のうちに京から逃げるのじゃ！"
+ },
+ {
+  "unit_id": "T04994",
+  "category": "scenario",
+  "source_text": "00清正ほどの忠義の士、主君を置いて逃げるかな？"
+ },
+ {
+  "unit_id": "T04995",
+  "category": "scenario",
+  "source_text": "00それはないね　清正…時間稼ぎ…方向の違い…"
+ },
+ {
+  "unit_id": "T04996",
+  "category": "scenario",
+  "source_text": "00囮だね…清正が西に逃げるなら、秀頼は反対の東だ"
+ },
+ {
+  "unit_id": "T04997",
+  "category": "scenario",
+  "source_text": "00主君を置いてひとりで逃げるなんて…"
+ },
+ {
+  "unit_id": "T04998",
+  "category": "scenario",
+  "source_text": "00秀頼のかわりに僕が斬ってあげるよ"
+ },
+ {
+  "unit_id": "T04999",
+  "category": "scenario",
+  "source_text": "00このままではまずい！　秀頼様をお守りせねば！"
+ },
+ {
+  "unit_id": "T05000",
+  "category": "scenario",
+  "source_text": "00真田幸村、義によって秀頼様に助太刀いたす！"
+ },
+ {
+  "unit_id": "T05001",
+  "category": "scenario",
+  "source_text": "00稀代の謀将・真田昌幸の子、幸村…"
+ },
+ {
+  "unit_id": "T05002",
+  "category": "scenario",
+  "source_text": "00なるほど、正信の裏をかいたのは君ってわけ"
+ },
+ {
+  "unit_id": "T05003",
+  "category": "scenario",
+  "source_text": "00散っていった友との義がために、私は生きている"
+ },
+ {
+  "unit_id": "T05004",
+  "category": "scenario",
+  "source_text": "00彼らの志をなし遂げるまで倒れるわけにはゆかぬ！"
+ },
+ {
+  "unit_id": "T05005",
+  "category": "scenario",
+  "source_text": "00他人のために生きてるなんて、可哀想だよね"
+ },
+ {
+  "unit_id": "T05006",
+  "category": "scenario",
+  "source_text": "00僕がきれいに斬って終わらせてあげるよ"
+ },
+ {
+  "unit_id": "T05007",
+  "category": "scenario",
+  "source_text": "00この清正…秀頼様のために死ぬるは本望よ！"
+ },
+ {
+  "unit_id": "T05008",
+  "category": "scenario",
+  "source_text": "00ここまで逃げられたが…策はうまくいったろうか…"
+ },
+ {
+  "unit_id": "T05009",
+  "category": "scenario",
+  "source_text": "00秀頼様、どうかご無事で！"
+ },
+ {
+  "unit_id": "T05010",
+  "category": "scenario",
+  "source_text": "00ふうん、清正は秀頼を逃がすための囮だったのか"
+ },
+ {
+  "unit_id": "T05011",
+  "category": "scenario",
+  "source_text": "00また可哀想な人が出たよ"
+ },
+ {
+  "unit_id": "T05012",
+  "category": "scenario",
+  "source_text": "00義だなんて自分を偽って…斬ってあげなきゃ"
+ },
+ {
+  "unit_id": "T05013",
+  "category": "scenario",
+  "source_text": "00こいつを倒して、豊臣の恩賞にありつこうぜ！"
+ },
+ {
+  "unit_id": "T05014",
+  "category": "scenario",
+  "source_text": "00こいつ、強ええ！　強すぎる！"
+ },
+ {
+  "unit_id": "T05015",
+  "category": "scenario",
+  "source_text": "00だからこそ、討ち取りゃ、名が上がるってもんさ"
+ },
+ {
+  "unit_id": "T05016",
+  "category": "scenario",
+  "source_text": "00この人数相手だぞ！？　なのに汗すらかいてねえ！"
+ },
+ {
+  "unit_id": "T05017",
+  "category": "scenario",
+  "source_text": "00化けモンだ！　この白塗り、化けモンだ！"
+ },
+ {
+  "unit_id": "T05018",
+  "category": "scenario",
+  "source_text": "00ダメだ！　強すぎる！　逃げろ！"
+ },
+ {
+  "unit_id": "T05019",
+  "category": "scenario",
+  "source_text": "00これで秀頼様は…無事に…"
+ },
+ {
+  "unit_id": "T05020",
+  "category": "scenario",
+  "source_text": "00それは無理だね、僕が斬っちゃうから"
+ },
+ {
+  "unit_id": "T05021",
+  "category": "scenario",
+  "source_text": "00秀頼名乗ってりゃあ、絶対てめえに行き着く…"
+ },
+ {
+  "unit_id": "T05022",
+  "category": "scenario",
+  "source_text": "00それに賭けたのが当たったな　大将はもう京を…"
+ },
+ {
+  "unit_id": "T05023",
+  "category": "scenario",
+  "source_text": "00嬉しいよ、武蔵　君も僕と斬り合いたかったんだ"
+ },
+ {
+  "unit_id": "T05024",
+  "category": "scenario",
+  "source_text": "00てめえ！　俺が言いてえのは…違えんだよ！"
+ },
+ {
+  "unit_id": "T05025",
+  "category": "scenario",
+  "source_text": "00同じだよ？　約束通り、君に最高の死を贈るだけさ"
+ },
+ {
+  "unit_id": "T05026",
+  "category": "scenario",
+  "source_text": "00[03濃姫]を救出せよ！"
+ },
+ {
+  "unit_id": "T05027",
+  "category": "scenario",
+  "source_text": "00[03濃姫]の救出に成功！"
+ },
+ {
+  "unit_id": "T05028",
+  "category": "scenario",
+  "source_text": "00[03濃姫]の救出に失敗！"
+ },
+ {
+  "unit_id": "T05029",
+  "category": "scenario",
+  "source_text": "00[03森蘭丸]を救出せよ！"
+ },
+ {
+  "unit_id": "T05030",
+  "category": "scenario",
+  "source_text": "00[03森蘭丸]の救出に成功！"
+ },
+ {
+  "unit_id": "T05031",
+  "category": "scenario",
+  "source_text": "00[03森蘭丸]の救出に失敗！"
+ },
+ {
+  "unit_id": "T05032",
+  "category": "scenario",
+  "source_text": "00[03織田信長]を救出せよ！"
+ },
+ {
+  "unit_id": "T05033",
+  "category": "scenario",
+  "source_text": "00[03織田信長]の救出に成功！"
+ },
+ {
+  "unit_id": "T05034",
+  "category": "scenario",
+  "source_text": "00路地裏の[02詰所]を制圧せよ！"
+ },
+ {
+  "unit_id": "T05035",
+  "category": "scenario",
+  "source_text": "00路地裏の[02詰所]の制圧に成功！"
+ },
+ {
+  "unit_id": "T05036",
+  "category": "scenario",
+  "source_text": "00[02１０分]以内に[02２００人]撃破せよ！"
+ },
+ {
+  "unit_id": "T05037",
+  "category": "scenario",
+  "source_text": "00時間切れ、[02２００人]撃破に失敗！"
+ },
+ {
+  "unit_id": "T05038",
+  "category": "scenario",
+  "source_text": "00[03織田信長]の退路を確保せよ！"
+ },
+ {
+  "unit_id": "T05039",
+  "category": "scenario",
+  "source_text": "00[03織田信長]の退路の確保に成功！"
+ },
+ {
+  "unit_id": "T05040",
+  "category": "scenario",
+  "source_text": "00[01敵]援軍を撃破せよ！"
+ },
+ {
+  "unit_id": "T05041",
+  "category": "scenario",
+  "source_text": "00[01敵]援軍の撃破に成功！"
+ },
+ {
+  "unit_id": "T05042",
+  "category": "scenario",
+  "source_text": "00[01松田政近]、[01阿閉貞征]、進軍開始！"
+ },
+ {
+  "unit_id": "T05043",
+  "category": "scenario",
+  "source_text": "00[01敵]第一陣、進軍開始！"
+ },
+ {
+  "unit_id": "T05044",
+  "category": "scenario",
+  "source_text": "00[01敵]第二陣、進軍開始！"
+ },
+ {
+  "unit_id": "T05045",
+  "category": "scenario",
+  "source_text": "00[01敵]援軍、進軍開始！"
+ },
+ {
+  "unit_id": "T05046",
+  "category": "scenario",
+  "source_text": "00[01筒井順慶]と[01伊勢貞興]を撃破し、[03濃姫]を救出せよ！"
+ },
+ {
+  "unit_id": "T05047",
+  "category": "scenario",
+  "source_text": "32[03濃姫]、討死！"
+ },
+ {
+  "unit_id": "T05048",
+  "category": "scenario",
+  "source_text": "00[01柴田勝定]と[01並河易家]を撃破し、[03森蘭丸]を救出せよ！"
+ },
+ {
+  "unit_id": "T05049",
+  "category": "scenario",
+  "source_text": "32[03森蘭丸]、討死！"
+ },
+ {
+  "unit_id": "T05050",
+  "category": "scenario",
+  "source_text": "00[01雑賀孫市]、[01岡吉正]、出現！"
+ },
+ {
+  "unit_id": "T05051",
+  "category": "scenario",
+  "source_text": "00本能寺を攻める[01敵]を撃破し、[03織田信長]を救出せよ！"
+ },
+ {
+  "unit_id": "T05052",
+  "category": "scenario",
+  "source_text": "11[03織田信長]、本能寺より脱出！"
+ },
+ {
+  "unit_id": "T05053",
+  "category": "scenario",
+  "source_text": "00[01明智軍]本隊、進軍開始！"
+ },
+ {
+  "unit_id": "T05054",
+  "category": "scenario",
+  "source_text": "00[01敵]援軍、出現！"
+ },
+ {
+  "unit_id": "T05055",
+  "category": "scenario",
+  "source_text": "00[03織田信長]、苦戦中！"
+ },
+ {
+  "unit_id": "T05056",
+  "category": "scenario",
+  "source_text": "00路地裏の[02詰所]を落とし、[01敵]の侵入を止めよ！"
+ },
+ {
+  "unit_id": "T05057",
+  "category": "scenario",
+  "source_text": "00[02２００人]撃破し、[01敵]の士気をくじけ！"
+ },
+ {
+  "unit_id": "T05058",
+  "category": "scenario",
+  "source_text": "00[01明智軍]、士気低下！"
+ },
+ {
+  "unit_id": "T05059",
+  "category": "scenario",
+  "source_text": "22総大将討死につき、敗北！"
+ },
+ {
+  "unit_id": "T05060",
+  "category": "scenario",
+  "source_text": "00[03織田軍]、士気上昇！"
+ },
+ {
+  "unit_id": "T05061",
+  "category": "scenario",
+  "source_text": "00残り時間、あと[02３分]！"
+ },
+ {
+  "unit_id": "T05062",
+  "category": "scenario",
+  "source_text": "00残り時間、あと[02１分]！"
+ },
+ {
+  "unit_id": "T05063",
+  "category": "scenario",
+  "source_text": "00[01敵]援軍を撃破し、[03織田信長]の退路を確保せよ！"
+ },
+ {
+  "unit_id": "T05064",
+  "category": "scenario",
+  "source_text": "00[01敵]援軍を全て撃破せよ！"
+ },
+ {
+  "unit_id": "T05065",
+  "category": "scenario",
+  "source_text": "00時代が…うねりをあげておる"
+ },
+ {
+  "unit_id": "T05066",
+  "category": "scenario",
+  "source_text": "00大殿と光秀…二人の器がせめぎ合い、炎となりて"
+ },
+ {
+  "unit_id": "T05067",
+  "category": "scenario",
+  "source_text": "00本能寺を…京を…天下を、焦がそうとしておる"
+ },
+ {
+  "unit_id": "T05068",
+  "category": "scenario",
+  "source_text": "00予期せぬ侵入者が現れたようですね…"
+ },
+ {
+  "unit_id": "T05069",
+  "category": "scenario",
+  "source_text": "00松田隊、阿閉隊、柴田殿を追い出しなさい"
+ },
+ {
+  "unit_id": "T05070",
+  "category": "scenario",
+  "source_text": "00これは信長様と私…どちらが世を築くかを決める場"
+ },
+ {
+  "unit_id": "T05071",
+  "category": "scenario",
+  "source_text": "00柴田殿…招かれざる客はお帰りいただこう"
+ },
+ {
+  "unit_id": "T05072",
+  "category": "scenario",
+  "source_text": "00かかる重要な場に招かれざる客が入るはずもないわ"
+ },
+ {
+  "unit_id": "T05073",
+  "category": "scenario",
+  "source_text": "00光秀…分からぬか、わしも時代に招かれたのよ"
+ },
+ {
+  "unit_id": "T05074",
+  "category": "scenario",
+  "source_text": "00わしが来たことで大殿の時代が続くことになるのか"
+ },
+ {
+  "unit_id": "T05075",
+  "category": "scenario",
+  "source_text": "00光秀が、己が望む世を時代に築くことになるのか"
+ },
+ {
+  "unit_id": "T05076",
+  "category": "scenario",
+  "source_text": "00大殿、光秀、見届けさせてもらおうぞ"
+ },
+ {
+  "unit_id": "T05077",
+  "category": "scenario",
+  "source_text": "00なんとしても大殿の下へ参らねば…"
+ },
+ {
+  "unit_id": "T05078",
+  "category": "scenario",
+  "source_text": "00大殿の下へ急がん…それが時代の求め…"
+ },
+ {
+  "unit_id": "T05079",
+  "category": "scenario",
+  "source_text": "00時代の天秤…傾いてきおったわ"
+ },
+ {
+  "unit_id": "T05080",
+  "category": "scenario",
+  "source_text": "00私の望みは…　ゆえに信長様に挑む！"
+ },
+ {
+  "unit_id": "T05081",
+  "category": "scenario",
+  "source_text": "00参れ、光秀　自身の手で時代を切り開いてみせい！"
+ },
+ {
+  "unit_id": "T05082",
+  "category": "scenario",
+  "source_text": "00助けなんて無用よ、あの人が果てるなら私も…"
+ },
+ {
+  "unit_id": "T05083",
+  "category": "scenario",
+  "source_text": "00無論、その儀は承知"
+ },
+ {
+  "unit_id": "T05084",
+  "category": "scenario",
+  "source_text": "00ただお方様に群がる虫どもを蹴散らしに参ったまで"
+ },
+ {
+  "unit_id": "T05085",
+  "category": "scenario",
+  "source_text": "00あの人への愛は…貫けたかしら…"
+ },
+ {
+  "unit_id": "T05086",
+  "category": "scenario",
+  "source_text": "00お方様、見事なご最期でござった"
+ }
+]

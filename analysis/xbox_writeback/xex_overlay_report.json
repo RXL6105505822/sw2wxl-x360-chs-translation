@@ -1,0 +1,1517 @@
+{
+  "total_translations": 4308,
+  "job_translations": 3285,
+  "main_names": 32,
+  "auto_stats": {
+    "army_horse": 60,
+    "weapons": 240,
+    "generic_names": 684,
+    "skipped_kana": 0
+  },
+  "kana_remaining_count": 0,
+  "kana_remaining_samples": [],
+  "v3_readings_slot_use": {
+    "entries_using_padding": 183,
+    "max_padding_bytes_used": 3,
+    "entries": [
+      {
+        "offset": 174284,
+        "original_kana": "マツカゼ",
+        "final_text": "Matsukaze",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 174304,
+        "original_kana": "シロクモ",
+        "final_text": "Shirokumo",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 174952,
+        "original_kana": "カミナホビノクシロ",
+        "final_text": "Kaminahobinokushiro",
+        "original_bytes": 18,
+        "slot_limit": 19,
+        "new_bytes": 19
+      },
+      {
+        "offset": 175532,
+        "original_kana": "クラミツハ",
+        "final_text": "Kuramitsuha",
+        "original_bytes": 10,
+        "slot_limit": 11,
+        "new_bytes": 11
+      },
+      {
+        "offset": 175608,
+        "original_kana": "テツゴテ",
+        "final_text": "Tetsugote",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 175668,
+        "original_kana": "トヨタマノトビコダチ",
+        "final_text": "Toyotamanotobikodachi",
+        "original_bytes": 20,
+        "slot_limit": 23,
+        "new_bytes": 21
+      },
+      {
+        "offset": 176052,
+        "original_kana": "タケミカヅチ",
+        "final_text": "Takemikazuchi",
+        "original_bytes": 12,
+        "slot_limit": 15,
+        "new_bytes": 13
+      },
+      {
+        "offset": 176156,
+        "original_kana": "マルタツチ",
+        "final_text": "Marutatschi",
+        "original_bytes": 10,
+        "slot_limit": 11,
+        "new_bytes": 11
+      },
+      {
+        "offset": 176484,
+        "original_kana": "シナツノシンセン",
+        "final_text": "Shinatsunoshinsen",
+        "original_bytes": 16,
+        "slot_limit": 19,
+        "new_bytes": 17
+      },
+      {
+        "offset": 176704,
+        "original_kana": "ツツヤリ",
+        "final_text": "Tsutsuyari",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 10
+      },
+      {
+        "offset": 177044,
+        "original_kana": "ミハシラノウツミコ",
+        "final_text": "Mihashiranoutsumiko",
+        "original_bytes": 18,
+        "slot_limit": 19,
+        "new_bytes": 19
+      },
+      {
+        "offset": 177272,
+        "original_kana": "ノダチ",
+        "final_text": "Nodachi",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 177424,
+        "original_kana": "マムシ",
+        "final_text": "Mamushi",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 178288,
+        "original_kana": "シチシレイトウ",
+        "final_text": "Shichishireitou",
+        "original_bytes": 14,
+        "slot_limit": 15,
+        "new_bytes": 15
+      },
+      {
+        "offset": 178316,
+        "original_kana": "シチツカトウ",
+        "final_text": "Shichitsukatou",
+        "original_bytes": 12,
+        "slot_limit": 15,
+        "new_bytes": 14
+      },
+      {
+        "offset": 178596,
+        "original_kana": "ヘシギリハセベ",
+        "final_text": "Heshigirihasebe",
+        "original_bytes": 14,
+        "slot_limit": 15,
+        "new_bytes": 15
+      },
+      {
+        "offset": 179088,
+        "original_kana": "ハチク",
+        "final_text": "Hachiku",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 179252,
+        "original_kana": "ドハツ",
+        "final_text": "Dohatsu",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 179996,
+        "original_kana": "タカハシ",
+        "final_text": "Takahashi",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 180016,
+        "original_kana": "ヨシテル",
+        "final_text": "Yoshiteru",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 180076,
+        "original_kana": "マツナガ",
+        "final_text": "Matsunaga",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 180180,
+        "original_kana": "モチヅキ",
+        "final_text": "Mochizuki",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 180636,
+        "original_kana": "ツルヒメ",
+        "final_text": "Tsuruhime",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 180656,
+        "original_kana": "チヨ",
+        "final_text": "Chiyo",
+        "original_bytes": 4,
+        "slot_limit": 7,
+        "new_bytes": 5
+      },
+      {
+        "offset": 180716,
+        "original_kana": "タツコ",
+        "final_text": "Tatsuko",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 180892,
+        "original_kana": "タネガシマ",
+        "final_text": "Tanegashima",
+        "original_bytes": 10,
+        "slot_limit": 11,
+        "new_bytes": 11
+      },
+      {
+        "offset": 180972,
+        "original_kana": "ツネ",
+        "final_text": "Tsune",
+        "original_bytes": 4,
+        "slot_limit": 7,
+        "new_bytes": 5
+      },
+      {
+        "offset": 181108,
+        "original_kana": "モモチ",
+        "final_text": "Momochi",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 181176,
+        "original_kana": "フジバヤシ",
+        "final_text": "Fujibayashi",
+        "original_bytes": 10,
+        "slot_limit": 11,
+        "new_bytes": 11
+      },
+      {
+        "offset": 181216,
+        "original_kana": "マツ",
+        "final_text": "Matsu",
+        "original_bytes": 4,
+        "slot_limit": 7,
+        "new_bytes": 5
+      },
+      {
+        "offset": 181324,
+        "original_kana": "ツナシゲ",
+        "final_text": "Tsunashige",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 10
+      },
+      {
+        "offset": 181412,
+        "original_kana": "ホシナ",
+        "final_text": "Hoshina",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 181428,
+        "original_kana": "シカノスケ",
+        "final_text": "Shikanosuke",
+        "original_bytes": 10,
+        "slot_limit": 11,
+        "new_bytes": 11
+      },
+      {
+        "offset": 181556,
+        "original_kana": "シノビ",
+        "final_text": "Shinobi",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 181788,
+        "original_kana": "ニダガシラ",
+        "final_text": "Nidagashira",
+        "original_bytes": 10,
+        "slot_limit": 11,
+        "new_bytes": 11
+      },
+      {
+        "offset": 181852,
+        "original_kana": "ツメショガシラ",
+        "final_text": "Tsumeshogashira",
+        "original_bytes": 14,
+        "slot_limit": 15,
+        "new_bytes": 15
+      },
+      {
+        "offset": 181920,
+        "original_kana": "カツトヨ",
+        "final_text": "Katsutoyo",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 182000,
+        "original_kana": "チカザネ",
+        "final_text": "Chikazane",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 182084,
+        "original_kana": "チカヤス",
+        "final_text": "Chikayasu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 182300,
+        "original_kana": "ノリツラ",
+        "final_text": "Noritsura",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 182340,
+        "original_kana": "マサトシ",
+        "final_text": "Masatoshi",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 182420,
+        "original_kana": "ヒデトシ",
+        "final_text": "Hidetoshi",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 182568,
+        "original_kana": "カツユキ",
+        "final_text": "Katsuyuki",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 182588,
+        "original_kana": "ツラタツ",
+        "final_text": "Tsuratatsu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 10
+      },
+      {
+        "offset": 182608,
+        "original_kana": "ヨシハル",
+        "final_text": "Yoshiharu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 182648,
+        "original_kana": "ヒタチノスケ",
+        "final_text": "Hitachinosuke",
+        "original_bytes": 12,
+        "slot_limit": 15,
+        "new_bytes": 13
+      },
+      {
+        "offset": 182672,
+        "original_kana": "シゲハル",
+        "final_text": "Shigeharu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 182692,
+        "original_kana": "カツテル",
+        "final_text": "Katsuteru",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 182792,
+        "original_kana": "ヨリツナ",
+        "final_text": "Yoritsuna",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 182812,
+        "original_kana": "ヨリツグ",
+        "final_text": "Yoritsugu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 182832,
+        "original_kana": "ヨリチカ",
+        "final_text": "Yorichika",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 182892,
+        "original_kana": "ヨシヤス",
+        "final_text": "Yoshiyasu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 182920,
+        "original_kana": "ヨシムネ",
+        "final_text": "Yoshimune",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 182940,
+        "original_kana": "ヨシミツ",
+        "final_text": "Yoshimitsu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 10
+      },
+      {
+        "offset": 182976,
+        "original_kana": "ヨシマサ",
+        "final_text": "Yoshimasa",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 182996,
+        "original_kana": "ヨシヒデ",
+        "final_text": "Yoshihide",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183016,
+        "original_kana": "ヨシヒサ",
+        "final_text": "Yoshihisa",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183052,
+        "original_kana": "ヨシノブ",
+        "final_text": "Yoshinobu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183072,
+        "original_kana": "ヨシナリ",
+        "final_text": "Yoshinari",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183092,
+        "original_kana": "ヨシナガ",
+        "final_text": "Yoshinaga",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183132,
+        "original_kana": "ヨシツグ",
+        "final_text": "Yoshitsugu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 10
+      },
+      {
+        "offset": 183152,
+        "original_kana": "ヨシタダ",
+        "final_text": "Yoshitada",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183172,
+        "original_kana": "ヨシタケ",
+        "final_text": "Yoshitake",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183192,
+        "original_kana": "ヨシタカ",
+        "final_text": "Yoshitaka",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183212,
+        "original_kana": "ヨシシゲ",
+        "final_text": "Yoshishige",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 10
+      },
+      {
+        "offset": 183232,
+        "original_kana": "ヨシキヨ",
+        "final_text": "Yoshikiyo",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183252,
+        "original_kana": "ヨシカツ",
+        "final_text": "Yoshikatsu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 10
+      },
+      {
+        "offset": 183272,
+        "original_kana": "ヨシカタ",
+        "final_text": "Yoshikata",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183292,
+        "original_kana": "ヨシカゲ",
+        "final_text": "Yoshikage",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183392,
+        "original_kana": "ユキシゲ",
+        "final_text": "Yukishige",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183544,
+        "original_kana": "ヤスツナ",
+        "final_text": "Yasutsuna",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183604,
+        "original_kana": "ヤスカツ",
+        "final_text": "Yasukatsu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183724,
+        "original_kana": "モリツナ",
+        "final_text": "Moritsuna",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183744,
+        "original_kana": "モリチカ",
+        "final_text": "Morichika",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183764,
+        "original_kana": "モリシゲ",
+        "final_text": "Morishige",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183800,
+        "original_kana": "モトヨシ",
+        "final_text": "Motoyoshi",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183820,
+        "original_kana": "モトツナ",
+        "final_text": "Mototsuna",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183860,
+        "original_kana": "ムラシゲ",
+        "final_text": "Murashige",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183920,
+        "original_kana": "ムネカツ",
+        "final_text": "Munekatsu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183976,
+        "original_kana": "ミツヤス",
+        "final_text": "Mitsuyasu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 183996,
+        "original_kana": "ミツハル",
+        "final_text": "Mitsuharu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 184016,
+        "original_kana": "ミツナガ",
+        "final_text": "Mitsunaga",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 184056,
+        "original_kana": "ミツシゲ",
+        "final_text": "Mitsushige",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 10
+      },
+      {
+        "offset": 184096,
+        "original_kana": "ミチヤス",
+        "final_text": "Michiyasu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 184364,
+        "original_kana": "マサツグ",
+        "final_text": "Masatsugu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 184384,
+        "original_kana": "マサチカ",
+        "final_text": "Masachika",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 184464,
+        "original_kana": "マサシゲ",
+        "final_text": "Masashige",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 184832,
+        "original_kana": "ヒデミツ",
+        "final_text": "Hidemitsu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 184932,
+        "original_kana": "ヒデツナ",
+        "final_text": "Hidetsuna",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 184952,
+        "original_kana": "ヒデツグ",
+        "final_text": "Hidetsugu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 185328,
+        "original_kana": "ノブミツ",
+        "final_text": "Nobumitsu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 185448,
+        "original_kana": "ノブツナ",
+        "final_text": "Nobutsuna",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 185468,
+        "original_kana": "ノブチカ",
+        "final_text": "Nobuchika",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 185516,
+        "original_kana": "ノブシゲ",
+        "final_text": "Nobushige",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 185596,
+        "original_kana": "ノブカツ",
+        "final_text": "Nobukatsu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 185676,
+        "original_kana": "ナガヨシ",
+        "final_text": "Nagayoshi",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 185804,
+        "original_kana": "ナガチカ",
+        "final_text": "Nagachika",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 185844,
+        "original_kana": "ナガシゲ",
+        "final_text": "Nagashige",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 186180,
+        "original_kana": "トモミチ",
+        "final_text": "Tomomichi",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 186244,
+        "original_kana": "トシミツ",
+        "final_text": "Toshimitsu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 10
+      },
+      {
+        "offset": 186264,
+        "original_kana": "トシヒサ",
+        "final_text": "Toshihisa",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 186284,
+        "original_kana": "トシナガ",
+        "final_text": "Toshinaga",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 186304,
+        "original_kana": "トシツネ",
+        "final_text": "Toshitsune",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 10
+      },
+      {
+        "offset": 186404,
+        "original_kana": "ツネナガ",
+        "final_text": "Tsunenaga",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 186444,
+        "original_kana": "ツナモト",
+        "final_text": "Tsunamoto",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 186464,
+        "original_kana": "ツナチカ",
+        "final_text": "Tsunachika",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 10
+      },
+      {
+        "offset": 186504,
+        "original_kana": "チカヨシ",
+        "final_text": "Chikayoshi",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 10
+      },
+      {
+        "offset": 186524,
+        "original_kana": "チカノリ",
+        "final_text": "Chikanori",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 186644,
+        "original_kana": "タダヨシ",
+        "final_text": "Tadayoshi",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 186820,
+        "original_kana": "タダトシ",
+        "final_text": "Tadatoshi",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 186860,
+        "original_kana": "タダツネ",
+        "final_text": "Tadatsune",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 186880,
+        "original_kana": "タダツグ",
+        "final_text": "Tadatsugu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 186900,
+        "original_kana": "タダチカ",
+        "final_text": "Tadachika",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 186960,
+        "original_kana": "タダシゲ",
+        "final_text": "Tadashige",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 187020,
+        "original_kana": "タケヨシ",
+        "final_text": "Takeyoshi",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 187080,
+        "original_kana": "タカツグ",
+        "final_text": "Takatsugu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 187272,
+        "original_kana": "シゲヤス",
+        "final_text": "Shigeyasu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 187292,
+        "original_kana": "シゲモト",
+        "final_text": "Shigemoto",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 187312,
+        "original_kana": "シゲマサ",
+        "final_text": "Shigemasa",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 187332,
+        "original_kana": "シゲノリ",
+        "final_text": "Shigenori",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 187352,
+        "original_kana": "シゲナリ",
+        "final_text": "Shigenari",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 187380,
+        "original_kana": "シゲナガ",
+        "final_text": "Shigenaga",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 187416,
+        "original_kana": "シゲトモ",
+        "final_text": "Shigetomo",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 187436,
+        "original_kana": "シゲザネ",
+        "final_text": "Shigezane",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 187456,
+        "original_kana": "シゲカタ",
+        "final_text": "Shigekata",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 187576,
+        "original_kana": "サダミツ",
+        "final_text": "Sadamitsu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 187616,
+        "original_kana": "サダツグ",
+        "final_text": "Sadatsugu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 187636,
+        "original_kana": "サダカツ",
+        "final_text": "Sadakatsu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 187812,
+        "original_kana": "クニツグ",
+        "final_text": "Kunitsugu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 187896,
+        "original_kana": "キヨツナ",
+        "final_text": "Kiyotsuna",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 188012,
+        "original_kana": "カツヨリ",
+        "final_text": "Katsuyori",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 188032,
+        "original_kana": "カツモト",
+        "final_text": "Katsumoto",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 188052,
+        "original_kana": "カツミツ",
+        "final_text": "Katsumitsu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 10
+      },
+      {
+        "offset": 188072,
+        "original_kana": "カツマサ",
+        "final_text": "Katsumasa",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 188092,
+        "original_kana": "カツナリ",
+        "final_text": "Katsunari",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 188120,
+        "original_kana": "カツナガ",
+        "final_text": "Katsunaga",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 188140,
+        "original_kana": "カツサダ",
+        "final_text": "Katsusada",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 188308,
+        "original_kana": "カゲモチ",
+        "final_text": "Kagemochi",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 188368,
+        "original_kana": "カゲツナ",
+        "final_text": "Kagetsuna",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 188388,
+        "original_kana": "カゲツグ",
+        "final_text": "Kagetsugu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 188448,
+        "original_kana": "カゲカツ",
+        "final_text": "Kagekatsu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 189080,
+        "original_kana": "ヨシダ",
+        "final_text": "Yoshida",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 189760,
+        "original_kana": "ヤシロ",
+        "final_text": "Yashiro",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 189900,
+        "original_kana": "ミヨシ",
+        "final_text": "Miyoshi",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 190000,
+        "original_kana": "ミゾグチ",
+        "final_text": "Mizoguchi",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 190072,
+        "original_kana": "マツダ",
+        "final_text": "Matsuda",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 190268,
+        "original_kana": "フクシマ",
+        "final_text": "Fukushima",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 190320,
+        "original_kana": "ヒラツカ",
+        "final_text": "Hiratsuka",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 190432,
+        "original_kana": "ハチスカ",
+        "final_text": "Hachisuka",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 190544,
+        "original_kana": "ニシナ",
+        "final_text": "Nishina",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 190612,
+        "original_kana": "ナベシマ",
+        "final_text": "Nabeshima",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 190632,
+        "original_kana": "ナツメ",
+        "final_text": "Natsume",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 190668,
+        "original_kana": "ナツカ",
+        "final_text": "Natsuka",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 190872,
+        "original_kana": "ツツイ",
+        "final_text": "Tsutsui",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 190888,
+        "original_kana": "ツチヤ",
+        "final_text": "Tsuchya",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 190904,
+        "original_kana": "ツチハシ",
+        "final_text": "Tsuchihashi",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 11
+      },
+      {
+        "offset": 190924,
+        "original_kana": "ツダ",
+        "final_text": "Tsuda",
+        "original_bytes": 4,
+        "slot_limit": 7,
+        "new_bytes": 5
+      },
+      {
+        "offset": 190940,
+        "original_kana": "チバ",
+        "final_text": "Chiba",
+        "original_bytes": 4,
+        "slot_limit": 7,
+        "new_bytes": 5
+      },
+      {
+        "offset": 191052,
+        "original_kana": "タカナシ",
+        "final_text": "Takanashi",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 191256,
+        "original_kana": "シロイシ",
+        "final_text": "Shiroishi",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 191300,
+        "original_kana": "シモヅマ",
+        "final_text": "Shimozuma",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 191320,
+        "original_kana": "シモ",
+        "final_text": "Shimo",
+        "original_bytes": 4,
+        "slot_limit": 7,
+        "new_bytes": 5
+      },
+      {
+        "offset": 191332,
+        "original_kana": "シムラ",
+        "final_text": "Shimura",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 191356,
+        "original_kana": "シチリ",
+        "final_text": "Shichri",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 191372,
+        "original_kana": "シダ",
+        "final_text": "Shida",
+        "original_bytes": 4,
+        "slot_limit": 7,
+        "new_bytes": 5
+      },
+      {
+        "offset": 191616,
+        "original_kana": "コニシ",
+        "final_text": "Konishi",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 191720,
+        "original_kana": "クルシマ",
+        "final_text": "Kurushima",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 191740,
+        "original_kana": "クツキ",
+        "final_text": "Kutsuki",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 191808,
+        "original_kana": "キノシタ",
+        "final_text": "Kinoshita",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 193072,
+        "original_kana": "シバタ",
+        "final_text": "Shibata",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 193124,
+        "original_kana": "ヨシモト",
+        "final_text": "Yoshimoto",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 193164,
+        "original_kana": "モトチカ",
+        "final_text": "Motochika",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 193232,
+        "original_kana": "ムサシ",
+        "final_text": "Musashi",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 193312,
+        "original_kana": "カネツグ",
+        "final_text": "Kanetsugu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 193368,
+        "original_kana": "タチバナ",
+        "final_text": "Tachibana",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 193388,
+        "original_kana": "ヨシヒロ",
+        "final_text": "Yoshihiro",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 193408,
+        "original_kana": "シマヅ",
+        "final_text": "Shimazu",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 193440,
+        "original_kana": "シマ",
+        "final_text": "Shima",
+        "original_bytes": 4,
+        "slot_limit": 7,
+        "new_bytes": 5
+      },
+      {
+        "offset": 193488,
+        "original_kana": "ミツナリ",
+        "final_text": "Mitsunari",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 193576,
+        "original_kana": "タダカツ",
+        "final_text": "Tadakatsu",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 193612,
+        "original_kana": "ヒデヨシ",
+        "final_text": "Hideyoshi",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      },
+      {
+        "offset": 193632,
+        "original_kana": "ハシバ",
+        "final_text": "Hashiba",
+        "original_bytes": 6,
+        "slot_limit": 7,
+        "new_bytes": 7
+      },
+      {
+        "offset": 193928,
+        "original_kana": "ミツヒデ",
+        "final_text": "Mitsuhide",
+        "original_bytes": 8,
+        "slot_limit": 11,
+        "new_bytes": 9
+      }
+    ]
+  },
+  "overlapping_string_slots": [
+    {
+      "first": 122872,
+      "second": 122880,
+      "overlap_bytes": 16
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "source_counts": {
+    "auto:army_horse": 60,
+    "auto:generic_names": 684,
+    "auto:main_names": 32,
+    "auto:manual_extra": 7,
+    "auto:weapons": 240,
+    "job:conditions": 45,
+    "job:geog": 275,
+    "job:help": 100,
+    "job:terms_a": 164,
+    "job:terms_b": 259,
+    "job:titles": 220,
+    "job:ui_system": 103,
+    "job:v3_merc_a": 117,
+    "job:v3_merc_b": 175,
+    "job:v3_merc_c": 160,
+    "job:v3_misc": 11,
+    "job:v3_readings": 949,
+    "job:v3_rest": 38,
+    "job:v3_skill": 122,
+    "job:v3_sugo_a": 202,
+    "job:v3_sugo_b": 190,
+    "job:v3_sugo_c": 133,
+    "job:v3_sugo_missed": 22
+  }
+}

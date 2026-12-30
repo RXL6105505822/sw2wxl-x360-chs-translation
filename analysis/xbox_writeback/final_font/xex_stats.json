@@ -1,0 +1,12 @@
+{
+  "source_xex": "sources\\xbox360_jpn_extracted\\game\\default.xex",
+  "out_xex": "analysis\\xbox_writeback\\final_font\\default_cn.xex",
+  "source_size": 5648384,
+  "out_size": 5595136,
+  "out_sha256": "54013de4b87a7e3ee4f0eda92b7c25835355694ab1846069b8011bcb6d4a2099",
+  "verify_passed": true,
+  "basefile_roundtrip": true,
+  "original_base_size": 13697024,
+  "modified_base_size": 13697024,
+  "descriptor": "82 4d 20 00 00 00 0f f9 00 00 00 00 04 00 04 00 00 16 00 16 00 2e 00 2e 02 00 00 00 00 00 00 00"
+}

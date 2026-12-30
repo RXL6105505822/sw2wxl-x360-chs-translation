@@ -1,0 +1,241 @@
+{
+ "batch": "batch_21.json",
+ "translations": [
+  {
+   "unit_id": "S0039",
+   "translation": "11开锁成功！　开门！"
+  },
+  {
+   "unit_id": "S0040",
+   "translation": "11获得名刀[02%s]！"
+  },
+  {
+   "unit_id": "S0041",
+   "translation": "11获得[02玉%d个]！"
+  },
+  {
+   "unit_id": "S0042",
+   "translation": "11获得贵重品[02宝珠]！"
+  },
+  {
+   "unit_id": "S0043",
+   "translation": "11获得[02%d两]！"
+  },
+  {
+   "unit_id": "S0044",
+   "translation": "11获得贵重品[02%s]！"
+  },
+  {
+   "unit_id": "S0045",
+   "translation": "11[01%s]撤退！"
+  },
+  {
+   "unit_id": "S0046",
+   "translation": "11[04%s]撤退！"
+  },
+  {
+   "unit_id": "S0047",
+   "translation": "32[01敌军]本队到来！"
+  },
+  {
+   "unit_id": "S0048",
+   "translation": "32[01敌军]开始进军！"
+  },
+  {
+   "unit_id": "S0049",
+   "translation": "00[03我方]军开始进军！"
+  },
+  {
+   "unit_id": "S0050",
+   "translation": "32[04%s]军团出现！"
+  },
+  {
+   "unit_id": "S0051",
+   "translation": "32[01%s]军团开始进军！"
+  },
+  {
+   "unit_id": "S0052",
+   "translation": "32[04%s]军团开始进军！"
+  },
+  {
+   "unit_id": "S0053",
+   "translation": "00发现[01%s]！"
+  },
+  {
+   "unit_id": "S0054",
+   "translation": "00发现[01运输]部队！"
+  },
+  {
+   "unit_id": "S0055",
+   "translation": "00击破[01运输]部队！"
+  },
+  {
+   "unit_id": "S0056",
+   "translation": "11获得军资金[02%d两]！"
+  },
+  {
+   "unit_id": "S0057",
+   "translation": "00发现[01细作头目]！"
+  },
+  {
+   "unit_id": "S0058",
+   "translation": "00发现[01军粮库]！"
+  },
+  {
+   "unit_id": "S0059",
+   "translation": "11[01军粮库]已压制！　[01敌军]士气下降！"
+  },
+  {
+   "unit_id": "S0060",
+   "translation": "11[03我方]援军到来！"
+  },
+  {
+   "unit_id": "S0061",
+   "translation": "32[01骑兵队]出现！"
+  },
+  {
+   "unit_id": "S0062",
+   "translation": "32[01杂贺众]出现！"
+  },
+  {
+   "unit_id": "S0063",
+   "translation": "32[01%s]军团出现！"
+  },
+  {
+   "unit_id": "S0064",
+   "translation": "00[01%s]准备完毕！　暂时撤退！"
+  },
+  {
+   "unit_id": "S0065",
+   "translation": "32[01敌军]援军到来！"
+  },
+  {
+   "unit_id": "S0066",
+   "translation": "32[01%s]再次出现！"
+  },
+  {
+   "unit_id": "S0067",
+   "translation": "00[04%s]准备完毕！　暂时撤退！"
+  },
+  {
+   "unit_id": "S0068",
+   "translation": "00[04敌军]援军到来！"
+  },
+  {
+   "unit_id": "S0069",
+   "translation": "32[01%s]奋起！"
+  },
+  {
+   "unit_id": "S0070",
+   "translation": "11[03%s]完成天下统一！"
+  },
+  {
+   "unit_id": "S0071",
+   "translation": "00击破[01前田庆次]！"
+  },
+  {
+   "unit_id": "S0072",
+   "translation": "00[03%s]停止进军！"
+  },
+  {
+   "unit_id": "S0073",
+   "translation": "00[03%s]重新开始进军！"
+  },
+  {
+   "unit_id": "S0074",
+   "translation": "00搜索[02蹴鞠]成功！"
+  },
+  {
+   "unit_id": "S0075",
+   "translation": "00搜索[02蹴鞠]失败！"
+  },
+  {
+   "unit_id": "S0076",
+   "translation": "11发现[02蹴鞠]！"
+  },
+  {
+   "unit_id": "S0077",
+   "translation": "00[01%s]士气下降！"
+  },
+  {
+   "unit_id": "S0078",
+   "translation": "11[02一揆]已平息！"
+  },
+  {
+   "unit_id": "S0079",
+   "translation": "32[04%s]奋起！"
+  },
+  {
+   "unit_id": "S0080",
+   "translation": "00[01伏兵]出现！"
+  },
+  {
+   "unit_id": "S0081",
+   "translation": "00[03%s]开始进军！"
+  },
+  {
+   "unit_id": "S0082",
+   "translation": "00锁上了…看样子总能想办法打开"
+  },
+  {
+   "unit_id": "S0083",
+   "translation": "00毫无价值"
+  },
+  {
+   "unit_id": "S0084",
+   "translation": "00进军，开始"
+  },
+  {
+   "unit_id": "S0085",
+   "translation": "00开锁…"
+  },
+  {
+   "unit_id": "S0086",
+   "translation": "00谢礼…"
+  },
+  {
+   "unit_id": "S0087",
+   "translation": "00遁走…"
+  },
+  {
+   "unit_id": "S0088",
+   "translation": "00道破…"
+  },
+  {
+   "unit_id": "S0089",
+   "translation": "00共斗…"
+  },
+  {
+   "unit_id": "S0090",
+   "translation": "00进军…"
+  },
+  {
+   "unit_id": "S0091",
+   "translation": "00诛灭…"
+  },
+  {
+   "unit_id": "S0092",
+   "translation": "00决战…"
+  },
+  {
+   "unit_id": "S0093",
+   "translation": "00看穿…精彩…"
+  },
+  {
+   "unit_id": "S0094",
+   "translation": "00前来参上…"
+  },
+  {
+   "unit_id": "S0095",
+   "translation": "00好失望…"
+  },
+  {
+   "unit_id": "S0096",
+   "translation": "00伊贺秘术…"
+  },
+  {
+   "unit_id": "S0097",
+   "translation": "00双杰，夹击…"
+  }
+ ]
+}

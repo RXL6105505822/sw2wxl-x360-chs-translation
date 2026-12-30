@@ -1,0 +1,1556 @@
+[
+ {
+  "offset": 165904,
+  "bytes": 12,
+  "text": "一斉射撃の域",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165920,
+  "bytes": 16,
+  "text": "ヤリブスマノイキ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165940,
+  "bytes": 8,
+  "text": "槍衾の域",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165952,
+  "bytes": 14,
+  "text": "ケンロウノイキ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165968,
+  "bytes": 8,
+  "text": "堅牢の域",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165980,
+  "bytes": 14,
+  "text": "ヒショウノイキ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165996,
+  "bytes": 8,
+  "text": "飛翔の域",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166008,
+  "bytes": 10,
+  "text": "範囲の宝珠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166020,
+  "bytes": 10,
+  "text": "無増の宝珠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166032,
+  "bytes": 8,
+  "text": "運の宝珠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166044,
+  "bytes": 10,
+  "text": "瞬発の宝珠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166056,
+  "bytes": 10,
+  "text": "移動の宝珠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166068,
+  "bytes": 10,
+  "text": "馬術の宝珠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166080,
+  "bytes": 10,
+  "text": "防御の宝珠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166092,
+  "bytes": 10,
+  "text": "攻撃の宝珠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166104,
+  "bytes": 10,
+  "text": "無双の宝珠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166116,
+  "bytes": 10,
+  "text": "体力の宝珠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166128,
+  "bytes": 10,
+  "text": "修羅の宝珠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166140,
+  "bytes": 10,
+  "text": "烈空の宝珠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166152,
+  "bytes": 10,
+  "text": "閃光の宝珠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166164,
+  "bytes": 10,
+  "text": "凍牙の宝珠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166176,
+  "bytes": 10,
+  "text": "紅蓮の宝珠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166188,
+  "bytes": 4,
+  "text": "薩摩",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166196,
+  "bytes": 4,
+  "text": "肥後",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166204,
+  "bytes": 4,
+  "text": "肥前",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166212,
+  "bytes": 4,
+  "text": "筑前",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166220,
+  "bytes": 4,
+  "text": "日向",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166228,
+  "bytes": 4,
+  "text": "豊後",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166236,
+  "bytes": 4,
+  "text": "伊予",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166244,
+  "bytes": 4,
+  "text": "土佐",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166252,
+  "bytes": 4,
+  "text": "阿波",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166260,
+  "bytes": 4,
+  "text": "安芸",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166268,
+  "bytes": 4,
+  "text": "讃岐",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166276,
+  "bytes": 4,
+  "text": "備後",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166284,
+  "bytes": 4,
+  "text": "出雲",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166292,
+  "bytes": 4,
+  "text": "備前",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166300,
+  "bytes": 4,
+  "text": "摂津",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166308,
+  "bytes": 4,
+  "text": "播磨",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166316,
+  "bytes": 4,
+  "text": "因幡",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166324,
+  "bytes": 4,
+  "text": "和泉",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166332,
+  "bytes": 4,
+  "text": "河内",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166340,
+  "bytes": 4,
+  "text": "但馬",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166348,
+  "bytes": 4,
+  "text": "紀伊",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166356,
+  "bytes": 4,
+  "text": "丹後",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166364,
+  "bytes": 4,
+  "text": "大和",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166372,
+  "bytes": 4,
+  "text": "山城",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166380,
+  "bytes": 4,
+  "text": "伊賀",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166388,
+  "bytes": 4,
+  "text": "近江",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166396,
+  "bytes": 4,
+  "text": "越前",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166404,
+  "bytes": 4,
+  "text": "尾張",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166412,
+  "bytes": 4,
+  "text": "美濃",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166420,
+  "bytes": 4,
+  "text": "加賀",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166428,
+  "bytes": 6,
+  "text": "未使用",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166436,
+  "bytes": 4,
+  "text": "三河",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166444,
+  "bytes": 4,
+  "text": "信濃",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166452,
+  "bytes": 4,
+  "text": "越中",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166460,
+  "bytes": 4,
+  "text": "遠江",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166468,
+  "bytes": 4,
+  "text": "甲斐",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166476,
+  "bytes": 4,
+  "text": "越後",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166484,
+  "bytes": 4,
+  "text": "相模",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166492,
+  "bytes": 4,
+  "text": "上野",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166500,
+  "bytes": 4,
+  "text": "出羽",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166508,
+  "bytes": 4,
+  "text": "下野",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166516,
+  "bytes": 2,
+  "text": "港",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166520,
+  "bytes": 4,
+  "text": "上総",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166528,
+  "bytes": 4,
+  "text": "下総",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166536,
+  "bytes": 4,
+  "text": "常陸",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166544,
+  "bytes": 4,
+  "text": "陸奥",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166552,
+  "bytes": 4,
+  "text": "神社",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166560,
+  "bytes": 4,
+  "text": "荒地",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166568,
+  "bytes": 4,
+  "text": "再開",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166596,
+  "bytes": 4,
+  "text": "結合",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166604,
+  "bytes": 8,
+  "text": "各種設定",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166616,
+  "bytes": 8,
+  "text": "戦国事典",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166628,
+  "bytes": 6,
+  "text": "宝物庫",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166636,
+  "bytes": 6,
+  "text": "無限城",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166644,
+  "bytes": 8,
+  "text": "模擬演武",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166656,
+  "bytes": 8,
+  "text": "無双演武",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166668,
+  "bytes": 20,
+  "text": "一定時間走った状態で",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166692,
+  "bytes": 10,
+  "text": "ジャンプ中",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166704,
+  "bytes": 6,
+  "text": "騎乗中",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166712,
+  "bytes": 12,
+  "text": "ダッシュ攻撃",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166728,
+  "bytes": 12,
+  "text": "追い討ち攻撃",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166744,
+  "bytes": 12,
+  "text": "ジャンプ攻撃",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166760,
+  "bytes": 12,
+  "text": "騎乗無双奥義",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166776,
+  "bytes": 18,
+  "text": "共通攻撃アクション",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166796,
+  "bytes": 12,
+  "text": "＋方向パッド",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166812,
+  "bytes": 12,
+  "text": "特殊構え移動",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166828,
+  "bytes": 10,
+  "text": "シフト移動",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166840,
+  "bytes": 6,
+  "text": "乗馬中",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166848,
+  "bytes": 10,
+  "text": "馬の近くで",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166860,
+  "bytes": 6,
+  "text": "ガード",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166868,
+  "bytes": 4,
+  "text": "下馬",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166876,
+  "bytes": 4,
+  "text": "乗馬",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166884,
+  "bytes": 18,
+  "text": "共通汎用アクション",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166904,
+  "bytes": 29,
+  "text": "戦国無双２ 猛将伝オープニング",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166936,
+  "bytes": 18,
+  "text": "子らの時代への祝杯",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166956,
+  "bytes": 18,
+  "text": "越えるべき壁として",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166976,
+  "bytes": 8,
+  "text": "父の思い",
+  "direct_ptr": true
+ },
+ {
+  "offset": 166988,
+  "bytes": 12,
+  "text": "人を活かす剣",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167004,
+  "bytes": 8,
+  "text": "関ヶ原へ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167016,
+  "bytes": 10,
+  "text": "対等の存在",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167028,
+  "bytes": 12,
+  "text": "人を憐れむ剣",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167044,
+  "bytes": 14,
+  "text": "長き旅の終わり",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167060,
+  "bytes": 14,
+  "text": "長き旅の始まり",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167076,
+  "bytes": 4,
+  "text": "答え",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167084,
+  "bytes": 4,
+  "text": "再会",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167092,
+  "bytes": 4,
+  "text": "問い",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167100,
+  "bytes": 10,
+  "text": "失われた声",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167112,
+  "bytes": 8,
+  "text": "波濤襲う",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167124,
+  "bytes": 10,
+  "text": "決別と決意",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167136,
+  "bytes": 8,
+  "text": "悲愴の雨",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167148,
+  "bytes": 10,
+  "text": "時代来たる",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167160,
+  "bytes": 8,
+  "text": "子の思い",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167172,
+  "bytes": 18,
+  "text": "父らの時代を追って",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167208,
+  "bytes": 12,
+  "text": "クレジット２",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167224,
+  "bytes": 12,
+  "text": "クレジット１",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167240,
+  "bytes": 18,
+  "text": "オメガフォースロゴ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167260,
+  "bytes": 12,
+  "text": "ドルビーロゴ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167276,
+  "bytes": 12,
+  "text": "コーエーロゴ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167292,
+  "bytes": 22,
+  "text": "戦国無双２オープニング",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167316,
+  "bytes": 12,
+  "text": "求め続ける道",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167332,
+  "bytes": 6,
+  "text": "巌流島",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167340,
+  "bytes": 10,
+  "text": "人を斬る剣",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167352,
+  "bytes": 12,
+  "text": "関ヶ原の武蔵",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167368,
+  "bytes": 12,
+  "text": "風魔天下一統",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167384,
+  "bytes": 8,
+  "text": "混沌降臨",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167396,
+  "bytes": 12,
+  "text": "みんな仲よく",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167412,
+  "bytes": 16,
+  "text": "小田原からの手紙",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167432,
+  "bytes": 8,
+  "text": "内助の功",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167444,
+  "bytes": 10,
+  "text": "思い継ぐ者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167456,
+  "bytes": 6,
+  "text": "友の志",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167464,
+  "bytes": 12,
+  "text": "長谷堂の危機",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167480,
+  "bytes": 8,
+  "text": "立花の敵",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167492,
+  "bytes": 10,
+  "text": "剛勇鎮西一",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167504,
+  "bytes": 12,
+  "text": "最期に降る雪",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167520,
+  "bytes": 10,
+  "text": "薩摩の武士",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167532,
+  "bytes": 18,
+  "text": "左近に過ぎたるもの",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167552,
+  "bytes": 10,
+  "text": "同志として",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167564,
+  "bytes": 18,
+  "text": "三成に過ぎたるもの",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167584,
+  "bytes": 6,
+  "text": "洞ヶ峠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167592,
+  "bytes": 12,
+  "text": "愛に生きる義",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167608,
+  "bytes": 8,
+  "text": "夢と現と",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167620,
+  "bytes": 6,
+  "text": "進む道",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167628,
+  "bytes": 8,
+  "text": "歪む苦悩",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167640,
+  "bytes": 6,
+  "text": "義と愛",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167648,
+  "bytes": 6,
+  "text": "霧の中",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167656,
+  "bytes": 8,
+  "text": "義の誓い",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167668,
+  "bytes": 8,
+  "text": "天下統一",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167680,
+  "bytes": 6,
+  "text": "重き荷",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167688,
+  "bytes": 16,
+  "text": "耐えることの意味",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167708,
+  "bytes": 10,
+  "text": "泰平の夜明",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167720,
+  "bytes": 10,
+  "text": "戦場の終焉",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167732,
+  "bytes": 10,
+  "text": "約束の天下",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167744,
+  "bytes": 10,
+  "text": "小田原参陣",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167756,
+  "bytes": 14,
+  "text": "天下を取る理由",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167772,
+  "bytes": 10,
+  "text": "闇に踊る影",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167784,
+  "bytes": 8,
+  "text": "凶風二陣",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167796,
+  "bytes": 12,
+  "text": "蝶の帰る場所",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167812,
+  "bytes": 10,
+  "text": "曇りなき空",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167824,
+  "bytes": 8,
+  "text": "真の軍略",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167836,
+  "bytes": 8,
+  "text": "兵は詭道",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167848,
+  "bytes": 4,
+  "text": "約束",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167856,
+  "bytes": 10,
+  "text": "一条の笑み",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167868,
+  "bytes": 8,
+  "text": "無明荒野",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167880,
+  "bytes": 10,
+  "text": "消えた笑い",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167892,
+  "bytes": 8,
+  "text": "笑える友",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167904,
+  "bytes": 6,
+  "text": "藤の花",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167912,
+  "bytes": 12,
+  "text": "分かたれた道",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167928,
+  "bytes": 4,
+  "text": "予感",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167936,
+  "bytes": 12,
+  "text": "紅葉の下の盃",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167952,
+  "bytes": 10,
+  "text": "光秀の望み",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167964,
+  "bytes": 10,
+  "text": "邂逅と別れ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167976,
+  "bytes": 10,
+  "text": "本能寺へ…",
+  "direct_ptr": true
+ },
+ {
+  "offset": 167988,
+  "bytes": 10,
+  "text": "戦なき地平",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168000,
+  "bytes": 10,
+  "text": "信長の望み",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168012,
+  "bytes": 12,
+  "text": "桶狭間の交錯",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168028,
+  "bytes": 12,
+  "text": "背負うべき証",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168044,
+  "bytes": 6,
+  "text": "乱の舞",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168052,
+  "bytes": 14,
+  "text": "戦さ人、大暴れ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168068,
+  "bytes": 8,
+  "text": "信念の槍",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168080,
+  "bytes": 16,
+  "text": "それぞれの生き方",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168100,
+  "bytes": 10,
+  "text": "友情の誓い",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168112,
+  "bytes": 4,
+  "text": "喪失",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168120,
+  "bytes": 10,
+  "text": "カメラ回転",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168132,
+  "bytes": 10,
+  "text": "マップ切替",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168144,
+  "bytes": 8,
+  "text": "緊急回避",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168156,
+  "bytes": 8,
+  "text": "ジャンプ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168168,
+  "bytes": 16,
+  "text": "防御・シフト移動",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168188,
+  "bytes": 8,
+  "text": "特殊構え",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168200,
+  "bytes": 8,
+  "text": "無双奥義",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168212,
+  "bytes": 12,
+  "text": "チャージ攻撃",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168228,
+  "bytes": 8,
+  "text": "通常攻撃",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168240,
+  "bytes": 4,
+  "text": "中止",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168248,
+  "bytes": 4,
+  "text": "成功",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168256,
+  "bytes": 6,
+  "text": "実行中",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168264,
+  "bytes": 6,
+  "text": "早武者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168272,
+  "bytes": 4,
+  "text": "爆忍",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168280,
+  "bytes": 4,
+  "text": "突忍",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168288,
+  "bytes": 4,
+  "text": "巫女",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168296,
+  "bytes": 4,
+  "text": "僧侶",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168304,
+  "bytes": 6,
+  "text": "弓使い",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168312,
+  "bytes": 6,
+  "text": "銃使い",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168320,
+  "bytes": 6,
+  "text": "女忍者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168328,
+  "bytes": 4,
+  "text": "忍者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168336,
+  "bytes": 6,
+  "text": "女武者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168344,
+  "bytes": 4,
+  "text": "武者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168352,
+  "bytes": 14,
+  "text": "ハイスイノジン",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168368,
+  "bytes": 12,
+  "text": "イコテンヨク",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168384,
+  "bytes": 14,
+  "text": "エイゴウカイキ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168400,
+  "bytes": 16,
+  "text": "キエンバンジョウ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168420,
+  "bytes": 14,
+  "text": "カイトウランマ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168436,
+  "bytes": 16,
+  "text": "テンメイハンテン",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168456,
+  "bytes": 12,
+  "text": "コシタンタン",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168472,
+  "bytes": 16,
+  "text": "タイザンメイドウ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168492,
+  "bytes": 16,
+  "text": "イッシャジンツウ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168512,
+  "bytes": 14,
+  "text": "デンコウセッカ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168528,
+  "bytes": 18,
+  "text": "コウウンリュウスイ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168548,
+  "bytes": 20,
+  "text": "セイウンノココロザシ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168572,
+  "bytes": 12,
+  "text": "シシフンジン",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168588,
+  "bytes": 8,
+  "text": "ウツセミ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168600,
+  "bytes": 16,
+  "text": "メイキョウシスイ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168620,
+  "bytes": 14,
+  "text": "センリテンガン",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168636,
+  "bytes": 14,
+  "text": "コンゴウケンゴ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168652,
+  "bytes": 24,
+  "text": "前田慶次の願い　真実は…",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168680,
+  "bytes": 22,
+  "text": "前田慶次の願い　その弐",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168704,
+  "bytes": 14,
+  "text": "前田慶次の願い",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168720,
+  "bytes": 22,
+  "text": "明智光秀の願い　その参",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168744,
+  "bytes": 22,
+  "text": "明智光秀の願い　その弐",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168768,
+  "bytes": 14,
+  "text": "明智光秀の願い",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168784,
+  "bytes": 20,
+  "text": "森蘭丸の願い　その弐",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168808,
+  "bytes": 12,
+  "text": "森蘭丸の願い",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168824,
+  "bytes": 12,
+  "text": "運は天にあり",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168840,
+  "bytes": 18,
+  "text": "裏御前仕合　開催！",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168860,
+  "bytes": 10,
+  "text": "無限の極み",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168872,
+  "bytes": 12,
+  "text": "鬼島津の侵攻",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168888,
+  "bytes": 14,
+  "text": "甲斐の虎の軍略",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168904,
+  "bytes": 14,
+  "text": "越後の龍の闘争",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168920,
+  "bytes": 14,
+  "text": "黄金を奪い取れ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168936,
+  "bytes": 10,
+  "text": "埋蔵金の噂",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168948,
+  "bytes": 10,
+  "text": "財宝の地図",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168960,
+  "bytes": 8,
+  "text": "山賊退治",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168972,
+  "bytes": 12,
+  "text": "火事場の救出",
+  "direct_ptr": true
+ },
+ {
+  "offset": 168988,
+  "bytes": 8,
+  "text": "大捕り物",
+  "direct_ptr": true
+ },
+ {
+  "offset": 169000,
+  "bytes": 8,
+  "text": "命の代価",
+  "direct_ptr": true
+ },
+ {
+  "offset": 169012,
+  "bytes": 16,
+  "text": "双つ無き者に挑め",
+  "direct_ptr": true
+ },
+ {
+  "offset": 169032,
+  "bytes": 10,
+  "text": "薄幸の佳人",
+  "direct_ptr": true
+ },
+ {
+  "offset": 169044,
+  "bytes": 12,
+  "text": "立身出世の志",
+  "direct_ptr": true
+ },
+ {
+  "offset": 169060,
+  "bytes": 14,
+  "text": "巫女の勧進行脚",
+  "direct_ptr": true
+ },
+ {
+  "offset": 169076,
+  "bytes": 12,
+  "text": "難攻不落の間",
+  "direct_ptr": true
+ },
+ {
+  "offset": 169092,
+  "bytes": 12,
+  "text": "幽閉されし姫",
+  "direct_ptr": true
+ },
+ {
+  "offset": 169108,
+  "bytes": 8,
+  "text": "登用試験",
+  "direct_ptr": true
+ },
+ {
+  "offset": 169120,
+  "bytes": 8,
+  "text": "試練の間",
+  "direct_ptr": true
+ },
+ {
+  "offset": 169132,
+  "bytes": 10,
+  "text": "牢人の捕縛",
+  "direct_ptr": true
+ },
+ {
+  "offset": 169144,
+  "bytes": 10,
+  "text": "武将の勧誘",
+  "direct_ptr": true
+ },
+ {
+  "offset": 169156,
+  "bytes": 10,
+  "text": "秘薬の材料",
+  "direct_ptr": true
+ },
+ {
+  "offset": 169168,
+  "bytes": 18,
+  "text": "よろず屋主人の警護",
+  "direct_ptr": true
+ },
+ {
+  "offset": 169188,
+  "bytes": 10,
+  "text": "商人の警護",
+  "direct_ptr": true
+ },
+ {
+  "offset": 169200,
+  "bytes": 12,
+  "text": "荷駄頭救出戦",
+  "direct_ptr": true
+ }
+]

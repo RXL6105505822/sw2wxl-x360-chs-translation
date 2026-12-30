@@ -1,0 +1,402 @@
+[
+ {
+  "offset": 131204,
+  "final_text": "选择　变更存储设备　确定　返回"
+ },
+ {
+  "offset": 131252,
+  "final_text": "能力初始化　选择　技能详情　确定　返回"
+ },
+ {
+  "offset": 131304,
+  "final_text": "选择　能力说明　确定"
+ },
+ {
+  "offset": 131332,
+  "final_text": "项目选择　返回"
+ },
+ {
+  "offset": 131352,
+  "final_text": "武将选择　返回　技能详情　确定"
+ },
+ {
+  "offset": 131392,
+  "final_text": "移动视角　选择　确定"
+ },
+ {
+  "offset": 131424,
+  "final_text": "选择　能力说明　卸下　确定　返回"
+ },
+ {
+  "offset": 131468,
+  "final_text": "选择　能力说明　确定　返回"
+ },
+ {
+  "offset": 131504,
+  "final_text": "选择　返回"
+ },
+ {
+  "offset": 131520,
+  "final_text": "选择　秘技一览　购买　返回"
+ },
+ {
+  "offset": 131556,
+  "final_text": "选择　秘技一览　确定　返回"
+ },
+ {
+  "offset": 131592,
+  "final_text": "技能选择　卸下　装备　返回"
+ },
+ {
+  "offset": 131628,
+  "final_text": "继续　返回"
+ },
+ {
+  "offset": 131644,
+  "final_text": "选择　变更　演奏　中止"
+ },
+ {
+  "offset": 131676,
+  "final_text": "选择　变更　中止"
+ },
+ {
+  "offset": 131700,
+  "final_text": "选择　确定　中止"
+ },
+ {
+  "offset": 131724,
+  "final_text": "上一项　返回"
+ },
+ {
+  "offset": 131744,
+  "final_text": "上一项　下一项　切换史料　返回"
+ },
+ {
+  "offset": 131792,
+  "final_text": "下一项　切换史料　返回"
+ },
+ {
+  "offset": 131828,
+  "final_text": "上一项　下一项　返回"
+ },
+ {
+  "offset": 131860,
+  "final_text": "下一项　返回"
+ },
+ {
+  "offset": 131880,
+  "final_text": "上一项　切换史料　返回"
+ },
+ {
+  "offset": 131916,
+  "final_text": "上一项　切换史料　相关条目　返回"
+ },
+ {
+  "offset": 131964,
+  "final_text": "关卡选择　确定　返回"
+ },
+ {
+  "offset": 131996,
+  "final_text": "中止安装"
+ },
+ {
+  "offset": 132016,
+  "final_text": "上一项　相关条目　返回"
+ },
+ {
+  "offset": 132048,
+  "final_text": "上一项　下一项　切换史料　相关条目　返回"
+ },
+ {
+  "offset": 132108,
+  "final_text": "下一项　切换史料　相关条目　返回"
+ },
+ {
+  "offset": 132156,
+  "final_text": "上一项　下一项　相关条目　返回"
+ },
+ {
+  "offset": 132200,
+  "final_text": "下一项　相关条目　返回"
+ },
+ {
+  "offset": 132232,
+  "final_text": "相关条目　返回"
+ },
+ {
+  "offset": 132252,
+  "final_text": "详细选择　确定　返回"
+ },
+ {
+  "offset": 132280,
+  "final_text": "项目选择　确定　返回"
+ },
+ {
+  "offset": 132308,
+  "final_text": "军马选择　返回"
+ },
+ {
+  "offset": 132328,
+  "final_text": "护卫武将选择　返回"
+ },
+ {
+  "offset": 132352,
+  "final_text": "动画选择　返回"
+ },
+ {
+  "offset": 132376,
+  "final_text": "武将选择　返回"
+ },
+ {
+  "offset": 132396,
+  "final_text": "武将选择　返回　秘技详情　确定"
+ },
+ {
+  "offset": 132436,
+  "final_text": "武将选择　秘技详情　技能详情　返回"
+ },
+ {
+  "offset": 132480,
+  "final_text": "武器选择　返回"
+ },
+ {
+  "offset": 132500,
+  "final_text": "武将选择　确定　返回"
+ },
+ {
+  "offset": 132528,
+  "final_text": "移动光标　变更文字　确定　返回"
+ },
+ {
+  "offset": 132572,
+  "final_text": "选择　返回"
+ },
+ {
+  "offset": 132588,
+  "final_text": "角色选择　确定　返回"
+ },
+ {
+  "offset": 132624,
+  "final_text": "项目选择　详细选择　确定　返回"
+ },
+ {
+  "offset": 132664,
+  "final_text": "角色选择　控制器设置　确定　返回"
+ },
+ {
+  "offset": 132724,
+  "final_text": "选择　确定　返回"
+ },
+ {
+  "offset": 132748,
+  "final_text": "能力初始化　选择　确定　返回"
+ },
+ {
+  "offset": 132788,
+  "final_text": "能力初始化　选择　秘技详情　返回　确定"
+ },
+ {
+  "offset": 132840,
+  "final_text": "能力初始化　选择　返回"
+ },
+ {
+  "offset": 132872,
+  "final_text": "能力初始化　选择　动作详情　技能一览　返回"
+ },
+ {
+  "offset": 132936,
+  "final_text": "选择　变更　演奏　返回"
+ },
+ {
+  "offset": 132968,
+  "final_text": "选择　变更　返回"
+ },
+ {
+  "offset": 132992,
+  "final_text": "恢复初始设置　选择　确定　返回"
+ },
+ {
+  "offset": 133036,
+  "final_text": "恢复初始设置　调整　返回"
+ },
+ {
+  "offset": 133072,
+  "final_text": "选择　变更　返回"
+ },
+ {
+  "offset": 133096,
+  "final_text": "委托选择　确定"
+ },
+ {
+  "offset": 133116,
+  "final_text": "委托选择　杂货店　确定"
+ },
+ {
+  "offset": 133148,
+  "final_text": "楼层选择　确定　返回"
+ },
+ {
+  "offset": 133176,
+  "final_text": "剧本选择　确定　返回"
+ },
+ {
+  "offset": 133208,
+  "final_text": "关卡选择　杂货店　确定　返回"
+ },
+ {
+  "offset": 133252,
+  "final_text": "确认"
+ },
+ {
+  "offset": 133260,
+  "final_text": "选择　放弃"
+ },
+ {
+  "offset": 133276,
+  "final_text": "选择　确定"
+ },
+ {
+  "offset": 133292,
+  "final_text": "继续"
+ },
+ {
+  "offset": 133300,
+  "final_text": "记录选择　返回"
+ },
+ {
+  "offset": 133320,
+  "final_text": "信息选择　确定　返回"
+ },
+ {
+  "offset": 133348,
+  "final_text": "技能选择　返回"
+ },
+ {
+  "offset": 133368,
+  "final_text": "技能一览　返回"
+ },
+ {
+  "offset": 133388,
+  "final_text": "动作详情　返回"
+ },
+ {
+  "offset": 133416,
+  "final_text": "操作方法　返回"
+ },
+ {
+  "offset": 133436,
+  "final_text": "军势选择　武将选择　返回"
+ },
+ {
+  "offset": 133468,
+  "final_text": "移动视角　返回"
+ },
+ {
+  "offset": 133492,
+  "final_text": "军马选择　卸下　返回"
+ },
+ {
+  "offset": 133520,
+  "final_text": "军马选择　确定　返回"
+ },
+ {
+  "offset": 133548,
+  "final_text": "护卫武将选择　确定　返回"
+ },
+ {
+  "offset": 133580,
+  "final_text": "护卫武将选择　卸下　返回"
+ },
+ {
+  "offset": 133612,
+  "final_text": "技能选择　装备　返回"
+ },
+ {
+  "offset": 133640,
+  "final_text": "技能选择　卸下　返回"
+ },
+ {
+  "offset": 133668,
+  "final_text": "技能选择　返回　"
+ },
+ {
+  "offset": 133692,
+  "final_text": "武器选择　排序　装备　返回"
+ },
+ {
+  "offset": 133732,
+  "final_text": "移动视角　选择　确定　返回"
+ },
+ {
+  "offset": 133772,
+  "final_text": "选择　雇佣　返回"
+ },
+ {
+  "offset": 133796,
+  "final_text": "选择　护卫武将一览　雇佣　返回"
+ },
+ {
+  "offset": 133836,
+  "final_text": "选择　解任　返回"
+ },
+ {
+  "offset": 133860,
+  "final_text": "选择　购买　返回"
+ },
+ {
+  "offset": 133884,
+  "final_text": "选择　军马一览　购买　返回"
+ },
+ {
+  "offset": 133920,
+  "final_text": "选择　武器锻造　返回"
+ },
+ {
+  "offset": 133948,
+  "final_text": "选择　返回"
+ },
+ {
+  "offset": 133964,
+  "final_text": "选择　技能一览　购买　返回"
+ },
+ {
+  "offset": 134000,
+  "final_text": "选择　技能一览　确定　返回"
+ },
+ {
+  "offset": 134036,
+  "final_text": "选择　确定　返回"
+ },
+ {
+  "offset": 134060,
+  "final_text": "剧本选择　确定　返回"
+ },
+ {
+  "offset": 134092,
+  "final_text": "剧本选择　杂货店　确定　返回"
+ },
+ {
+  "offset": 134136,
+  "final_text": "难度选择　确定　返回"
+ },
+ {
+  "offset": 134168,
+  "final_text": "角色选择　武将信息　确定　返回"
+ },
+ {
+  "offset": 134216,
+  "final_text": "角色选择　切换模型 动作介绍　确定　返回"
+ },
+ {
+  "offset": 134284,
+  "final_text": "确定　返回"
+ },
+ {
+  "offset": 134300,
+  "final_text": "返回"
+ },
+ {
+  "offset": 134308,
+  "final_text": "确定"
+ }
+]

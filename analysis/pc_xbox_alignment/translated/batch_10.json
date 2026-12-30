@@ -1,0 +1,1605 @@
+{
+  "batch": "batch_10.json",
+  "translations": [
+    {
+      "unit_id": "T02287",
+      "translation": "输给个小丫头…真不甘心…"
+    },
+    {
+      "unit_id": "T02288",
+      "translation": "迟早会报仇的…"
+    },
+    {
+      "unit_id": "T02289",
+      "translation": "我…不是女人…"
+    },
+    {
+      "unit_id": "T02290",
+      "translation": "不管怎么说，我都提不起和你交手的念头"
+    },
+    {
+      "unit_id": "T02291",
+      "translation": "阿巿大人…为什么…这么冷淡啊"
+    },
+    {
+      "unit_id": "T02292",
+      "translation": "引以为傲吧，那曾战胜我的无双之武！"
+    },
+    {
+      "unit_id": "T02293",
+      "translation": "不愧是立花大人…　我这就撤退"
+    },
+    {
+      "unit_id": "T02294",
+      "translation": "还没结束…　天命仍在我身！"
+    },
+    {
+      "unit_id": "T02295",
+      "translation": "结果还是要靠蛮力啊…"
+    },
+    {
+      "unit_id": "T02296",
+      "translation": "没想到对手竟如此了得…"
+    },
+    {
+      "unit_id": "T02297",
+      "translation": "我撤退了　后面就拜托了！"
+    },
+    {
+      "unit_id": "T02298",
+      "translation": "老夫怎么可能会输！"
+    },
+    {
+      "unit_id": "T02299",
+      "translation": "快溜！　这家伙太强了！"
+    },
+    {
+      "unit_id": "T02300",
+      "translation": "没想到竟有这般身手…"
+    },
+    {
+      "unit_id": "T02301",
+      "translation": "别这么粗暴嘛…长辈可是要尊敬的"
+    },
+    {
+      "unit_id": "T02302",
+      "translation": "老夫已经开始期待报复之时了"
+    },
+    {
+      "unit_id": "T02303",
+      "translation": "真有一套，老夫竟没能夺下城池"
+    },
+    {
+      "unit_id": "T02304",
+      "translation": "真丢脸…"
+    },
+    {
+      "unit_id": "T02305",
+      "translation": "若在此战败，浅井的命脉就…"
+    },
+    {
+      "unit_id": "T02306",
+      "translation": "有两下子　你的名字，我会记住的"
+    },
+    {
+      "unit_id": "T02307",
+      "translation": "这俗世比想象中还有趣啊"
+    },
+    {
+      "unit_id": "T02308",
+      "translation": "这里不是我的葬身之地"
+    },
+    {
+      "unit_id": "T02309",
+      "translation": "这场仗，一点也不风雅"
+    },
+    {
+      "unit_id": "T02310",
+      "translation": "有点累了，我这就撤了"
+    },
+    {
+      "unit_id": "T02311",
+      "translation": "被干掉了啊，叔父…打得真痛快！"
+    },
+    {
+      "unit_id": "T02312",
+      "translation": "怎么会…我的女儿竟在这种地方…"
+    },
+    {
+      "unit_id": "T02313",
+      "translation": "随时…都可以回来啊"
+    },
+    {
+      "unit_id": "T02314",
+      "translation": "柴田大人…您的志向…猴子都看在眼里了…"
+    },
+    {
+      "unit_id": "T02315",
+      "translation": "我…还不够成熟吗！"
+    },
+    {
+      "unit_id": "T02316",
+      "translation": "真不甘心，我居然会被干掉！"
+    },
+    {
+      "unit_id": "T02317",
+      "translation": "这笔账，我一定会讨回来！"
+    },
+    {
+      "unit_id": "T02318",
+      "translation": "叔父…今天这一击，可真够重的…"
+    },
+    {
+      "unit_id": "T02319",
+      "translation": "好极了…我就先撤了"
+    },
+    {
+      "unit_id": "T02320",
+      "translation": "反骨是我的灵魂…可不能死在这里"
+    },
+    {
+      "unit_id": "T02321",
+      "translation": "情义虽脆弱…但看来…你已有觉悟了…"
+    },
+    {
+      "unit_id": "T02322",
+      "translation": "哎哟…学习果然是要吃苦头的…"
+    },
+    {
+      "unit_id": "T02323",
+      "translation": "下次定要让你的刀法不再锋利"
+    },
+    {
+      "unit_id": "T02324",
+      "translation": "真厉害…老夫不是对手"
+    },
+    {
+      "unit_id": "T02325",
+      "translation": "咚1咳"
+    },
+    {
+      "unit_id": "T02326",
+      "translation": "蹂9蹂"
+    },
+    {
+      "unit_id": "T02327",
+      "translation": "踵9蹂"
+    },
+    {
+      "unit_id": "T02328",
+      "translation": "在姊川之地，我将把信义展现得淋漓尽致！"
+    },
+    {
+      "unit_id": "T02329",
+      "translation": "不想死就退下！"
+    },
+    {
+      "unit_id": "T02330",
+      "translation": "朋友留下的“人人都能笑着生活的世道”\n我绝不会让人破坏"
+    },
+    {
+      "unit_id": "T02331",
+      "translation": "蠢货！　秀吉的天下早已破绽百出"
+    },
+    {
+      "unit_id": "T02332",
+      "translation": "老夫会亲手重建"
+    },
+    {
+      "unit_id": "T02333",
+      "translation": "你有那个本事吗？"
+    },
+    {
+      "unit_id": "T02334",
+      "translation": "我就证明给你看！"
+    },
+    {
+      "unit_id": "T02335",
+      "translation": "孙市，到老夫这里来！\n你想要的世界，老夫给你！"
+    },
+    {
+      "unit_id": "T02336",
+      "translation": "尽说些梦话的小鬼"
+    },
+    {
+      "unit_id": "T02337",
+      "translation": "不过，就再为梦想活一次吧"
+    },
+    {
+      "unit_id": "T02338",
+      "translation": "家康！　你的首级，我收下了！"
+    },
+    {
+      "unit_id": "T02339",
+      "translation": "就让你见识见识我的义之骨气！"
+    },
+    {
+      "unit_id": "T02340",
+      "translation": "真田，不可小觑"
+    },
+    {
+      "unit_id": "T02341",
+      "translation": "幸村，明知毫无胜算，还要在此求死吗"
+    },
+    {
+      "unit_id": "T02342",
+      "translation": "兼续大人，您还是老样子啊"
+    },
+    {
+      "unit_id": "T02343",
+      "translation": "我…变得沉默寡言了"
+    },
+    {
+      "unit_id": "T02344",
+      "translation": "你和我都失去了活下去的意义"
+    },
+    {
+      "unit_id": "T02345",
+      "translation": "就在此交手，做个了断吧"
+    },
+    {
+      "unit_id": "T02346",
+      "translation": "杀了我吧　我已失去理想"
+    },
+    {
+      "unit_id": "T02347",
+      "translation": "真是“太不像你了，叫人看不下去”"
+    },
+    {
+      "unit_id": "T02348",
+      "translation": "我要用这杆枪开辟道路"
+    },
+    {
+      "unit_id": "T02349",
+      "translation": "请你在我的身旁畅谈理想"
+    },
+    {
+      "unit_id": "T02350",
+      "translation": "一起活下去吧，兼续大人！"
+    },
+    {
+      "unit_id": "T02351",
+      "translation": "我可不会让人动我家那位"
+    },
+    {
+      "unit_id": "T02352",
+      "translation": "为了主君的天下…将你消灭"
+    },
+    {
+      "unit_id": "T02353",
+      "translation": "变得有趣了"
+    },
+    {
+      "unit_id": "T02354",
+      "translation": "消失了！？"
+    },
+    {
+      "unit_id": "T02355",
+      "translation": "前门有虎，后门有狼啊"
+    },
+    {
+      "unit_id": "T02356",
+      "translation": "长政大人，再争斗也是徒劳　请投降吧"
+    },
+    {
+      "unit_id": "T02357",
+      "translation": "若想让我投降，就用武力来说服吧"
+    },
+    {
+      "unit_id": "T02358",
+      "translation": "总有一方会活下来，再重新迈步吧"
+    },
+    {
+      "unit_id": "T02359",
+      "translation": "我爱你"
+    },
+    {
+      "unit_id": "T02360",
+      "translation": "小田原城·西"
+    },
+    {
+      "unit_id": "T02361",
+      "translation": "金崎　森林地带"
+    },
+    {
+      "unit_id": "T02362",
+      "translation": "不义之刃，刺不进去"
+    },
+    {
+      "unit_id": "T02363",
+      "translation": "来吧，一决胜负吧"
+    },
+    {
+      "unit_id": "T02364",
+      "translation": "信长大人的仇，由我来报！"
+    },
+    {
+      "unit_id": "T02365",
+      "translation": "我从地之狱来嘲笑你了\n…这样说可以吗？"
+    },
+    {
+      "unit_id": "T02366",
+      "translation": "幻觉…我到底…是怎么了…"
+    },
+    {
+      "unit_id": "T02367",
+      "translation": "我…并不是想要这样混乱的世界…"
+    },
+    {
+      "unit_id": "T02368",
+      "translation": "秀吉，你也来取我的首级了吗"
+    },
+    {
+      "unit_id": "T02369",
+      "translation": "我要是说是呢…？"
+    },
+    {
+      "unit_id": "T02370",
+      "translation": "随你便吧…"
+    },
+    {
+      "unit_id": "T02371",
+      "translation": "你要舍弃义吗，长政"
+    },
+    {
+      "unit_id": "T02372",
+      "translation": "不…不讨义兄也是义\n我并未迷失义与爱"
+    },
+    {
+      "unit_id": "T02373",
+      "translation": "兄长有危险了"
+    },
+    {
+      "unit_id": "T02374",
+      "translation": "绝不能失去兄长　走！"
+    },
+    {
+      "unit_id": "T02375",
+      "translation": "太疏忽了！"
+    },
+    {
+      "unit_id": "T02376",
+      "translation": "中了钓野伏之计！\n长宗我部元亲，拿下了！"
+    },
+    {
+      "unit_id": "T02377",
+      "translation": "你既敢反抗信长大人，就该有觉悟\n受死吧"
+    },
+    {
+      "unit_id": "T02378",
+      "translation": "我不斩"
+    },
+    {
+      "unit_id": "T02379",
+      "translation": "我的手已背负了光秀的人生\n再多的重担已无必要"
+    },
+    {
+      "unit_id": "T02380",
+      "translation": "家康，再次治理三河，支撑信长的天下吧"
+    },
+    {
+      "unit_id": "T02381",
+      "translation": "这就是信长的生存之道"
+    },
+    {
+      "unit_id": "T02382",
+      "translation": "贱岳"
+    },
+    {
+      "unit_id": "T02383",
+      "translation": "看得见吧，在我尸骸的前方"
+    },
+    {
+      "unit_id": "T02384",
+      "translation": "我不想看什么时代啊，叔父\n比起那个…"
+    },
+    {
+      "unit_id": "T02385",
+      "translation": "给我认清吧！\n你们的时代已经来了"
+    },
+    {
+      "unit_id": "T02386",
+      "translation": "利家…\n要翻越的墙，必须又高又厚"
+    },
+    {
+      "unit_id": "T02387",
+      "translation": "来吧！"
+    },
+    {
+      "unit_id": "T02388",
+      "translation": "关原"
+    },
+    {
+      "unit_id": "T02389",
+      "translation": "正义在东军！"
+    },
+    {
+      "unit_id": "T02390",
+      "translation": "从此刻起，我们加入东军！"
+    },
+    {
+      "unit_id": "T02391",
+      "translation": "上！"
+    },
+    {
+      "unit_id": "T02392",
+      "translation": "是强者的气息"
+    },
+    {
+      "unit_id": "T02393",
+      "translation": "总算出现个值得一斩的男人了"
+    },
+    {
+      "unit_id": "T02394",
+      "translation": "差不多该做个了断了吧"
+    },
+    {
+      "unit_id": "T02395",
+      "translation": "斗争的钟声已经敲响…"
+    },
+    {
+      "unit_id": "T02396",
+      "translation": "上吧，宿敌！"
+    },
+    {
+      "unit_id": "T02397",
+      "translation": "大家不和睦相处的话\n就没法建成人人都能笑着生活的世道了吧？"
+    },
+    {
+      "unit_id": "T02398",
+      "translation": "三成，听人说话的时候\n要好好看着对方的眼睛，我说过的吧？"
+    },
+    {
+      "unit_id": "T02399",
+      "translation": "被训了"
+    },
+    {
+      "unit_id": "T02400",
+      "translation": "喂，正则"
+    },
+    {
+      "unit_id": "T02401",
+      "translation": "可是，宁宁大人，三成他…"
+    },
+    {
+      "unit_id": "T02402",
+      "translation": "喂，不许找借口！"
+    },
+    {
+      "unit_id": "T02403",
+      "translation": "真是敌不过宁宁大人啊"
+    },
+    {
+      "unit_id": "T02404",
+      "translation": "你多大了？"
+    },
+    {
+      "unit_id": "T02405",
+      "translation": "我活下来了…明明武士的时代已经终结"
+    },
+    {
+      "unit_id": "T02406",
+      "translation": "太不像你了，看不下去啊"
+    },
+    {
+      "unit_id": "T02407",
+      "translation": "你心里\n重要的东西还好好地活着呢"
+    },
+    {
+      "unit_id": "T02408",
+      "translation": "这一战，我早已舍弃此世之生！"
+    },
+    {
+      "unit_id": "T02409",
+      "translation": "想超越我的话，你们也抱着必死的觉悟来吧"
+    },
+    {
+      "unit_id": "T02410",
+      "translation": "关原近郊"
+    },
+    {
+      "unit_id": "T02411",
+      "translation": "欺凌百姓的不义之徒"
+    },
+    {
+      "unit_id": "T02412",
+      "translation": "我绝不饶恕！"
+    },
+    {
+      "unit_id": "T02413",
+      "translation": "杂贺之里"
+    },
+    {
+      "unit_id": "T02414",
+      "translation": "我…不会原谅你们"
+    },
+    {
+      "unit_id": "T02415",
+      "translation": "我不求原谅…\n但这也是为了信长大人，进而为了天下"
+    },
+    {
+      "unit_id": "T02416",
+      "translation": "你想要什么"
+    },
+    {
+      "unit_id": "T02417",
+      "translation": "一个没有你的世界！"
+    },
+    {
+      "unit_id": "T02418",
+      "translation": "这就是你的愿望吗…　你憎恨信长吗？"
+    },
+    {
+      "unit_id": "T02419",
+      "translation": "不是憎恨\n我只是希望实现唯有打倒你才能实现的愿望"
+    },
+    {
+      "unit_id": "T02420",
+      "translation": "那么，就在这里超越信长给我看"
+    },
+    {
+      "unit_id": "T02421",
+      "translation": "京都　大街"
+    },
+    {
+      "unit_id": "T02422",
+      "translation": "三成大人，为了我们的友情，我来助你一臂之力！"
+    },
+    {
+      "unit_id": "T02423",
+      "translation": "不把义和友情挂在嘴边，你就不安吗？"
+    },
+    {
+      "unit_id": "T02424",
+      "translation": "别逃…　那不过是句空话"
+    },
+    {
+      "unit_id": "T02425",
+      "translation": "嘻嘻，秀赖…被我抓住了哦？"
+    },
+    {
+      "unit_id": "T02426",
+      "translation": "真遗憾，大将不在这里"
+    },
+    {
+      "unit_id": "T02427",
+      "translation": "这是幸村的计策…小次郎，你上当了！"
+    },
+    {
+      "unit_id": "T02428",
+      "translation": "真扫兴啊，武藏"
+    },
+    {
+      "unit_id": "T02429",
+      "translation": "唔，还没完！"
+    },
+    {
+      "unit_id": "T02430",
+      "translation": "就这么结束的话…你也太可悲了！"
+    },
+    {
+      "unit_id": "T02431",
+      "translation": "一年！\n一年后，我一定给你答案！"
+    },
+    {
+      "unit_id": "T02432",
+      "translation": "嘻嘻，好啊…\n你那所谓让人活下去的剑，下次可要好好让我看看哦？"
+    },
+    {
+      "unit_id": "T02433",
+      "translation": "三方原"
+    },
+    {
+      "unit_id": "T02434",
+      "translation": "三方原　忍者之路附近"
+    },
+    {
+      "unit_id": "T02435",
+      "translation": "对我这个射了信长一箭的人，你没什么要说的吗？"
+    },
+    {
+      "unit_id": "T02436",
+      "translation": "我不能让憎恨蒙蔽双眼\n我要为实现自己的愿望而战！"
+    },
+    {
+      "unit_id": "T02437",
+      "translation": "明白了\n那就各自为自己所信之物而战吧"
+    },
+    {
+      "unit_id": "T02438",
+      "translation": "抱歉了，光秀　但我已下定决心\n我要描绘秀吉的天下…"
+    },
+    {
+      "unit_id": "T02439",
+      "translation": "不妙啊，我…"
+    },
+    {
+      "unit_id": "T02440",
+      "translation": "那就是，我对信长之问的回答…"
+    },
+    {
+      "unit_id": "T02441",
+      "translation": "山崎　忍者之路附近"
+    },
+    {
+      "unit_id": "T02442",
+      "translation": "00将[01河合吉统]击破！"
+    },
+    {
+      "unit_id": "T02443",
+      "translation": "00将[01阿巿]击破！"
+    },
+    {
+      "unit_id": "T02444",
+      "translation": "00成功击破[01阿巿]！"
+    },
+    {
+      "unit_id": "T02445",
+      "translation": "00压制[01敌军]的据点！"
+    },
+    {
+      "unit_id": "T02446",
+      "translation": "00已压制[01敌军]据点！"
+    },
+    {
+      "unit_id": "T02447",
+      "translation": "00击破[01河合吉统]，恢复与[03德川军]的联动！"
+    },
+    {
+      "unit_id": "T02448",
+      "translation": "00放弃击破[01河合吉统]！"
+    },
+    {
+      "unit_id": "T02449",
+      "translation": "00[01浅井长政]逼近[03织田]本阵！"
+    },
+    {
+      "unit_id": "T02450",
+      "translation": "00冲锋在前的长政很强　总之先从喽啰打起吧"
+    },
+    {
+      "unit_id": "T02451",
+      "translation": "00孙，要怎样才能打倒那个长政啊？"
+    },
+    {
+      "unit_id": "T02452",
+      "translation": "00简单，射人先射马嘛，不是有这话吗？"
+    },
+    {
+      "unit_id": "T02453",
+      "translation": "00原来如此！　要打倒长政最爱的人——阿巿大人吗"
+    },
+    {
+      "unit_id": "T02454",
+      "translation": "00可惜啊…我要用魅力把阿巿迷倒！"
+    },
+    {
+      "unit_id": "T02455",
+      "translation": "00孙也是织田家的家臣吗？"
+    },
+    {
+      "unit_id": "T02456",
+      "translation": "00怎么可能　我是自由的佣兵　最讨厌被束缚"
+    },
+    {
+      "unit_id": "T02457",
+      "translation": "00再见！　我也受够了被束缚！"
+    },
+    {
+      "unit_id": "T02458",
+      "translation": "00孙啊，敌将浅井长政似乎很强啊"
+    },
+    {
+      "unit_id": "T02459",
+      "translation": "00想活命的话，就别去招惹现在的长政"
+    },
+    {
+      "unit_id": "T02460",
+      "translation": "00我说啊～　一般人真会跟到战场上来吗？"
+    },
+    {
+      "unit_id": "T02461",
+      "translation": "00没办法，就由我来保护小姑娘吧…拼上性命也要护住"
+    },
+    {
+      "unit_id": "T02462",
+      "translation": "00哟，还是头一回见你带着个可爱姑娘呢"
+    },
+    {
+      "unit_id": "T02463",
+      "translation": "00才不是那么回事　我还没落魄到那地步"
+    },
+    {
+      "unit_id": "T02464",
+      "translation": "00刚才和你相谈甚欢的，是孙的什么人？"
+    },
+    {
+      "unit_id": "T02465",
+      "translation": "00秀吉，我哥们儿　他好色，你可得小心点？"
+    },
+    {
+      "unit_id": "T02466",
+      "translation": "00危险吗！　好色会做出什么事来？"
+    },
+    {
+      "unit_id": "T02467",
+      "translation": "00啊—！　求你了饶了我吧"
+    },
+    {
+      "unit_id": "T02468",
+      "translation": "00再放任长政不管，可就真不妙了"
+    },
+    {
+      "unit_id": "T02469",
+      "translation": "00好，交给我吧！"
+    },
+    {
+      "unit_id": "T02470",
+      "translation": "00小心点　一有危险就马上到我这儿来"
+    },
+    {
+      "unit_id": "T02471",
+      "translation": "00我知道　别把我当小孩子"
+    },
+    {
+      "unit_id": "T02472",
+      "translation": "00为了长政大人，我拼上这条命也要击退你们"
+    },
+    {
+      "unit_id": "T02473",
+      "translation": "00孙，长政强大的源泉是什么？"
+    },
+    {
+      "unit_id": "T02474",
+      "translation": "00大概是叫“信义”的东西吧"
+    },
+    {
+      "unit_id": "T02475",
+      "translation": "00为什么光凭那种想法就能变强？"
+    },
+    {
+      "unit_id": "T02476",
+      "translation": "00大概是因为能贯彻自己的活法吧"
+    },
+    {
+      "unit_id": "T02477",
+      "translation": "00孙，阿巿大人为什么拼上性命去战斗？"
+    },
+    {
+      "unit_id": "T02478",
+      "translation": "00是为了对她很重要的长政吧？"
+    },
+    {
+      "unit_id": "T02479",
+      "translation": "00为了别人，连死都不怕吗…为什么？"
+    },
+    {
+      "unit_id": "T02480",
+      "translation": "00谁知道呢…我尽量不去想复杂的事"
+    },
+    {
+      "unit_id": "T02481",
+      "translation": "00孙，为什么大家都败走了，你还要战斗？"
+    },
+    {
+      "unit_id": "T02482",
+      "translation": "00这个嘛　要我说，什么都是活下来才有意义"
+    },
+    {
+      "unit_id": "T02483",
+      "translation": "00敌人源源不断地涌出来…孙，该怎么办？"
+    },
+    {
+      "unit_id": "T02484",
+      "translation": "00打倒诘所头目，把诘所抢过来归我们"
+    },
+    {
+      "unit_id": "T02485",
+      "translation": "00大将被干掉的话仗就输了　我来阻止"
+    },
+    {
+      "unit_id": "T02486",
+      "translation": "00呼，看样子命是保住了"
+    },
+    {
+      "unit_id": "T02487",
+      "translation": "00孙，这次战斗的胜因和败因是什么？　快告诉我！"
+    },
+    {
+      "unit_id": "T02488",
+      "translation": "00我说啊～"
+    },
+    {
+      "unit_id": "T02489",
+      "translation": "00将[01织田信长]击破！"
+    },
+    {
+      "unit_id": "T02490",
+      "translation": "00成功击破[01织田信长]！"
+    },
+    {
+      "unit_id": "T02491",
+      "translation": "32[03伊势贞兴]正与[01柴田军]苦战！"
+    },
+    {
+      "unit_id": "T02492",
+      "translation": "32[03津田信春]正与[01前田军]苦战！"
+    },
+    {
+      "unit_id": "T02493",
+      "translation": "33[01高坂昌信]军团奇袭[03小山田信茂]！"
+    },
+    {
+      "unit_id": "T02494",
+      "translation": "00[03穴山信君]苦战中！"
+    },
+    {
+      "unit_id": "T02495",
+      "translation": "33[03穴山信君]撤退！"
+    },
+    {
+      "unit_id": "T02496",
+      "translation": "00[03木曾义昌]与[01上杉军]苦战！"
+    },
+    {
+      "unit_id": "T02497",
+      "translation": "33[03木曾义昌]撤退！"
+    },
+    {
+      "unit_id": "T02498",
+      "translation": "00[03小山田信茂]与[01铃木重则]苦战！"
+    },
+    {
+      "unit_id": "T02499",
+      "translation": "33[03小山田信茂]撤退！"
+    },
+    {
+      "unit_id": "T02500",
+      "translation": "00将[01武田胜赖]击破！"
+    },
+    {
+      "unit_id": "T02501",
+      "translation": "00成功击破[01武田胜赖]！"
+    },
+    {
+      "unit_id": "T02502",
+      "translation": "00将[01真田幸村]、[01信之]击破！"
+    },
+    {
+      "unit_id": "T02503",
+      "translation": "00成功击破[01真田幸村]、[01信之]！"
+    },
+    {
+      "unit_id": "T02504",
+      "translation": "00将[01真田昌幸]击破！"
+    },
+    {
+      "unit_id": "T02505",
+      "translation": "00成功击破[01真田昌幸]！"
+    },
+    {
+      "unit_id": "T02506",
+      "translation": "00击破[01武田胜赖]，打开通往[02本丸]的门！"
+    },
+    {
+      "unit_id": "T02507",
+      "translation": "00击破[01真田幸村]、[01真田信之]，打开通往[02天守]的门！"
+    },
+    {
+      "unit_id": "T02508",
+      "translation": "33[01高坂昌信]军团出现！"
+    },
+    {
+      "unit_id": "T02509",
+      "translation": "00击破城外的[01敌军]！"
+    },
+    {
+      "unit_id": "T02510",
+      "translation": "32[03北条军]全军倒戈投向[01武田军]！"
+    },
+    {
+      "unit_id": "T02511",
+      "translation": "00将[01北条军]击破！"
+    },
+    {
+      "unit_id": "T02512",
+      "translation": "00成功击破[01北条军]！"
+    },
+    {
+      "unit_id": "T02513",
+      "translation": "00既然如此，就把城外的敌人…那些武士的空壳尽数击溃"
+    },
+    {
+      "unit_id": "T02514",
+      "translation": "00谨遵大殿之意"
+    },
+    {
+      "unit_id": "T02515",
+      "translation": "00我问你，沦为恶逆无道的信长走狗，也算武士之道吗！"
+    },
+    {
+      "unit_id": "T02516",
+      "translation": "00装模作样地啰嗦个没完…给我闭嘴战斗！"
+    },
+    {
+      "unit_id": "T02517",
+      "translation": "00真田的骨气，请诸位看好了！"
+    },
+    {
+      "unit_id": "T02518",
+      "translation": "00武士啊…空壳啊　尽情展示你们的死相吧！"
+    },
+    {
+      "unit_id": "T02519",
+      "translation": "00若武田在此灭亡，下一个就是北条…"
+    },
+    {
+      "unit_id": "T02520",
+      "translation": "00就是现在！　全军调转方向，讨伐织田！"
+    },
+    {
+      "unit_id": "T02521",
+      "translation": "00什么…竟被包围了…！"
+    },
+    {
+      "unit_id": "T02522",
+      "translation": "00一个个的，净说些毫无意义的废话"
+    },
+    {
+      "unit_id": "T02523",
+      "translation": "00暂时中止击破[01真田幸村]！"
+    },
+    {
+      "unit_id": "T02524",
+      "translation": "00别让[01风魔小太郎]接近[03家康]！"
+    },
+    {
+      "unit_id": "T02525",
+      "translation": "00成功阻止[01风魔小太郎]接近！"
+    },
+    {
+      "unit_id": "T02526",
+      "translation": "00[01风魔小太郎]正在接近[03德川家康]！"
+    },
+    {
+      "unit_id": "T02527",
+      "translation": "00[01风魔小太郎]似乎仍潜伏在战场上！"
+    },
+    {
+      "unit_id": "T02528",
+      "translation": "00击破[01细作]部队，阻止水攻工作！"
+    },
+    {
+      "unit_id": "T02529",
+      "translation": "00发现[01真田军]伏兵！"
+    },
+    {
+      "unit_id": "T02530",
+      "translation": "00[01真田军]阵门开启！"
+    },
+    {
+      "unit_id": "T02531",
+      "translation": "11[01真田军]因[02天守]陷落士气下降！"
+    },
+    {
+      "unit_id": "T02532",
+      "translation": "00[01真田军]因[03德川军]侵入[02地下天守]，放弃水攻工作！"
+    },
+    {
+      "unit_id": "T02533",
+      "translation": "00[01真田军]开始进军！"
+    },
+    {
+      "unit_id": "T02534",
+      "translation": "00似乎可以绕道侵入[02上田城]！"
+    },
+    {
+      "unit_id": "T02535",
+      "translation": "32[01风魔小太郎]与[03德川家康]军团开始战斗！"
+    },
+    {
+      "unit_id": "T02536",
+      "translation": "00假数据～７"
+    },
+    {
+      "unit_id": "T02537",
+      "translation": "00假数据～８"
+    },
+    {
+      "unit_id": "T02538",
+      "translation": "00假数据～９"
+    },
+    {
+      "unit_id": "T02539",
+      "translation": "00假数据～１０"
+    },
+    {
+      "unit_id": "T02540",
+      "translation": "00假数据～１１"
+    },
+    {
+      "unit_id": "T02541",
+      "translation": "00夺回[02户石城]！"
+    },
+    {
+      "unit_id": "T02542",
+      "translation": "00成功夺回[02户石城]！"
+    },
+    {
+      "unit_id": "T02543",
+      "translation": "00放弃夺回[02户石城]！"
+    },
+    {
+      "unit_id": "T02544",
+      "translation": "00击破[01真田信之]，夺回[02户石城]！"
+    },
+    {
+      "unit_id": "T02545",
+      "translation": "00[03真田军]从[02户石城]撤退！"
+    },
+    {
+      "unit_id": "T02546",
+      "translation": "00火速前往[02地下上田城]！"
+    },
+    {
+      "unit_id": "T02547",
+      "translation": "00[03真田军]援军出现！"
+    },
+    {
+      "unit_id": "T02548",
+      "translation": "00[02户石城]夺回！"
+    },
+    {
+      "unit_id": "T02549",
+      "translation": "00放弃水攻工作！　[03真田军]开始进军！"
+    },
+    {
+      "unit_id": "T02550",
+      "translation": "00[01德川军]全军开始进军！"
+    },
+    {
+      "unit_id": "T02551",
+      "translation": "00[01森忠政]撤退！"
+    },
+    {
+      "unit_id": "T02552",
+      "translation": "00[01仙石秀久]撤退！"
+    },
+    {
+      "unit_id": "T02553",
+      "translation": "32[01富泽伊予守]・[01久屋三河守]开始向[02沼田城]进军！"
+    },
+    {
+      "unit_id": "T02554",
+      "translation": "00击破[01真田幸村]，压制[01真田]本阵！"
+    },
+    {
+      "unit_id": "T02555",
+      "translation": "00压制[01真田]本阵！"
+    },
+    {
+      "unit_id": "T02556",
+      "translation": "11成功压制[01真田]本阵！"
+    },
+    {
+      "unit_id": "T02557",
+      "translation": "11成功击破[01真田昌幸]！"
+    },
+    {
+      "unit_id": "T02558",
+      "translation": "00击破[01岛津军]，救援[03大谷吉继]！"
+    },
+    {
+      "unit_id": "T02559",
+      "translation": "00救援[03大谷吉继]！"
+    },
+    {
+      "unit_id": "T02560",
+      "translation": "11成功救援[03大谷吉继]！"
+    },
+    {
+      "unit_id": "T02561",
+      "translation": "32[03大谷吉继]撤退！"
+    },
+    {
+      "unit_id": "T02562",
+      "translation": "00将[01伊达政宗]击破！"
+    },
+    {
+      "unit_id": "T02563",
+      "translation": "11成功击破[01伊达政宗]！"
+    },
+    {
+      "unit_id": "T02564",
+      "translation": "00击破[01本多忠胜]，打开通往[02天守]最上层的门！"
+    },
+    {
+      "unit_id": "T02565",
+      "translation": "00成功击破[01伊达政宗]！"
+    },
+    {
+      "unit_id": "T02566",
+      "translation": "00将[04立花訚千代]击破！"
+    },
+    {
+      "unit_id": "T02567",
+      "translation": "00成功击破[04立花訚千代]！"
+    },
+    {
+      "unit_id": "T02568",
+      "translation": "00[03直江兼续]开始向[02天守]进军！"
+    },
+    {
+      "unit_id": "T02569",
+      "translation": "00[03前田庆次]开始向[02天守]进军！"
+    },
+    {
+      "unit_id": "T02570",
+      "translation": "32[01神原康政]开始从[02小天守]向[02天守]进军！"
+    },
+    {
+      "unit_id": "T02571",
+      "translation": "00击破[01德川秀忠]，压制[02天守]！"
+    },
+    {
+      "unit_id": "T02572",
+      "translation": "11[02江户城]所有城门开启！"
+    },
+    {
+      "unit_id": "T02573",
+      "translation": "00阻止[01德川军]从西门侵入[02江户城]！"
+    },
+    {
+      "unit_id": "T02574",
+      "translation": "00阻止[01德川军]从北门侵入[02江户城]！"
+    },
+    {
+      "unit_id": "T02575",
+      "translation": "00阻止[01德川军]从东门侵入[02江户城]！"
+    },
+    {
+      "unit_id": "T02576",
+      "translation": "32[01德川军]开始向[02天守]进军！"
+    },
+    {
+      "unit_id": "T02577",
+      "translation": "00[02秘门]开启！　[02秘道]可以通行！"
+    },
+    {
+      "unit_id": "T02578",
+      "translation": "11[02江户城]西门出现[03我方]据点！"
+    },
+    {
+      "unit_id": "T02579",
+      "translation": "11[02江户城]东门出现[03我方]据点！"
+    },
+    {
+      "unit_id": "T02580",
+      "translation": "11[02江户城]南门出现[03我方]据点！"
+    },
+    {
+      "unit_id": "T02581",
+      "translation": "11[02江户城]北门出现[03我方]据点！"
+    },
+    {
+      "unit_id": "T02582",
+      "translation": "00嗯…"
+    },
+    {
+      "unit_id": "T02583",
+      "translation": "00似乎离[01伊达军]太远了！"
+    },
+    {
+      "unit_id": "T02584",
+      "translation": "00突破[02小天守]的守备，向[02天守]进发！"
+    },
+    {
+      "unit_id": "T02585",
+      "translation": "00附近似乎有守备[02小天守]的武将！"
+    },
+    {
+      "unit_id": "T02586",
+      "translation": "00成功突破[02小天守]！"
+    },
+    {
+      "unit_id": "T02587",
+      "translation": "00击破[01风魔]部队，救援[03真田幸村]！"
+    },
+    {
+      "unit_id": "T02588",
+      "translation": "00将[01德川秀忠]击破！"
+    },
+    {
+      "unit_id": "T02589",
+      "translation": "00成功击破[01德川秀忠]！"
+    },
+    {
+      "unit_id": "T02590",
+      "translation": "00因[01风魔忍]的计策，[02江户城]一带起火！"
+    },
+    {
+      "unit_id": "T02591",
+      "translation": "00[03真田幸村]开始撤退！"
+    },
+    {
+      "unit_id": "T02592",
+      "translation": "00[03后藤又兵卫]开始撤退！"
+    },
+    {
+      "unit_id": "T02593",
+      "translation": "00[03长宗我部盛亲]开始撤退！"
+    },
+    {
+      "unit_id": "T02594",
+      "translation": "00[01风魔忍]突袭！"
+    },
+    {
+      "unit_id": "T02595",
+      "translation": "00将[01风魔忍]击破！"
+    },
+    {
+      "unit_id": "T02596",
+      "translation": "00成功击破[01风魔忍]！"
+    },
+    {
+      "unit_id": "T02597",
+      "translation": "00[02小天守]一层所有门开启！"
+    },
+    {
+      "unit_id": "T02598",
+      "translation": "00[02江户城]一层西北房间入口门开启！"
+    },
+    {
+      "unit_id": "T02599",
+      "translation": "00[02江户城]一层东北房间入口门开启！"
+    },
+    {
+      "unit_id": "T02600",
+      "translation": "00[02江户城]一层东北房间南门开启！"
+    },
+    {
+      "unit_id": "T02601",
+      "translation": "00[01直江兼续]出现在[02江户城]一层！"
+    },
+    {
+      "unit_id": "T02602",
+      "translation": "22[03我方]武将战死！"
+    },
+    {
+      "unit_id": "T02603",
+      "translation": "00击破城外的古今名将，将其拉拢为[03我方]！"
+    },
+    {
+      "unit_id": "T02604",
+      "translation": "11发放合战备用物资！"
+    },
+    {
+      "unit_id": "T02605",
+      "translation": "00扫荡城内的[01敌军]武将！"
+    },
+    {
+      "unit_id": "T02606",
+      "translation": "11[04明石全登]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02607",
+      "translation": "11[04后藤又兵卫]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02608",
+      "translation": "11[04柳生宗矩]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02609",
+      "translation": "11[04可儿才藏]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02610",
+      "translation": "11[04藤堂高虎]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02611",
+      "translation": "11[04黑田官兵卫]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02612",
+      "translation": "11[04大谷吉继]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02613",
+      "translation": "11[04锅岛直茂]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02614",
+      "translation": "11[04毛利辉元]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02615",
+      "translation": "11[04安国寺惠琼]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02616",
+      "translation": "11[04北条氏政]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02617",
+      "translation": "11[04北条氏照]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02618",
+      "translation": "11[04长宗我部信亲]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02619",
+      "translation": "11[04香宗我部亲泰]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02620",
+      "translation": "11[04冈部元信]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02621",
+      "translation": "11[04朝比奈泰朝]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02622",
+      "translation": "11[04宇佐美定满]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02623",
+      "translation": "11[04鬼小岛弥太郎]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02624",
+      "translation": "11[04马场信房]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02625",
+      "translation": "11[04山县昌景]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02626",
+      "translation": "11[04今川义元]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02627",
+      "translation": "11[04长宗我部元亲]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02628",
+      "translation": "11[04武田信玄]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02629",
+      "translation": "11[04上杉谦信]前来助[03前田利家]一臂之力！"
+    },
+    {
+      "unit_id": "T02630",
+      "translation": "11成功扫荡城内的[01敌军]武将！"
+    },
+    {
+      "unit_id": "T02631",
+      "translation": "11作为将众多武将收为[03同伴]的奖赏，获得[02%d两]！"
+    },
+    {
+      "unit_id": "T02632",
+      "translation": "00[02江户城]城门开启！"
+    },
+    {
+      "unit_id": "T02633",
+      "translation": "00通往[02江户城天守]的门似乎打开了！"
+    },
+    {
+      "unit_id": "T02634",
+      "translation": "11作为将武将收为[03同伴]的奖赏，获得[02%d两]！"
+    },
+    {
+      "unit_id": "T02635",
+      "translation": "11因[03北条氏政]的忍众，江户城的门似乎打开了！"
+    },
+    {
+      "unit_id": "T02636",
+      "translation": "11因[03长宗我部元亲]的力量，火焰似乎消散了！"
+    },
+    {
+      "unit_id": "T02637",
+      "translation": "11因[03武田信玄]的力量，城内的[01敌军]士兵逃走了！"
+    },
+    {
+      "unit_id": "T02638",
+      "translation": "11因[03上杉谦信]的力量，[01敌军]的力量似乎减弱了！"
+    },
+    {
+      "unit_id": "T02639",
+      "translation": "32[01杂贺众]铁炮队出现！"
+    },
+    {
+      "unit_id": "T02640",
+      "translation": "32[01加拉夏]出现！"
+    },
+    {
+      "unit_id": "T02641",
+      "translation": "32[01织田军]枪兵部队出现！"
+    },
+    {
+      "unit_id": "T02642",
+      "translation": "32[01敌二世]军团奋起！"
+    },
+    {
+      "unit_id": "T02643",
+      "translation": "32[01海盗]出现！"
+    },
+    {
+      "unit_id": "T02644",
+      "translation": "32[01朝仓军]战斗力上升！"
+    },
+    {
+      "unit_id": "T02645",
+      "translation": "32[01最上军]伏兵出现！"
+    },
+    {
+      "unit_id": "T02646",
+      "translation": "00[01美浓三人众]出现！"
+    },
+    {
+      "unit_id": "T02647",
+      "translation": "11[01美浓三人众]败走！"
+    },
+    {
+      "unit_id": "T02648",
+      "translation": "00通往下一个房间的门似乎打开了！"
+    },
+    {
+      "unit_id": "T02649",
+      "translation": "00[01贱岳七本枪]出现！"
+    },
+    {
+      "unit_id": "T02650",
+      "translation": "00城内出现[01火药壶]！"
+    },
+    {
+      "unit_id": "T02651",
+      "translation": "11[01贱岳七本枪]败走！"
+    },
+    {
+      "unit_id": "T02652",
+      "translation": "32[02江户城天守]似乎被火焰吞噬了！"
+    },
+    {
+      "unit_id": "T02653",
+      "translation": "11[02江户城天守]的火灾已扑灭！"
+    },
+    {
+      "unit_id": "T02654",
+      "translation": "00[01丰臣秀吉]似乎在到处撒[02黄金]！"
+    },
+    {
+      "unit_id": "T02655",
+      "translation": "32[01丰臣秀吉]似乎因失去[02黄金]而奋起了！"
+    },
+    {
+      "unit_id": "T02656",
+      "translation": "32[01丰臣秀吉]出现！"
+    },
+    {
+      "unit_id": "T02657",
+      "translation": "32[01柴田胜家]出现！"
+    },
+    {
+      "unit_id": "T02658",
+      "translation": "33将[01柴田胜家]击破！"
+    },
+    {
+      "unit_id": "T02659",
+      "translation": "00将[01美浓三人众]击破！"
+    },
+    {
+      "unit_id": "T02660",
+      "translation": "00成功击破[01美浓三人众]！"
+    },
+    {
+      "unit_id": "T02661",
+      "translation": "00将[01贱岳七本枪]击破！"
+    },
+    {
+      "unit_id": "T02662",
+      "translation": "00成功击破[01贱岳七本枪]！"
+    },
+    {
+      "unit_id": "T02663",
+      "translation": "00将[01柴田胜家]击破！"
+    },
+    {
+      "unit_id": "T02664",
+      "translation": "00成功击破[01柴田胜家]！"
+    },
+    {
+      "unit_id": "T02665",
+      "translation": "00信长大人…为什么只有我参加这么大规模的模拟战？"
+    },
+    {
+      "unit_id": "T02666",
+      "translation": "00别问…问了也没有答案…这就是人生"
+    },
+    {
+      "unit_id": "T02667",
+      "translation": "00呃…嘛…是"
+    },
+    {
+      "unit_id": "T02668",
+      "translation": "00用你的力量增加同伴，去挑战吧"
+    },
+    {
+      "unit_id": "T02669",
+      "translation": "00先给你些时间…总之，开幕了！"
+    },
+    {
+      "unit_id": "T02670",
+      "translation": "00听说有大规模的模拟战，我就来看看…"
+    },
+    {
+      "unit_id": "T02671",
+      "translation": "00真厉害　古今名将齐聚一堂！"
+    },
+    {
+      "unit_id": "T02672",
+      "translation": "00不过，竟要独自面对织田的精锐…"
+    },
+    {
+      "unit_id": "T02673",
+      "translation": "00吾名直江兼续　前田利家，你的灵魂，我中意了！"
+    },
+    {
+      "unit_id": "T02674",
+      "translation": "00我不能出手，但会在言语上为你加油！"
+    },
+    {
+      "unit_id": "T02675",
+      "translation": "00城外的敌人打倒后就会成为同伴…先收集同伴吧"
+    },
+    {
+      "unit_id": "T02676",
+      "translation": "00挑战城内是之后的事…别急着打倒守门人！"
+    },
+    {
+      "unit_id": "T02677",
+      "translation": "00辉元是长者…收为同伴的话，危难时他会来相助"
+    },
+    {
+      "unit_id": "T02678",
+      "translation": "00北条的忍很优秀…打不开的门也能请他们打开"
+    },
+    {
+      "unit_id": "T02679",
+      "translation": "00听说义元一直在努力保持福相"
+    },
+    {
+      "unit_id": "T02680",
+      "translation": "00收为同伴的话，他会用那努力的秘密来帮你"
+    },
+    {
+      "unit_id": "T02681",
+      "translation": "00元亲怀有反骨之魂，却是个重友情的热血男儿"
+    },
+    {
+      "unit_id": "T02682",
+      "translation": "00收为同伴的话，他会在出人意料之处助你一臂之力"
+    },
+    {
+      "unit_id": "T02683",
+      "translation": "00信玄深得士兵信赖"
+    },
+    {
+      "unit_id": "T02684",
+      "translation": "00收为同伴的话，应该没人愿意对他拔刀相向"
+    },
+    {
+      "unit_id": "T02685",
+      "translation": "00谦信公的威名响彻日本"
+    },
+    {
+      "unit_id": "T02686",
+      "translation": "00收为同伴的话，敌人必会被他的威名吓得动弹不得"
+    }
+  ]
+}

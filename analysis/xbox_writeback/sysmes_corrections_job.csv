@@ -1,0 +1,6 @@
+﻿row_id,entry_id,category,source_text,current_final,current_pc_source,notes
+X00120,64,sysmes,00私こそ、天下無双でしょう,00已击败敌将！,00已擊敗敵將！,terminology_review.md 5.2 疑似 PC 对齐错行；按 Xbox 源文重译整句，保留 00 等控制码与标签
+X00134,64,sysmes,00勝家…くれぐれも無理せぬよう,00击破敌将了呢。,00擊破敵將了呢。,terminology_review.md 5.2 疑似 PC 对齐错行；按 Xbox 源文重译整句，保留 00 等控制码与标签
+X00378,64,sysmes,00お主は鬼がうちでも天下無双の鬼よ,00敌将由我立花击败了！,00敵將由我立花擊敗了！,terminology_review.md 5.2 疑似 PC 对齐错行；按 Xbox 源文重译整句，保留 00 等控制码与标签
+X00473,64,sysmes,00敵武将、撃破した,00不错呢，那，一起来杀尽更多敌人吧。,00不錯呢，那，一起來殺盡更多敵人吧。,terminology_review.md 5.2 疑似 PC 对齐错行；按 Xbox 源文重译整句，保留 00 等控制码与标签
+X00490,64,sysmes,00敵将、討ち取ったのじゃ,00谢谢你帮忙啊，真是叫人开心呢。,00謝謝你幫忙啊，真是叫人開心呢。,terminology_review.md 5.2 疑似 PC 对齐错行；按 Xbox 源文重译整句，保留 00 等控制码与标签

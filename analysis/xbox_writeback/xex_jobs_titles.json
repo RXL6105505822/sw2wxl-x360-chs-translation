@@ -1,0 +1,1322 @@
+[
+ {
+  "offset": 170940,
+  "bytes": 8,
+  "text": "鬼金剛士",
+  "direct_ptr": true
+ },
+ {
+  "offset": 170952,
+  "bytes": 8,
+  "text": "金剛武者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 170964,
+  "bytes": 12,
+  "text": "暴虎馮河の将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 170980,
+  "bytes": 12,
+  "text": "北ノ庄の猛将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 170996,
+  "bytes": 10,
+  "text": "掛かれ柴田",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171008,
+  "bytes": 8,
+  "text": "武骨の士",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171020,
+  "bytes": 12,
+  "text": "切り込み隊長",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171036,
+  "bytes": 10,
+  "text": "乱世の剣神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171048,
+  "bytes": 8,
+  "text": "修羅剣豪",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171060,
+  "bytes": 8,
+  "text": "疾風迅雷",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171072,
+  "bytes": 10,
+  "text": "最狂の剣士",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171084,
+  "bytes": 10,
+  "text": "不敗の剣客",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171096,
+  "bytes": 12,
+  "text": "異相の武芸者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171112,
+  "bytes": 10,
+  "text": "物干竿使い",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171124,
+  "bytes": 12,
+  "text": "幽玄の大将軍",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171140,
+  "bytes": 10,
+  "text": "王城の雅人",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171152,
+  "bytes": 8,
+  "text": "駿河公方",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171164,
+  "bytes": 10,
+  "text": "芳菊の貴将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171176,
+  "bytes": 10,
+  "text": "梅岳の麻呂",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171188,
+  "bytes": 8,
+  "text": "武家公卿",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171200,
+  "bytes": 10,
+  "text": "お歯黒大将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171212,
+  "bytes": 8,
+  "text": "天火明名",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171224,
+  "bytes": 8,
+  "text": "不空賢者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171236,
+  "bytes": 12,
+  "text": "十六夜の月虹",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171252,
+  "bytes": 8,
+  "text": "大和撫子",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171264,
+  "bytes": 6,
+  "text": "豊輪姫",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171272,
+  "bytes": 8,
+  "text": "三色菫姫",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171284,
+  "bytes": 6,
+  "text": "放浪娘",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171292,
+  "bytes": 10,
+  "text": "天の大星神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171304,
+  "bytes": 12,
+  "text": "天駆ける将星",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171320,
+  "bytes": 10,
+  "text": "天下の烈士",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171332,
+  "bytes": 10,
+  "text": "四国の勇将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171344,
+  "bytes": 12,
+  "text": "土佐の出来人",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171360,
+  "bytes": 12,
+  "text": "無鳥島の蝙蝠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171376,
+  "bytes": 6,
+  "text": "姫若子",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171384,
+  "bytes": 12,
+  "text": "武侠一の猛将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171400,
+  "bytes": 10,
+  "text": "一世の闘将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171412,
+  "bytes": 10,
+  "text": "五大老の勇",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171424,
+  "bytes": 10,
+  "text": "加賀百万石",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171436,
+  "bytes": 8,
+  "text": "赤母衣衆",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171448,
+  "bytes": 8,
+  "text": "槍の又左",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171460,
+  "bytes": 6,
+  "text": "任侠者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171468,
+  "bytes": 10,
+  "text": "風雲の剣神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171480,
+  "bytes": 4,
+  "text": "剣聖",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171488,
+  "bytes": 12,
+  "text": "天下一兵法者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171504,
+  "bytes": 10,
+  "text": "二刀の達人",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171516,
+  "bytes": 10,
+  "text": "無敗の剣豪",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171528,
+  "bytes": 12,
+  "text": "漂流の武芸者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171544,
+  "bytes": 12,
+  "text": "播磨の暴れ者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171560,
+  "bytes": 12,
+  "text": "戦禍の閻魔天",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171576,
+  "bytes": 12,
+  "text": "破滅の闇黒天",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171592,
+  "bytes": 12,
+  "text": "陰影の破壊者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171608,
+  "bytes": 10,
+  "text": "終末の化身",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171620,
+  "bytes": 12,
+  "text": "箱根の大天狗",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171636,
+  "bytes": 10,
+  "text": "風魔の頭領",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171648,
+  "bytes": 10,
+  "text": "北条の忍び",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171660,
+  "bytes": 12,
+  "text": "戦国一女丈夫",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171676,
+  "bytes": 10,
+  "text": "満天の天照",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171688,
+  "bytes": 10,
+  "text": "豊国の女王",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171700,
+  "bytes": 6,
+  "text": "北政所",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171708,
+  "bytes": 12,
+  "text": "羽柴の賢夫人",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171724,
+  "bytes": 10,
+  "text": "内助の良妻",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171736,
+  "bytes": 8,
+  "text": "世話女房",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171748,
+  "bytes": 12,
+  "text": "戦野の大明王",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171764,
+  "bytes": 10,
+  "text": "征野の明王",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171776,
+  "bytes": 10,
+  "text": "仁愛の策士",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171788,
+  "bytes": 10,
+  "text": "勇略山城守",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171800,
+  "bytes": 6,
+  "text": "今孔明",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171808,
+  "bytes": 12,
+  "text": "越後の名軍師",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171824,
+  "bytes": 10,
+  "text": "上杉の懐刀",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171836,
+  "bytes": 6,
+  "text": "鬼雷神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171844,
+  "bytes": 4,
+  "text": "雷神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171852,
+  "bytes": 12,
+  "text": "四海一の才媛",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171868,
+  "bytes": 8,
+  "text": "鎮西第一",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171880,
+  "bytes": 10,
+  "text": "立花の勇婦",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171892,
+  "bytes": 12,
+  "text": "豪気の女城主",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171908,
+  "bytes": 6,
+  "text": "鬼の娘",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171916,
+  "bytes": 12,
+  "text": "勇武英略の傑",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171932,
+  "bytes": 10,
+  "text": "英略の武神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171944,
+  "bytes": 10,
+  "text": "不断の闘将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171956,
+  "bytes": 10,
+  "text": "西海の侠勇",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171968,
+  "bytes": 6,
+  "text": "鬼島津",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171976,
+  "bytes": 8,
+  "text": "勇武の士",
+  "direct_ptr": true
+ },
+ {
+  "offset": 171988,
+  "bytes": 8,
+  "text": "薩摩隼人",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172000,
+  "bytes": 12,
+  "text": "武略神通の将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172016,
+  "bytes": 8,
+  "text": "神武命世",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172028,
+  "bytes": 10,
+  "text": "軍場の羅刹",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172040,
+  "bytes": 12,
+  "text": "剛毅の武略家",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172056,
+  "bytes": 10,
+  "text": "尚武の鬼子",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172068,
+  "bytes": 12,
+  "text": "勇名の侍大将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172084,
+  "bytes": 12,
+  "text": "奈良の荒武者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172100,
+  "bytes": 12,
+  "text": "武義の大神将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172116,
+  "bytes": 10,
+  "text": "武侠の神将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172128,
+  "bytes": 10,
+  "text": "信義の驍将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172140,
+  "bytes": 12,
+  "text": "義侠の若大将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172156,
+  "bytes": 10,
+  "text": "近江の若鷹",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172168,
+  "bytes": 10,
+  "text": "湖北の勇者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172180,
+  "bytes": 10,
+  "text": "旭日の若殿",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172192,
+  "bytes": 12,
+  "text": "名代の神謀者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172208,
+  "bytes": 8,
+  "text": "神算鬼謀",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172220,
+  "bytes": 10,
+  "text": "参謀治部少",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172232,
+  "bytes": 10,
+  "text": "五奉行筆頭",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172244,
+  "bytes": 10,
+  "text": "治国の秀才",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172256,
+  "bytes": 10,
+  "text": "赤心の若頭",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172268,
+  "bytes": 6,
+  "text": "小才子",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172276,
+  "bytes": 12,
+  "text": "日の本の戦神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172292,
+  "bytes": 10,
+  "text": "東照大権現",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172304,
+  "bytes": 10,
+  "text": "衝天の内府",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172316,
+  "bytes": 12,
+  "text": "東海の弓取り",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172332,
+  "bytes": 8,
+  "text": "葵の名将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172344,
+  "bytes": 12,
+  "text": "三河の小大名",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172360,
+  "bytes": 12,
+  "text": "高天原の弓神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172376,
+  "bytes": 10,
+  "text": "天弓の姫神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172388,
+  "bytes": 8,
+  "text": "秀麗戦姫",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172400,
+  "bytes": 12,
+  "text": "豪胆の女将軍",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172416,
+  "bytes": 6,
+  "text": "女与一",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172424,
+  "bytes": 12,
+  "text": "蒼穹の弓使い",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172440,
+  "bytes": 10,
+  "text": "弓矢の才女",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172452,
+  "bytes": 8,
+  "text": "英雄豪傑",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172464,
+  "bytes": 10,
+  "text": "無傷の闘神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172476,
+  "bytes": 12,
+  "text": "古今独歩の士",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172492,
+  "bytes": 10,
+  "text": "徳川の飛将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172504,
+  "bytes": 12,
+  "text": "花実兼備の将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172520,
+  "bytes": 10,
+  "text": "不屈の豪勇",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172532,
+  "bytes": 10,
+  "text": "豊国大明神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172544,
+  "bytes": 6,
+  "text": "豊太閤",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172552,
+  "bytes": 8,
+  "text": "一世の雄",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172564,
+  "bytes": 12,
+  "text": "勇躍の筑前守",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172580,
+  "bytes": 8,
+  "text": "機略縦横",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172592,
+  "bytes": 12,
+  "text": "破竹の熱血漢",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172608,
+  "bytes": 8,
+  "text": "人たらし",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172620,
+  "bytes": 12,
+  "text": "至誠の若獅子",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172636,
+  "bytes": 8,
+  "text": "忠魂童子",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172648,
+  "bytes": 12,
+  "text": "乱世の麒麟児",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172664,
+  "bytes": 10,
+  "text": "覇王の脇侍",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172676,
+  "bytes": 6,
+  "text": "若獅子",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172684,
+  "bytes": 12,
+  "text": "尾張の美丈夫",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172700,
+  "bytes": 6,
+  "text": "美小姓",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172708,
+  "bytes": 12,
+  "text": "冥府の執行人",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172724,
+  "bytes": 10,
+  "text": "冥界の誅人",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172736,
+  "bytes": 12,
+  "text": "漆黒の影法師",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172752,
+  "bytes": 10,
+  "text": "暗夜の刺客",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172764,
+  "bytes": 10,
+  "text": "皓月の闇梟",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172776,
+  "bytes": 8,
+  "text": "闇の隠密",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172788,
+  "bytes": 10,
+  "text": "伊賀の上忍",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172800,
+  "bytes": 8,
+  "text": "妖花爛漫",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172812,
+  "bytes": 8,
+  "text": "繚乱美麗",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172824,
+  "bytes": 10,
+  "text": "艶美の紫鳳",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172836,
+  "bytes": 10,
+  "text": "岐阜の鬼姫",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172848,
+  "bytes": 8,
+  "text": "魔性の蝶",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172860,
+  "bytes": 8,
+  "text": "織田妖婦",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172872,
+  "bytes": 6,
+  "text": "蝮の娘",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172880,
+  "bytes": 8,
+  "text": "武振彦命",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172892,
+  "bytes": 10,
+  "text": "稀代の英傑",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172904,
+  "bytes": 12,
+  "text": "隻眼の奥州王",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172920,
+  "bytes": 10,
+  "text": "戦国の梟雄",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172932,
+  "bytes": 6,
+  "text": "独眼竜",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172940,
+  "bytes": 10,
+  "text": "婆娑羅大名",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172952,
+  "bytes": 8,
+  "text": "軍略神通",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172964,
+  "bytes": 10,
+  "text": "不動の帝王",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172976,
+  "bytes": 10,
+  "text": "天下の巨人",
+  "direct_ptr": true
+ },
+ {
+  "offset": 172988,
+  "bytes": 10,
+  "text": "戦国の巨獣",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173000,
+  "bytes": 8,
+  "text": "甲斐の虎",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173012,
+  "bytes": 10,
+  "text": "源氏の棟梁",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173024,
+  "bytes": 6,
+  "text": "戦入道",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173032,
+  "bytes": 12,
+  "text": "稀代の狙撃者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173048,
+  "bytes": 10,
+  "text": "狙撃の技神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173060,
+  "bytes": 12,
+  "text": "八咫烏の砲将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173076,
+  "bytes": 10,
+  "text": "雑賀衆頭領",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173088,
+  "bytes": 10,
+  "text": "熊野の傭兵",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173100,
+  "bytes": 8,
+  "text": "火筒名人",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173112,
+  "bytes": 6,
+  "text": "一匹狼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173120,
+  "bytes": 8,
+  "text": "鎮魂帰神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173132,
+  "bytes": 12,
+  "text": "鎮魂の女神子",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173148,
+  "bytes": 12,
+  "text": "技芸天の市子",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173164,
+  "bytes": 10,
+  "text": "祓除の舞妓",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173176,
+  "bytes": 8,
+  "text": "神楽巫女",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173188,
+  "bytes": 8,
+  "text": "京の踊子",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173200,
+  "bytes": 8,
+  "text": "神道見習",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173212,
+  "bytes": 8,
+  "text": "大光明天",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173224,
+  "bytes": 12,
+  "text": "天界の光天女",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173240,
+  "bytes": 10,
+  "text": "九天の聖女",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173252,
+  "bytes": 10,
+  "text": "傾国の美女",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173264,
+  "bytes": 10,
+  "text": "乱世の静淑",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173276,
+  "bytes": 10,
+  "text": "戦場の芙蓉",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173288,
+  "bytes": 12,
+  "text": "小谷の白百合",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173304,
+  "bytes": 10,
+  "text": "三法荒軍神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173316,
+  "bytes": 4,
+  "text": "軍神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173324,
+  "bytes": 10,
+  "text": "天下の聖将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173336,
+  "bytes": 12,
+  "text": "毘沙門の権化",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173352,
+  "bytes": 8,
+  "text": "越後の龍",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173364,
+  "bytes": 10,
+  "text": "北国の義将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173376,
+  "bytes": 10,
+  "text": "春日の信士",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173388,
+  "bytes": 12,
+  "text": "戦乱の大宰相",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173404,
+  "bytes": 10,
+  "text": "治乱の宰相",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173416,
+  "bytes": 8,
+  "text": "仁君賢者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173428,
+  "bytes": 10,
+  "text": "智将日向守",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173440,
+  "bytes": 12,
+  "text": "礼節の貴公子",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173456,
+  "bytes": 8,
+  "text": "青雲の士",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173468,
+  "bytes": 10,
+  "text": "土岐の名門",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173480,
+  "bytes": 8,
+  "text": "夢幻魔王",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173492,
+  "bytes": 10,
+  "text": "乱世の覇王",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173504,
+  "bytes": 10,
+  "text": "常勝の悪鬼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173516,
+  "bytes": 6,
+  "text": "雨将軍",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173524,
+  "bytes": 12,
+  "text": "尾張のうつけ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173540,
+  "bytes": 12,
+  "text": "天下の大鬼神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173556,
+  "bytes": 10,
+  "text": "戦乱の鬼神",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173568,
+  "bytes": 8,
+  "text": "大武辺者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173580,
+  "bytes": 8,
+  "text": "放蕩無頼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173592,
+  "bytes": 10,
+  "text": "不敗の猛者",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173604,
+  "bytes": 10,
+  "text": "乱世の徒花",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173616,
+  "bytes": 12,
+  "text": "満天下の豪傑",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173632,
+  "bytes": 12,
+  "text": "日の本一の兵",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173648,
+  "bytes": 8,
+  "text": "仁義勇猛",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173660,
+  "bytes": 12,
+  "text": "兵乱の益荒男",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173676,
+  "bytes": 10,
+  "text": "紅威の勇将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173688,
+  "bytes": 10,
+  "text": "十勇士の長",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173700,
+  "bytes": 8,
+  "text": "暁の武士",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173712,
+  "bytes": 8,
+  "text": "美女連合",
+  "direct_ptr": true
+ },
+ {
+  "offset": 173724,
+  "bytes": 12,
+  "text": "羽柴・前田軍",
+  "direct_ptr": true
+ }
+]

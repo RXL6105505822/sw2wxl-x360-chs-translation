@@ -1,0 +1,8 @@
+entries changed by t2s: 0
+char map: []
+suspicious char counts: [('者', 87), ('海', 13), ('社', 8), ('徳', 5), ('権', 2)]
+== 者 [('0x1aca8', 'job:v3_merc_a', '按一定规则击破倾奇者。'), ('0x1ad0c', 'job:v3_merc_a', '在无限城上层击破大量敌兵，让倾奇者出现并击破。'), ('0x1ad8c', 'job:v3_merc_a', '守护我方武将，击破年轻勇将，并击破潜藏于暗处者。'), ('0x1b1bc', 'job:v3_merc_a', '完成作战，并迅速击破之后登场的忍者。'), ('0x1bf18', 'job:v3_merc_a', '与名震天下的强者一同单骑驰骋战场，\n两人合力击倒了上千敌军。\n'), ('0x1c0f0', 'job:v3_merc_b', '在与影武者对决时，未被迷惑，\n一击命中本体并将其击破。\n')]
+== 海 [('0x1ec68', 'job:v3_merc_c', '设法从海陆两面挟击织田军！\n维持士气，\n协力撑过敌军的攻击！'), ('0x24b04', 'job:geog', '海战'), ('0x29540', 'job:geog', '鸣海城'), ('0x296ac', 'job:geog', '海津城'), ('0x29800', 'job:geog', '海盗讨伐战'), ('0x29aec', 'job:geog', '海上战')]
+== 社 [('0x24650', 'job:geog', '柴田胜家画像（建勋神社藏）'), ('0x24764', 'job:geog', '溜涂棋石头札胸取二枚胴具足（上杉神社藏）'), ('0x24a0c', 'job:geog', '毗之旗（上杉神社藏）'), ('0x24a24', 'job:geog', '上杉谦信画像（上杉神社藏）'), ('0x2561c', 'job:terms_a', '请你帮忙建一下\n出云的神社吧。'), ('0x28a98', 'job:terms_b', '神社')]
+== 徳 [('0x2a840', 'auto:army_horse', '徳川军'), ('0x2c7c4', 'auto:generic_names', '氏徳'), ('0x2d5bc', 'auto:generic_names', '长徳'), ('0x2e954', 'auto:generic_names', '徳山'), ('0x2f414', 'auto:generic_names', '徳川')]
+== 権 [('0x3f59c', 'job:v3_sugo_a', 'E権'), ('0x3f5a0', 'job:v3_sugo_a', 'E権')]

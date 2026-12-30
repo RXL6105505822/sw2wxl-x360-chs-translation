@@ -1,0 +1,149 @@
+{
+ "positions": [
+  {
+   "block": 0,
+   "line": 0,
+   "text": "天正三年 (1575)，武田信玄逝世之后，",
+   "ink_top": 5,
+   "ink_left": 6,
+   "ink_right": 562,
+   "ink_height": 34
+  },
+  {
+   "block": 0,
+   "line": 1,
+   "text": "继承其衣钵的胜赖，",
+   "ink_top": 47,
+   "ink_left": 6,
+   "ink_right": 281,
+   "ink_height": 33
+  },
+  {
+   "block": 0,
+   "line": 2,
+   "text": "为实现其父的遗志而强行上洛。",
+   "ink_top": 89,
+   "ink_left": 6,
+   "ink_right": 446,
+   "ink_height": 34
+  },
+  {
+   "block": 1,
+   "line": 0,
+   "text": "对此，魔王‧织田信长，",
+   "ink_top": 173,
+   "ink_left": 6,
+   "ink_right": 323,
+   "ink_height": 34
+  },
+  {
+   "block": 1,
+   "line": 1,
+   "text": "则打算利用此机会消灭武田，",
+   "ink_top": 215,
+   "ink_left": 6,
+   "ink_right": 413,
+   "ink_height": 33
+  },
+  {
+   "block": 1,
+   "line": 2,
+   "text": "而于长筱摆阵等待其到来。",
+   "ink_top": 257,
+   "ink_left": 6,
+   "ink_right": 380,
+   "ink_height": 33
+  },
+  {
+   "block": 2,
+   "line": 0,
+   "text": "胜赖则是对织田军进行突击。",
+   "ink_top": 341,
+   "ink_left": 6,
+   "ink_right": 413,
+   "ink_height": 33
+  },
+  {
+   "block": 2,
+   "line": 1,
+   "text": "但是在等待武田军的，",
+   "ink_top": 383,
+   "ink_left": 6,
+   "ink_right": 314,
+   "ink_height": 33
+  },
+  {
+   "block": 2,
+   "line": 2,
+   "text": "则是三千把的铁炮。",
+   "ink_top": 425,
+   "ink_left": 6,
+   "ink_right": 281,
+   "ink_height": 33
+  },
+  {
+   "block": 3,
+   "line": 0,
+   "text": "在铁炮三段的一齐射击面前，",
+   "ink_top": 509,
+   "ink_left": 6,
+   "ink_right": 413,
+   "ink_height": 33
+  },
+  {
+   "block": 3,
+   "line": 1,
+   "text": "战国最强的武田骑马军团，",
+   "ink_top": 551,
+   "ink_left": 6,
+   "ink_right": 379,
+   "ink_height": 33
+  },
+  {
+   "block": 3,
+   "line": 2,
+   "text": "便毫无反抗余地地毁灭了。",
+   "ink_top": 593,
+   "ink_left": 6,
+   "ink_right": 380,
+   "ink_height": 33
+  },
+  {
+   "block": 4,
+   "line": 0,
+   "text": "这一天，武士的时代宣告终结。",
+   "ink_top": 677,
+   "ink_left": 6,
+   "ink_right": 446,
+   "ink_height": 33
+  },
+  {
+   "block": 4,
+   "line": 1,
+   "text": "而武田的猛将‧真田幸村的身影，",
+   "ink_top": 719,
+   "ink_left": 6,
+   "ink_right": 455,
+   "ink_height": 33
+  },
+  {
+   "block": 4,
+   "line": 2,
+   "text": "也在其中。",
+   "ink_top": 761,
+   "ink_left": 6,
+   "ink_right": 149,
+   "ink_height": 32
+  }
+ ],
+ "card": [
+  588,
+  1050
+ ],
+ "font": "C:/Windows/Fonts/msyhbd.ttc",
+ "font_size": 33,
+ "stroke_width": 2,
+ "max_ink_right": 562,
+ "min_ink_left": 6,
+ "last_ink_bottom": 793
+}

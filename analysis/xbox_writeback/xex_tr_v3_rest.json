@@ -1,0 +1,154 @@
+[
+ {
+  "offset": 97840,
+  "final_text": "存储设备已移除\n请选择要使用的存储设备"
+ },
+ {
+  "offset": 97920,
+  "final_text": "未选择存储设备\n要进行数据的保存、读取\n必须选择存储设备"
+ },
+ {
+  "offset": 98032,
+  "final_text": "没有存储设备\n要进行数据的保存、读取\n必须选择存储设备"
+ },
+ {
+  "offset": 98136,
+  "final_text": "已有两个以上的玩家设定档登录\n无法保存、读取数据"
+ },
+ {
+  "offset": 98232,
+  "final_text": "没有已登录的玩家设定档\n无法保存、读取数据"
+ },
+ {
+  "offset": 98320,
+  "final_text": "%6d连胜中"
+ },
+ {
+  "offset": 98332,
+  "final_text": "配置候选%d"
+ },
+ {
+  "offset": 98344,
+  "final_text": "将返回主菜单\n通行费和契约金将不予退还\n是否确定？"
+ },
+ {
+  "offset": 98424,
+  "final_text": "将返回主菜单\n是否确定？"
+ },
+ {
+  "offset": 107868,
+  "final_text": "已中止数据继承"
+ },
+ {
+  "offset": 107904,
+  "final_text": "继承『战国无双２』的数据\n创建『战国无双２　猛将传』专用数据\n要继承哪份数据？\n　（中止继承）\n编号　　　　可使用武将　　总游玩时间"
+ },
+ {
+  "offset": 108076,
+  "final_text": "无法再获得更多%s"
+ },
+ {
+  "offset": 108104,
+  "final_text": "获得了%s"
+ },
+ {
+  "offset": 108128,
+  "final_text": "我方武将倒戈之前，迅速击破大量敌兵，并迅速压制大量敌砦。"
+ },
+ {
+  "offset": 177204,
+  "final_text": "神剑卡姆多"
+ },
+ {
+  "offset": 178612,
+  "final_text": "压切长谷部"
+ },
+ {
+  "offset": 179316,
+  "final_text": "立志之才"
+ },
+ {
+  "offset": 179344,
+  "final_text": "指南之才"
+ },
+ {
+  "offset": 179372,
+  "final_text": "开运之才"
+ },
+ {
+  "offset": 179400,
+  "final_text": "飞天之才"
+ },
+ {
+  "offset": 179432,
+  "final_text": "俊足之才"
+ },
+ {
+  "offset": 179460,
+  "final_text": "骑战之才"
+ },
+ {
+  "offset": 179488,
+  "final_text": "坚守之才"
+ },
+ {
+  "offset": 179516,
+  "final_text": "猛攻之才"
+ },
+ {
+  "offset": 179544,
+  "final_text": "练心之才"
+ },
+ {
+  "offset": 179572,
+  "final_text": "锻身之才"
+ },
+ {
+  "offset": 179600,
+  "final_text": "英杰之技"
+ },
+ {
+  "offset": 179624,
+  "final_text": "指南之技"
+ },
+ {
+  "offset": 179652,
+  "final_text": "开运之技"
+ },
+ {
+  "offset": 179676,
+  "final_text": "飞天之技"
+ },
+ {
+  "offset": 179704,
+  "final_text": "俊足之技"
+ },
+ {
+  "offset": 179728,
+  "final_text": "骑战之技"
+ },
+ {
+  "offset": 179756,
+  "final_text": "坚守之技"
+ },
+ {
+  "offset": 179784,
+  "final_text": "猛攻之技"
+ },
+ {
+  "offset": 179812,
+  "final_text": "练心之技"
+ },
+ {
+  "offset": 179840,
+  "final_text": "锻身之技"
+ },
+ {
+  "offset": 180348,
+  "final_text": "阿通"
+ },
+ {
+  "offset": 181224,
+  "final_text": "阿松"
+ }
+]

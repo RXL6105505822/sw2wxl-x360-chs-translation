@@ -1,0 +1,138 @@
+{
+  "translations": 4308,
+  "applied": 4308,
+  "direct_pointer_null_padding": 4304,
+  "space_padding": 4,
+  "reading_slot_extensions": 183,
+  "reading_padding_bytes_used": 199,
+  "identical_overlaps": [
+    {
+      "first": 122872,
+      "second": 122880,
+      "bytes": 16
+    }
+  ],
+  "errors": [],
+  "sample": [
+    {
+      "offset": 97352,
+      "original": "対戦相手が『戦国無双２』を使用\nしているため、『戦国無双２　猛\n将伝』で追加されたキャラクター\nは選択できません",
+      "final": "由于对战对手正在使用\n『战国无双２』，所以\n『战国无双２　猛将传』中新增的\n角色将无法选择。",
+      "direct_ptr": true
+    },
+    {
+      "offset": 97464,
+      "original": "ゲーマー プロフィールが変更されました\nタイトル画面に戻ります",
+      "final": "玩家设定档已变更\n将返回标题画面",
+      "direct_ptr": true
+    },
+    {
+      "offset": 97528,
+      "original": "ストレージ機器が選択されていませんが\nよろしいですか？\nデータのセーブ・ロードをするには\nストレージ機器を選択する必要があります",
+      "final": "虽未选择存储设备，\n是否确定？\n要进行数据的储存和载入，\n必须选择存储设备。",
+      "direct_ptr": true
+    },
+    {
+      "offset": 97656,
+      "original": "ストレージ機器の選択・変更は\n各種設定のセーブ／ロード画面で行えます",
+      "final": "存储设备的选择、变更\n可在各种设定的储存／载入画面进行",
+      "direct_ptr": true
+    },
+    {
+      "offset": 97728,
+      "original": "ストレージ機器が取り外されました\nデータの保存・読み込みをするには\nストレージ機器を選択する必要があります",
+      "final": "存储设备已移除\n要进行数据的保存、读取\n必须选择存储设备",
+      "direct_ptr": true
+    },
+    {
+      "offset": 97840,
+      "original": "ストレージ機器が取り外されました\n使用するストレージ機器を選択してください",
+      "final": "存储设备已移除\n请选择要使用的存储设备",
+      "direct_ptr": true
+    },
+    {
+      "offset": 97920,
+      "original": "ストレージ機器が選択されていません\nデータの保存・読み込みをするには\nストレージ機器を選択する必要があります",
+      "final": "未选择存储设备\n要进行数据的保存、读取\n必须选择存储设备",
+      "direct_ptr": true
+    },
+    {
+      "offset": 98032,
+      "original": "ストレージ機器がありません\nデータの保存・読み込みをするには\nストレージ機器を選択する必要があります",
+      "final": "没有存储设备\n要进行数据的保存、读取\n必须选择存储设备",
+      "direct_ptr": true
+    },
+    {
+      "offset": 98136,
+      "original": "２つ以上のゲーマー プロフィールでサインインしています\nデータの保存・読み込みはできません",
+      "final": "已有两个以上的玩家设定档登录\n无法保存、读取数据",
+      "direct_ptr": true
+    },
+    {
+      "offset": 98232,
+      "original": "サインインしているゲーマー プロフィールがありません\nデータの保存・読み込みはできません",
+      "final": "没有已登录的玩家设定档\n无法保存、读取数据",
+      "direct_ptr": true
+    },
+    {
+      "offset": 98320,
+      "original": "%6d連勝中",
+      "final": "%6d连胜中",
+      "direct_ptr": true
+    },
+    {
+      "offset": 98332,
+      "original": "配置候補%d",
+      "final": "配置候选%d",
+      "direct_ptr": true
+    },
+    {
+      "offset": 98344,
+      "original": "メインメニューに戻ります\n通行料や契約金は払い戻しされませんが\nよろしいですか？",
+      "final": "将返回主菜单\n通行费和契约金将不予退还\n是否确定？",
+      "direct_ptr": true
+    },
+    {
+      "offset": 98424,
+      "original": "メインメニューに戻ります\nよろしいですか？",
+      "final": "将返回主菜单\n是否确定？",
+      "direct_ptr": true
+    },
+    {
+      "offset": 100632,
+      "original": "柴田勝家",
+      "final": "柴田胜家",
+      "direct_ptr": true
+    },
+    {
+      "offset": 100644,
+      "original": "佐々木小次郎",
+      "final": "佐佐木小次郎",
+      "direct_ptr": true
+    },
+    {
+      "offset": 100660,
+      "original": "今川義元",
+      "final": "今川义元",
+      "direct_ptr": true
+    },
+    {
+      "offset": 100672,
+      "original": "ガラシャ",
+      "final": "伽罗奢",
+      "direct_ptr": true
+    },
+    {
+      "offset": 100684,
+      "original": "長宗我部元親",
+      "final": "长宗我部元亲",
+      "direct_ptr": true
+    },
+    {
+      "offset": 100700,
+      "original": "前田利家",
+      "final": "前田利家",
+      "direct_ptr": true
+    }
+  ]
+}

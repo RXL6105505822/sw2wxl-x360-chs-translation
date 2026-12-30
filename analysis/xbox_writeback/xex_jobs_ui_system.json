@@ -1,0 +1,620 @@
+[
+ {
+  "offset": 97352,
+  "bytes": 109,
+  "text": "対戦相手が『戦国無双２』を使用\\\nしているため、『戦国無双２　猛\\\n将伝』で追加されたキャラクター\\\nは選択できません",
+  "direct_ptr": true
+ },
+ {
+  "offset": 97464,
+  "bytes": 60,
+  "text": "ゲーマー プロフィールが変更されました\\\nタイトル画面に戻ります",
+  "direct_ptr": true
+ },
+ {
+  "offset": 97528,
+  "bytes": 125,
+  "text": "ストレージ機器が選択されていませんが\\\nよろしいですか？\\\nデータのセーブ・ロードをするには\\\nストレージ機器を選択する必要があります",
+  "direct_ptr": true
+ },
+ {
+  "offset": 97656,
+  "bytes": 67,
+  "text": "ストレージ機器の選択・変更は\\\n各種設定のセーブ／ロード画面で行えます",
+  "direct_ptr": true
+ },
+ {
+  "offset": 97728,
+  "bytes": 104,
+  "text": "ストレージ機器が取り外されました\\\nデータの保存・読み込みをするには\\\nストレージ機器を選択する必要があります",
+  "direct_ptr": true
+ },
+ {
+  "offset": 139560,
+  "bytes": 26,
+  "text": "ここまでをセーブしますか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 139592,
+  "bytes": 82,
+  "text": "傭兵演武を選択した場合\\\n他の演武の中断データは破棄されます\\\n開始してよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 139676,
+  "bytes": 38,
+  "text": "最強武器を破棄しますがよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 139716,
+  "bytes": 33,
+  "text": "[04%s外伝]\\\nが選択可能になりました",
+  "direct_ptr": true
+ },
+ {
+  "offset": 139752,
+  "bytes": 96,
+  "text": "この画面ではよろず屋を選択できます\\\nよろず屋ではゲーム中に集めたお金で\\\n買い物をすることができます",
+  "direct_ptr": true
+ },
+ {
+  "offset": 139852,
+  "bytes": 29,
+  "text": "[16%s]\\\nが使用可能になりました",
+  "direct_ptr": true
+ },
+ {
+  "offset": 139888,
+  "bytes": 142,
+  "text": "特典獲得後にメインメニューの「再開」を選択する\\\nと特典の獲得が解除されます\\\n中断データが存在する状態でMobileJOYを\\\nご利用になる際はご注意ください",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140032,
+  "bytes": 53,
+  "text": "現在のMobileJOYキーは\\\n無効になります\\\nよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140088,
+  "bytes": 73,
+  "text": "現在のMobileJOYキーは\\\n無効になり、データは保存されません\\\nよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140168,
+  "bytes": 79,
+  "text": "保存しないとMobileJOYキーが\\\n更新されず、データは保存されません\\\nよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140248,
+  "bytes": 49,
+  "text": "現在のMobileJOYキーを\\\n保存します\\\nよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140300,
+  "bytes": 59,
+  "text": "MobileJOYキーを更新して\\\nデータを保存します\\\nよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140360,
+  "bytes": 26,
+  "text": "パスワードが間違っています",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140388,
+  "bytes": 52,
+  "text": "中断データがあるためMobileJOYを\\\n行うことはできません",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140444,
+  "bytes": 26,
+  "text": "これ以上お金を増やせません",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140472,
+  "bytes": 22,
+  "text": "お金を%s両獲得しました",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140496,
+  "bytes": 24,
+  "text": "%sはすでに雇用しています",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140528,
+  "bytes": 69,
+  "text": "%sが雇用可能になりました\\\nよろず屋の護衛武将雇用画面で確認してください",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140600,
+  "bytes": 22,
+  "text": "%sはすでに使用可能です",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140624,
+  "bytes": 24,
+  "text": "%sが使用可能になりました",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140656,
+  "bytes": 91,
+  "text": "メインメニューに戻ります\\\n途中保存していない場合、\\\nデータは保存されませんが\\\nよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140748,
+  "bytes": 24,
+  "text": "戦国事典を終了しますか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140776,
+  "bytes": 41,
+  "text": "中断データを無効化します\\\nよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140820,
+  "bytes": 22,
+  "text": "中断データはありません",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140844,
+  "bytes": 26,
+  "text": "中断データを無効化しました",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140872,
+  "bytes": 22,
+  "text": "能力を初期化しますか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140896,
+  "bytes": 43,
+  "text": "ここまでをセーブして\\\n無限城を中断しますか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140940,
+  "bytes": 30,
+  "text": "無限城の記録をセーブしますか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140972,
+  "bytes": 16,
+  "text": "セーブしますか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 140992,
+  "bytes": 37,
+  "text": "前の画面に戻りますが\\\nよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 141032,
+  "bytes": 76,
+  "text": "双六を選択した場合\\\n現在ある中断データは破棄されます\\\n開始してよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 141112,
+  "bytes": 78,
+  "text": "無限城を選択した場合\\\n現在ある中断データは破棄されます\\\n開始してよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 141192,
+  "bytes": 80,
+  "text": "模擬演武を選択した場合\\\n現在ある中断データは破棄されます\\\n開始してよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 141280,
+  "bytes": 80,
+  "text": "無双演武を選択した場合\\\n現在ある中断データは破棄されます\\\n開始してよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 141368,
+  "bytes": 82,
+  "text": "この状態から無限城を再開します\\\n次の%d階への通行料が%d両かかります\\\nよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 141456,
+  "bytes": 92,
+  "text": "この状態から無限城を再開します\\\n再開時には、現在ある中断データは破棄されます\\\nよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 141552,
+  "bytes": 49,
+  "text": "この状態から模擬演武を再開します\\\nよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 141604,
+  "bytes": 49,
+  "text": "この状態から無双演武を再開します\\\nよろしいですか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 141656,
+  "bytes": 71,
+  "text": "データのセーブ・ロードをするには\\\nストレージ機器を選択する必要があります",
+  "direct_ptr": true
+ },
+ {
+  "offset": 141728,
+  "bytes": 25,
+  "text": "\\\n（ストレージ機器変更）",
+  "direct_ptr": true
+ },
+ {
+  "offset": 141756,
+  "bytes": 30,
+  "text": "ロードする箇所を選んでください",
+  "direct_ptr": true
+ },
+ {
+  "offset": 141788,
+  "bytes": 30,
+  "text": "セーブする箇所を選んでください",
+  "direct_ptr": true
+ },
+ {
+  "offset": 141820,
+  "bytes": 53,
+  "text": "どのデータで開始しますか？\\\n　　　　　　（新規開始）",
+  "direct_ptr": true
+ },
+ {
+  "offset": 141876,
+  "bytes": 30,
+  "text": "##DEVICE##をセットしてください",
+  "direct_ptr": true
+ },
+ {
+  "offset": 141908,
+  "bytes": 28,
+  "text": "データのセーブに失敗しました",
+  "direct_ptr": true
+ },
+ {
+  "offset": 141944,
+  "bytes": 63,
+  "text": "##DEVICE##に\\\n『戦国無双２　猛将伝』のデータを新規作成しますか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 142008,
+  "bytes": 61,
+  "text": "新規データを作成していませんが\\\nこのままゲームを開始しますか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 142072,
+  "bytes": 12,
+  "text": "空き容量不足",
+  "direct_ptr": true
+ },
+ {
+  "offset": 142088,
+  "bytes": 8,
+  "text": "新規作成",
+  "direct_ptr": true
+ },
+ {
+  "offset": 142100,
+  "bytes": 20,
+  "text": "データが壊れています",
+  "direct_ptr": true
+ },
+ {
+  "offset": 142124,
+  "bytes": 18,
+  "text": "データがありません",
+  "direct_ptr": true
+ },
+ {
+  "offset": 142144,
+  "bytes": 69,
+  "text": "ロードする箇所を選んでください\\\n番号　使用可能武将　　　　総プレイ時間",
+  "direct_ptr": true
+ },
+ {
+  "offset": 142216,
+  "bytes": 69,
+  "text": "セーブする箇所を選んでください\\\n番号　使用可能武将　　　　総プレイ時間",
+  "direct_ptr": true
+ },
+ {
+  "offset": 142288,
+  "bytes": 112,
+  "text": "ロードする箇所を選んでください\\\n（新規開始　戦国無双２データ引き継ぎ）\\\n番号　使用可能武将　　　　総プレイ時間",
+  "direct_ptr": true
+ },
+ {
+  "offset": 142408,
+  "bytes": 151,
+  "text": "アクションゲーム初心者の方は\\\n難易度を「やさしい」にして遊ぶことをお勧めします\\\n難易度「やさしい」でゲームを開始しますか？\\\n（難易度は途中で変更できます）",
+  "direct_ptr": true
+ },
+ {
+  "offset": 142560,
+  "bytes": 106,
+  "text": "##DEVICE##の\\\n『戦国無双２』のデータが壊れています\\\n『戦国無双２　猛将伝』にデータを反映することが出来ません",
+  "direct_ptr": true
+ },
+ {
+  "offset": 142672,
+  "bytes": 175,
+  "text": "##DEVICE##に\\\n『戦国無双２』のデータがあると\\\nキャラクター成長、技能、武器、\\\n護衛武将、軍馬、お金などのデータを反映した\\\n『戦国無双２　猛将伝』用のデータを\\\n作成することができます",
+  "direct_ptr": true
+ },
+ {
+  "offset": 142848,
+  "bytes": 37,
+  "text": "##DEVICE##の\\\n空き容量が不足しています",
+  "direct_ptr": true
+ },
+ {
+  "offset": 142888,
+  "bytes": 71,
+  "text": "%s\\\n『戦国無双２　猛将伝』のデータをセーブするには\\\n%dＫＢ以上必要です\\\n%s",
+  "direct_ptr": true
+ },
+ {
+  "offset": 142960,
+  "bytes": 53,
+  "text": "このままではセーブできませんが\\\nゲームを開始しますか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143016,
+  "bytes": 32,
+  "text": "\\\n##DEVICE##を\\\nセットしてください",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143052,
+  "bytes": 31,
+  "text": "\\\n本体の電源を切らないでください",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143084,
+  "bytes": 17,
+  "text": "\\\nロードしますか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143104,
+  "bytes": 17,
+  "text": "\\\n上書きしますか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143124,
+  "bytes": 19,
+  "text": "\\\n新規作成しますか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143144,
+  "bytes": 39,
+  "text": "\\\nフォーマットしてデータを作成しますか？",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143184,
+  "bytes": 33,
+  "text": "##DEVICE##が\\\nセットされていません",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143220,
+  "bytes": 25,
+  "text": "##DEVICE##が\\\n壊れています",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143248,
+  "bytes": 14,
+  "text": "ロード中・・・",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143264,
+  "bytes": 47,
+  "text": "保存しています。\\\n本体の電源を切らないでください",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143312,
+  "bytes": 31,
+  "text": "##DEVICE##を\\\nフォーマット中です",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143344,
+  "bytes": 34,
+  "text": "この番号の箇所にはデータがあります",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143380,
+  "bytes": 36,
+  "text": "この番号の箇所にはデータがありません",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143420,
+  "bytes": 55,
+  "text": "##DEVICE##に\\\n『戦国無双２　猛将伝』のデータがありません",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143476,
+  "bytes": 39,
+  "text": "##DEVICE##が\\\nフォーマットされていません",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143520,
+  "bytes": 63,
+  "text": "データのロードに失敗しました\\\nデータが壊れている可能性があります",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143584,
+  "bytes": 74,
+  "text": "データのセーブに失敗しました\\\nセーブ用ファイルが壊れている\\\n可能性があります",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143660,
+  "bytes": 26,
+  "text": "ロードをキャンセルしました",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143688,
+  "bytes": 26,
+  "text": "セーブをキャンセルしました",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143716,
+  "bytes": 32,
+  "text": "フォーマットをキャンセルしました",
+  "direct_ptr": true
+ },
+ {
+  "offset": 143752,
+  "bytes": 74,
+  "text": "##DEVICE##の\\\n『戦国無双２　猛将伝』のデータが壊れています\\\nセーブできません",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224200,
+  "bytes": 12,
+  "text": "第二秘蔵武器",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224216,
+  "bytes": 12,
+  "text": "第一秘蔵武器",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224232,
+  "bytes": 2,
+  "text": "秒",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224236,
+  "bytes": 15,
+  "text": "獲得合計　%4d両",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224276,
+  "bytes": 15,
+  "text": "上納金　　%4d両",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224292,
+  "bytes": 15,
+  "text": "俸禄　　　%4d両",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224308,
+  "bytes": 14,
+  "text": "レベルアップ！",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224324,
+  "bytes": 4,
+  "text": "賞金",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224332,
+  "bytes": 4,
+  "text": "得点",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224340,
+  "bytes": 5,
+  "text": "%6d両",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224348,
+  "bytes": 8,
+  "text": "　　なし",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224360,
+  "bytes": 14,
+  "text": "D\\\nーーーーーー",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224376,
+  "bytes": 14,
+  "text": "C\\\nーーーーーー",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224392,
+  "bytes": 14,
+  "text": "B\\\nーーーーーー",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224408,
+  "bytes": 14,
+  "text": "A\\\nーーーーーー",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224424,
+  "bytes": 14,
+  "text": "S\\\nーーーーーー",
+  "direct_ptr": true
+ },
+ {
+  "offset": 224440,
+  "bytes": 6,
+  "text": "%sの章",
+  "direct_ptr": true
+ }
+]

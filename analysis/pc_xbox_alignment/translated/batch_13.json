@@ -1,0 +1,1605 @@
+{
+ "batch": "batch_13.json",
+ "translations": [
+  {
+   "unit_id": "T03487",
+   "translation": "00下…下次…见面时再一起好好踢蹴鞠吧…"
+  },
+  {
+   "unit_id": "T03488",
+   "translation": "00都伤痕累累了，还硬是贯彻着求道精神…！"
+  },
+  {
+   "unit_id": "T03489",
+   "translation": "00球与剑…虽然道路不同，也让人肃然起敬…"
+  },
+  {
+   "unit_id": "T03490",
+   "translation": "00就让你见识一下我们团结的力量"
+  },
+  {
+   "unit_id": "T03491",
+   "translation": "00开什么玩笑？　真好笑"
+  },
+  {
+   "unit_id": "T03492",
+   "translation": "00秀、秀秋不想跟光秀一起被干掉"
+  },
+  {
+   "unit_id": "T03493",
+   "translation": "00我从此就站在小次郎大人这边了！"
+  },
+  {
+   "unit_id": "T03494",
+   "translation": "00小次郎大人　我从此就站在阁下这边了"
+  },
+  {
+   "unit_id": "T03495",
+   "translation": "00光秀大人，抱歉了"
+  },
+  {
+   "unit_id": "T03496",
+   "translation": "00居然被所有人背叛…"
+  },
+  {
+   "unit_id": "T03497",
+   "translation": "00真悲哀啊…真不该相信别人"
+  },
+  {
+   "unit_id": "T03498",
+   "translation": "00把大家全都砍了还省事呢"
+  },
+  {
+   "unit_id": "T03499",
+   "translation": "00想跟我打？　笑话！"
+  },
+  {
+   "unit_id": "T03500",
+   "translation": "00我就让你真的笑不出来"
+  },
+  {
+   "unit_id": "T03501",
+   "translation": "00你以为我会轻易被干掉吗"
+  },
+  {
+   "unit_id": "T03502",
+   "translation": "00…话虽这么说，你倒是轻轻松松就攻过来了呢"
+  },
+  {
+   "unit_id": "T03503",
+   "translation": "00抱歉啦，那是替身！"
+  },
+  {
+   "unit_id": "T03504",
+   "translation": "00放马过来　看我把你打回去"
+  },
+  {
+   "unit_id": "T03505",
+   "translation": "00交给我吧，柴田大人请退下"
+  },
+  {
+   "unit_id": "T03506",
+   "translation": "00岂能交给你！"
+  },
+  {
+   "unit_id": "T03507",
+   "translation": "00对手是那个胜家和秀吉吗"
+  },
+  {
+   "unit_id": "T03508",
+   "translation": "00不过嘛，我们这边可是有两位最强的剑豪呢"
+  },
+  {
+   "unit_id": "T03509",
+   "translation": "00我们俩联手，简直跟犯规没两样啊"
+  },
+  {
+   "unit_id": "T03510",
+   "translation": "00是啊，武藏"
+  },
+  {
+   "unit_id": "T03511",
+   "translation": "00这家伙是我的猎物！"
+  },
+  {
+   "unit_id": "T03512",
+   "translation": "00你的剑…真强啊！"
+  },
+  {
+   "unit_id": "T03513",
+   "translation": "00你的剑也是…看着就让人兴奋得发抖呢"
+  },
+  {
+   "unit_id": "T03514",
+   "translation": "00总觉得砍起来不过瘾呢"
+  },
+  {
+   "unit_id": "T03515",
+   "translation": "00没人能敌得过我们！"
+  },
+  {
+   "unit_id": "T03516",
+   "translation": "00净是这种对手，可满足不了我啊"
+  },
+  {
+   "unit_id": "T03517",
+   "translation": "00果然对我来说…"
+  },
+  {
+   "unit_id": "T03518",
+   "translation": "00把垫场的强者们砍完之后，压轴的登场了"
+  },
+  {
+   "unit_id": "T03519",
+   "translation": "00好强的压迫感…值得一砍"
+  },
+  {
+   "unit_id": "T03520",
+   "translation": "00武藏，一起打倒这个魔王吧"
+  },
+  {
+   "unit_id": "T03521",
+   "translation": "00好！　交给我吧！"
+  },
+  {
+   "unit_id": "T03522",
+   "translation": "00好像差不多都打倒了"
+  },
+  {
+   "unit_id": "T03523",
+   "translation": "00嗯…　武藏，有件事我想清楚了"
+  },
+  {
+   "unit_id": "T03524",
+   "translation": "00果然我…不砍了你，就没法满足！"
+  },
+  {
+   "unit_id": "T03525",
+   "translation": "00我真正想砍的，只有你"
+  },
+  {
+   "unit_id": "T03526",
+   "translation": "00是吗…那别再砍别的家伙了"
+  },
+  {
+   "unit_id": "T03527",
+   "translation": "00又来啊…真拿你没办法，我就陪你打一场！"
+  },
+  {
+   "unit_id": "T03528",
+   "translation": "00武藏，我们再一决高下吧…说定了"
+  },
+  {
+   "unit_id": "T03529",
+   "translation": "00也就是说，杀人的剑，赢不了救人的剑"
+  },
+  {
+   "unit_id": "T03530",
+   "translation": "00我竟然…会被打败"
+  },
+  {
+   "unit_id": "T03531",
+   "translation": "00我赢了…可是没有武藏，总觉得不够尽兴"
+  },
+  {
+   "unit_id": "T03532",
+   "translation": "00小次郎，吃点东西吧　这样下去你会累垮的"
+  },
+  {
+   "unit_id": "T03533",
+   "translation": "00真有两下子，小次郎…我也燃起来了！"
+  },
+  {
+   "unit_id": "T03534",
+   "translation": "00天下无双的是本大爷　小次郎，我可不能输给你"
+  },
+  {
+   "unit_id": "T03535",
+   "translation": "00你这家伙，真强…但我更强！"
+  },
+  {
+   "unit_id": "T03536",
+   "translation": "00小次郎，你很努力嘛！　这是奖励，来，吃吧！"
+  },
+  {
+   "unit_id": "T03537",
+   "translation": "00你看你看，我砍了这么多哦！　你也加油！"
+  },
+  {
+   "unit_id": "T03538",
+   "translation": "00挺能干的嘛…我也提起劲来吧"
+  },
+  {
+   "unit_id": "T03539",
+   "translation": "00亲自压制全部四座砦！"
+  },
+  {
+   "unit_id": "T03540",
+   "translation": "00压制全部四座砦！"
+  },
+  {
+   "unit_id": "T03541",
+   "translation": "00因[01柴田军]进军，放弃压制砦！"
+  },
+  {
+   "unit_id": "T03542",
+   "translation": "00在四座砦中，压制数量要超过[03加藤]、[03福岛]！"
+  },
+  {
+   "unit_id": "T03543",
+   "translation": "00击破[01德山秀现]，压制[02南砦]！"
+  },
+  {
+   "unit_id": "T03544",
+   "translation": "00击破[01原长赖]，压制[02东砦]！"
+  },
+  {
+   "unit_id": "T03545",
+   "translation": "00击破[01不破胜光]，压制[02西砦]！"
+  },
+  {
+   "unit_id": "T03546",
+   "translation": "00击破[01金森长近]，压制[02北砦]！"
+  },
+  {
+   "unit_id": "T03547",
+   "translation": "00[01前田利家]撤退！"
+  },
+  {
+   "unit_id": "T03548",
+   "translation": "32火速前往救援[03我方]本阵！"
+  },
+  {
+   "unit_id": "T03549",
+   "translation": "00打倒[01前田军]，防卫[03我方]本阵！"
+  },
+  {
+   "unit_id": "T03550",
+   "translation": "00击破[04直江兼续]，展现自己的义！"
+  },
+  {
+   "unit_id": "T03551",
+   "translation": "00[01柴田军]阵门开启！"
+  },
+  {
+   "unit_id": "T03552",
+   "translation": "32[01佐久间盛政]侵入[03我方]本阵！"
+  },
+  {
+   "unit_id": "T03553",
+   "translation": "32[01山路将监]侵入[03我方]本阵！"
+  },
+  {
+   "unit_id": "T03554",
+   "translation": "32[01柴田胜政]侵入[03我方]本阵！"
+  },
+  {
+   "unit_id": "T03555",
+   "translation": "32[01前田利家]侵入[03我方]本阵！"
+  },
+  {
+   "unit_id": "T03556",
+   "translation": "32[01前田利长]侵入[03我方]本阵！"
+  },
+  {
+   "unit_id": "T03557",
+   "translation": "32[01前田庆次]侵入[03我方]本阵！"
+  },
+  {
+   "unit_id": "T03558",
+   "translation": "32[01佐久间盛政]与[03羽柴秀吉]军团开始战斗！"
+  },
+  {
+   "unit_id": "T03559",
+   "translation": "32[01山路将监]与[03羽柴秀吉]军团开始战斗！"
+  },
+  {
+   "unit_id": "T03560",
+   "translation": "32[01柴田胜政]与[03羽柴秀吉]军团开始战斗！"
+  },
+  {
+   "unit_id": "T03561",
+   "translation": "32[01前田利家]与[03羽柴秀吉]军团开始战斗！"
+  },
+  {
+   "unit_id": "T03562",
+   "translation": "32[01前田利长]与[03羽柴秀吉]军团开始战斗！"
+  },
+  {
+   "unit_id": "T03563",
+   "translation": "32[01前田庆次]与[03羽柴秀吉]军团开始战斗！"
+  },
+  {
+   "unit_id": "T03564",
+   "translation": "00柴田大人被利家大人称作叔父大人，是他敬爱之人"
+  },
+  {
+   "unit_id": "T03565",
+   "translation": "00那位柴田大人想必也不愿利家大人死…请三思"
+  },
+  {
+   "unit_id": "T03566",
+   "translation": "00叔父大人！　我还是没法同朋友…同秀吉交战！"
+  },
+  {
+   "unit_id": "T03567",
+   "translation": "00利家…好　至今为止的事，多谢你了！"
+  },
+  {
+   "unit_id": "T03568",
+   "translation": "00叔父大人…对不住了…"
+  },
+  {
+   "unit_id": "T03569",
+   "translation": "00[03浅井长政]向本阵后退！"
+  },
+  {
+   "unit_id": "T03570",
+   "translation": "32[01森兰丸]出现！"
+  },
+  {
+   "unit_id": "T03571",
+   "translation": "32[04森兰丸]出现！"
+  },
+  {
+   "unit_id": "T03572",
+   "translation": "00击破[01浓姬]，决出[02真正的天下第一美女]！"
+  },
+  {
+   "unit_id": "T03573",
+   "translation": "00[03浅井长政]撤退！"
+  },
+  {
+   "unit_id": "T03574",
+   "translation": "00别让[03织田信长]败走！"
+  },
+  {
+   "unit_id": "T03575",
+   "translation": "32[01浅井长政]猛攻[03%s]！"
+  },
+  {
+   "unit_id": "T03576",
+   "translation": "00击破[04%s]，让人见识[03浓姬]的美貌！"
+  },
+  {
+   "unit_id": "T03577",
+   "translation": "00击破[01浅井长政]，救援[03○○]！"
+  },
+  {
+   "unit_id": "T03578",
+   "translation": "00救援[03○○]！"
+  },
+  {
+   "unit_id": "T03579",
+   "translation": "00成功救援[03○○]！"
+  },
+  {
+   "unit_id": "T03580",
+   "translation": "00[03○○]撤退！"
+  },
+  {
+   "unit_id": "T03581",
+   "translation": "00击破[01石田三成]，恢复与[03朝仓军]的协作！"
+  },
+  {
+   "unit_id": "T03582",
+   "translation": "00恢复与[03朝仓军]的协作！"
+  },
+  {
+   "unit_id": "T03583",
+   "translation": "11成功恢复与[03朝仓军]的协作！"
+  },
+  {
+   "unit_id": "T03584",
+   "translation": "32[01朝仓军]开始攻击[03浅井军]！"
+  },
+  {
+   "unit_id": "T03585",
+   "translation": "00[03浅井军]中止恢复与[03朝仓军]的协作！"
+  },
+  {
+   "unit_id": "T03586",
+   "translation": "00阻止[01岛左进]侵入[03浅井]本阵！"
+  },
+  {
+   "unit_id": "T03587",
+   "translation": "11成功阻止[01岛左进]侵入[03浅井]本阵！"
+  },
+  {
+   "unit_id": "T03588",
+   "translation": "00阻止[01柴田军]侵入[03朝仓]本阵！"
+  },
+  {
+   "unit_id": "T03589",
+   "translation": "11成功阻止[01柴田军]侵入[03朝仓]本阵！"
+  },
+  {
+   "unit_id": "T03590",
+   "translation": "11成功击破[01柴田胜家]！"
+  },
+  {
+   "unit_id": "T03591",
+   "translation": "00[01西砦]所有门开启！"
+  },
+  {
+   "unit_id": "T03592",
+   "translation": "00与[03高山重友]一同压制砦！"
+  },
+  {
+   "unit_id": "T03593",
+   "translation": "00成功压制[02权现坂砦]！"
+  },
+  {
+   "unit_id": "T03594",
+   "translation": "00放弃压制[02权现坂砦]！"
+  },
+  {
+   "unit_id": "T03595",
+   "translation": "00[03高山重友]乘势继续进军！"
+  },
+  {
+   "unit_id": "T03596",
+   "translation": "00中央的[01敌军]开始进军！"
+  },
+  {
+   "unit_id": "T03597",
+   "translation": "00[03羽柴军]东侧攻略部队开始进军！"
+  },
+  {
+   "unit_id": "T03598",
+   "translation": "00[03高山重友]军团开始向[02权现坂砦]进军！"
+  },
+  {
+   "unit_id": "T03599",
+   "translation": "11[03高山重友]军团士气上升！"
+  },
+  {
+   "unit_id": "T03600",
+   "translation": "11[03中川清秀]军团士气上升！"
+  },
+  {
+   "unit_id": "T03601",
+   "translation": "00防卫[02大岩山砦]！"
+  },
+  {
+   "unit_id": "T03602",
+   "translation": "00成功防卫[02大岩山砦]！"
+  },
+  {
+   "unit_id": "T03603",
+   "translation": "00放弃防卫[02大岩山砦]！"
+  },
+  {
+   "unit_id": "T03604",
+   "translation": "00[03中川清秀]乘势进军！"
+  },
+  {
+   "unit_id": "T03605",
+   "translation": "32[02大岩山砦]沦陷！"
+  },
+  {
+   "unit_id": "T03606",
+   "translation": "11东侧战线进军顺利！"
+  },
+  {
+   "unit_id": "T03607",
+   "translation": "00[03石田三成]军团停止进军！"
+  },
+  {
+   "unit_id": "T03608",
+   "translation": "32东侧战线告急！"
+  },
+  {
+   "unit_id": "T03609",
+   "translation": "32[03山路将监]趁乱倒戈加入[01柴田军]！"
+  },
+  {
+   "unit_id": "T03610",
+   "translation": "32[03山路将监]响应伏兵，倒戈加入[01柴田军]！"
+  },
+  {
+   "unit_id": "T03611",
+   "translation": "32[01柴田军]主力部队开始进军！"
+  },
+  {
+   "unit_id": "T03612",
+   "translation": "00[01柴田军]西部队开始进军！"
+  },
+  {
+   "unit_id": "T03613",
+   "translation": "00[01柴田军]中央部队开始进军！"
+  },
+  {
+   "unit_id": "T03614",
+   "translation": "00[01柴田军]东部队开始进军！"
+  },
+  {
+   "unit_id": "T03615",
+   "translation": "00救援陷入危机的友军！"
+  },
+  {
+   "unit_id": "T03616",
+   "translation": "00成功救援友军！"
+  },
+  {
+   "unit_id": "T03617",
+   "translation": "00放弃救援友军！"
+  },
+  {
+   "unit_id": "T03618",
+   "translation": "32[01柴田军]援军出现！"
+  },
+  {
+   "unit_id": "T03619",
+   "translation": "32此外[01上杉军]也正逼近，准备支援[01柴田军]！"
+  },
+  {
+   "unit_id": "T03620",
+   "translation": "00封锁[01敌军]所有援军出现地点！"
+  },
+  {
+   "unit_id": "T03621",
+   "translation": "00成功封锁[01敌军]援军出现地点！"
+  },
+  {
+   "unit_id": "T03622",
+   "translation": "00放弃封锁[01敌军]援军出现地点！"
+  },
+  {
+   "unit_id": "T03623",
+   "translation": "00[01敌军]援军出现地点已封锁！"
+  },
+  {
+   "unit_id": "T03624",
+   "translation": "00[01上杉军]即将到达！"
+  },
+  {
+   "unit_id": "T03625",
+   "translation": "32[01上杉军]作为[01柴田军]援军出现！"
+  },
+  {
+   "unit_id": "T03626",
+   "translation": "00[03羽柴军]开始总攻击！"
+  },
+  {
+   "unit_id": "T03627",
+   "translation": "00[01柴田军]本阵大门开启！"
+  },
+  {
+   "unit_id": "T03628",
+   "translation": "11[03羽柴军]士气上升！"
+  },
+  {
+   "unit_id": "T03629",
+   "translation": "32[03羽柴军]士气下降！"
+  },
+  {
+   "unit_id": "T03630",
+   "translation": "32[01柴田军]士气上升！"
+  },
+  {
+   "unit_id": "T03631",
+   "translation": "11[01柴田军]士气下降！"
+  },
+  {
+   "unit_id": "T03632",
+   "translation": "00我们压制东侧后，将转入总攻击"
+  },
+  {
+   "unit_id": "T03633",
+   "translation": "00中央防备敌军进军，转入防御"
+  },
+  {
+   "unit_id": "T03634",
+   "translation": "00利家，从西面进攻吧！"
+  },
+  {
+   "unit_id": "T03635",
+   "translation": "00只要默默讨伐眼前的敌人…是吧"
+  },
+  {
+   "unit_id": "T03636",
+   "translation": "00中央，给我进攻！"
+  },
+  {
+   "unit_id": "T03637",
+   "translation": "00太顺利了…"
+  },
+  {
+   "unit_id": "T03638",
+   "translation": "00伏兵，出击！"
+  },
+  {
+   "unit_id": "T03639",
+   "translation": "00叔父大人说过…敌人引诱的时候最危险"
+  },
+  {
+   "unit_id": "T03640",
+   "translation": "00…叔父大人，你藏了伏兵吧"
+  },
+  {
+   "unit_id": "T03641",
+   "translation": "00利家，被你看穿了吗"
+  },
+  {
+   "unit_id": "T03642",
+   "translation": "00现在正是好时机！　别怪我倒戈！"
+  },
+  {
+   "unit_id": "T03643",
+   "translation": "00伏兵被看穿了吗…现在必须去支援柴田大人！"
+  },
+  {
+   "unit_id": "T03644",
+   "translation": "00敌军阵脚已乱…让他们见识鬼柴田的军魂"
+  },
+  {
+   "unit_id": "T03645",
+   "translation": "00重整态势！"
+  },
+  {
+   "unit_id": "T03646",
+   "translation": "00西队，前进！"
+  },
+  {
+   "unit_id": "T03647",
+   "translation": "00中央，压上去！"
+  },
+  {
+   "unit_id": "T03648",
+   "translation": "00从东面出击！"
+  },
+  {
+   "unit_id": "T03649",
+   "translation": "00不认可羽柴秀吉夺取天下的，可不止柴田大人一个！"
+  },
+  {
+   "unit_id": "T03650",
+   "translation": "00…秀吉，有句话我想先说清楚"
+  },
+  {
+   "unit_id": "T03651",
+   "translation": "00叔父大人是个笨拙的人　所以在这场战斗期间我…"
+  },
+  {
+   "unit_id": "T03652",
+   "translation": "00我知道…这场仗，你只管为自己而战就好"
+  },
+  {
+   "unit_id": "T03653",
+   "translation": "00…抱歉"
+  },
+  {
+   "unit_id": "T03654",
+   "translation": "00不知为何想起来了　小时候总是形影不离的日子"
+  },
+  {
+   "unit_id": "T03655",
+   "translation": "00明明是在互相拼命　真是怪事"
+  },
+  {
+   "unit_id": "T03656",
+   "translation": "00真怀念啊　叔父大人…"
+  },
+  {
+   "unit_id": "T03657",
+   "translation": "00利家，那样真的好吗　你给出的答案就是这个吗？"
+  },
+  {
+   "unit_id": "T03658",
+   "translation": "00嗯…我想不出别的办法"
+  },
+  {
+   "unit_id": "T03659",
+   "translation": "00对叔父大人的心意，我…我必须回应…"
+  },
+  {
+   "unit_id": "T03660",
+   "translation": "00…我也是啊　也不知像了谁，这么笨拙"
+  },
+  {
+   "unit_id": "T03661",
+   "translation": "00叔父大人…我想让自己心服口服"
+  },
+  {
+   "unit_id": "T03662",
+   "translation": "00我明白　…我明白的"
+  },
+  {
+   "unit_id": "T03663",
+   "translation": "00只能这样了，我和你…都没有别的办法"
+  },
+  {
+   "unit_id": "T03664",
+   "translation": "00叔父大人的魂魄，就直接…朝我砸过来吧"
+  },
+  {
+   "unit_id": "T03665",
+   "translation": "00这里不能放你过去…赌上鬼柴田的军魂"
+  },
+  {
+   "unit_id": "T03666",
+   "translation": "00时代…已经不再需要胜家大人了吗…"
+  },
+  {
+   "unit_id": "T03667",
+   "translation": "00我才不管什么时代…是我需要你…"
+  },
+  {
+   "unit_id": "T03668",
+   "translation": "00这话…我必须去当面告诉你"
+  },
+  {
+   "unit_id": "T03669",
+   "translation": "00[01羽柴军]中央攻略部队开始进军！"
+  },
+  {
+   "unit_id": "T03670",
+   "translation": "32[03佐久间盛政]告急！"
+  },
+  {
+   "unit_id": "T03671",
+   "translation": "32[03柴田胜政]告急！"
+  },
+  {
+   "unit_id": "T03672",
+   "translation": "00放弃防卫[02中央砦]！"
+  },
+  {
+   "unit_id": "T03673",
+   "translation": "00[03柴田军]西部方面军开始进军！"
+  },
+  {
+   "unit_id": "T03674",
+   "translation": "00[03佐久间盛政]、[03柴田胜政]强行突击！"
+  },
+  {
+   "unit_id": "T03675",
+   "translation": "00救援被[03敌军]包围的[03我方]武将！"
+  },
+  {
+   "unit_id": "T03676",
+   "translation": "00[01羽柴军]开始向[02中央砦]进军！"
+  },
+  {
+   "unit_id": "T03677",
+   "translation": "00[03毛受胜照]为防守[02中央砦]开始移动！"
+  },
+  {
+   "unit_id": "T03678",
+   "translation": "00与[03毛受胜照]一同防卫[02中央砦]！"
+  },
+  {
+   "unit_id": "T03679",
+   "translation": "32[03不破胜光]倒戈加入[01羽柴军]！"
+  },
+  {
+   "unit_id": "T03680",
+   "translation": "32[03金森长近]倒戈加入[01羽柴军]！"
+  },
+  {
+   "unit_id": "T03681",
+   "translation": "11[03柴田军]东部方面军进军顺利！"
+  },
+  {
+   "unit_id": "T03682",
+   "translation": "00击破[01敌军]伏兵，救援[03我方]武将！"
+  },
+  {
+   "unit_id": "T03683",
+   "translation": "00救援[03我方]武将！"
+  },
+  {
+   "unit_id": "T03684",
+   "translation": "00放弃救援[03我方]武将！"
+  },
+  {
+   "unit_id": "T03685",
+   "translation": "11东部４砦全部压制！"
+  },
+  {
+   "unit_id": "T03686",
+   "translation": "00击破[01羽柴军]的猛将，鼓舞[03我方]！"
+  },
+  {
+   "unit_id": "T03687",
+   "translation": "00击破[01羽柴军]的猛将！"
+  },
+  {
+   "unit_id": "T03688",
+   "translation": "11因[03柴田胜家]的活跃，贱岳七本枪覆灭！"
+  },
+  {
+   "unit_id": "T03689",
+   "translation": "00成功击破[01羽柴军]的猛将！"
+  },
+  {
+   "unit_id": "T03690",
+   "translation": "11[03柴田军]全军开始进军！"
+  },
+  {
+   "unit_id": "T03691",
+   "translation": "00[01前田利家]开始向[03柴田胜家]进军！"
+  },
+  {
+   "unit_id": "T03692",
+   "translation": "11[03柴田军]士气上升！"
+  },
+  {
+   "unit_id": "T03693",
+   "translation": "32[03柴田军]士气下降！"
+  },
+  {
+   "unit_id": "T03694",
+   "translation": "32[01羽柴军]士气上升！"
+  },
+  {
+   "unit_id": "T03695",
+   "translation": "11[01羽柴军]士气下降！"
+  },
+  {
+   "unit_id": "T03696",
+   "translation": "00对猴子、利家等人，就用我这条命…"
+  },
+  {
+   "unit_id": "T03697",
+   "translation": "00让他们好好领教时代的重量"
+  },
+  {
+   "unit_id": "T03698",
+   "translation": "00目前，安政带队，我方正从东面进军"
+  },
+  {
+   "unit_id": "T03699",
+   "translation": "00中央砦由盛政等人防守，但似乎陷入苦战…"
+  },
+  {
+   "unit_id": "T03700",
+   "translation": "00胜家，本阵的防守就由我阿巿来承担吧"
+  },
+  {
+   "unit_id": "T03701",
+   "translation": "00冲啊！　攻破中央砦，敌本阵就在眼前！"
+  },
+  {
+   "unit_id": "T03702",
+   "translation": "00算什么！　让你们见识见识鬼柴田的军魂！"
+  },
+  {
+   "unit_id": "T03703",
+   "translation": "00这场仗…是连接时代的重要之战"
+  },
+  {
+   "unit_id": "T03704",
+   "translation": "00对猴子来说…对我而言也是如此"
+  },
+  {
+   "unit_id": "T03705",
+   "translation": "00乘着这股气势，让他们见识鬼柴田的军魂！"
+  },
+  {
+   "unit_id": "T03706",
+   "translation": "00秀吉将深深刺入其咽喉，令羽柴军心惊胆寒"
+  },
+  {
+   "unit_id": "T03707",
+   "translation": "00好，弟弟，决死突击！"
+  },
+  {
+   "unit_id": "T03708",
+   "translation": "00一群想死的家伙！"
+  },
+  {
+   "unit_id": "T03709",
+   "translation": "00想夹击吗…我早就做好死的准备了"
+  },
+  {
+   "unit_id": "T03710",
+   "translation": "00可不能让年轻的生命白白凋零"
+  },
+  {
+   "unit_id": "T03711",
+   "translation": "00盛政，这是为我自己的时代殉身之战"
+  },
+  {
+   "unit_id": "T03712",
+   "translation": "00你要找到属于你自己的时代，为之殉身"
+  },
+  {
+   "unit_id": "T03713",
+   "translation": "00展现鬼柴田的军魂，可不是叫你去死"
+  },
+  {
+   "unit_id": "T03714",
+   "translation": "00其他方面的战线也要推上去"
+  },
+  {
+   "unit_id": "T03715",
+   "translation": "00冲啊！　拿下敌本阵！"
+  },
+  {
+   "unit_id": "T03716",
+   "translation": "00哦哦，终于轮到我们出场了吗！"
+  },
+  {
+   "unit_id": "T03717",
+   "translation": "00我的手都痒了！　诸位，跟着清正上！"
+  },
+  {
+   "unit_id": "T03718",
+   "translation": "00胜照！　防守中央砦！"
+  },
+  {
+   "unit_id": "T03719",
+   "translation": "00赌上鬼柴田的军魂…一定要…撑住！"
+  },
+  {
+   "unit_id": "T03720",
+   "translation": "00鬼柴田鬼柴田的…　我们又不是柴田大人的家臣"
+  },
+  {
+   "unit_id": "T03721",
+   "translation": "00我们可没有义务陪柴田大人发疯"
+  },
+  {
+   "unit_id": "T03722",
+   "translation": "00而且…柴田大人一手养大的利家也倒戈投靠了秀吉"
+  },
+  {
+   "unit_id": "T03723",
+   "translation": "00一旦中央砦失守，说不定我方也会有人倒戈"
+  },
+  {
+   "unit_id": "T03724",
+   "translation": "00已经没法再追随柴田大人了！"
+  },
+  {
+   "unit_id": "T03725",
+   "translation": "00无妨…他们没必要为柴田的意气殉身"
+  },
+  {
+   "unit_id": "T03726",
+   "translation": "00压制东侧所有砦"
+  },
+  {
+   "unit_id": "T03727",
+   "translation": "00就把羽柴的软弱打得粉碎！"
+  },
+  {
+   "unit_id": "T03728",
+   "translation": "00不是软弱…是灵活，像这样"
+  },
+  {
+   "unit_id": "T03729",
+   "translation": "00这下敌军已是瓮中之鳖！　三成，夺回砦！"
+  },
+  {
+   "unit_id": "T03730",
+   "translation": "00若在这里被夺回砦，恐怕会有人退出"
+  },
+  {
+   "unit_id": "T03731",
+   "translation": "00若再被夺走砦，就会有人倒戈投敌"
+  },
+  {
+   "unit_id": "T03732",
+   "translation": "00哟呵，柴田大人，大将亲自单骑冲阵，这可不行吧"
+  },
+  {
+   "unit_id": "T03733",
+   "translation": "00就是现在！　总攻击！"
+  },
+  {
+   "unit_id": "T03734",
+   "translation": "00全军，重整态势…要撑住"
+  },
+  {
+   "unit_id": "T03735",
+   "translation": "00柴田大人！　为了秀吉大人，请交出首级！"
+  },
+  {
+   "unit_id": "T03736",
+   "translation": "00小鬼们根本不够看…出来，猴子！"
+  },
+  {
+   "unit_id": "T03737",
+   "translation": "00残余敌军已不多了！"
+  },
+  {
+   "unit_id": "T03738",
+   "translation": "00让他们见识鬼柴田的军魂！"
+  },
+  {
+   "unit_id": "T03739",
+   "translation": "00就算时代说不需要，我也说需要…"
+  },
+  {
+   "unit_id": "T03740",
+   "translation": "00我可没有践踏这份心意、去为时代殉身的仁义！"
+  },
+  {
+   "unit_id": "T03741",
+   "translation": "00像这样交手…有多少年没有过了，叔父大人…"
+  },
+  {
+   "unit_id": "T03742",
+   "translation": "00你的每一击都好重…对我来说招招都沉重…叔父大人…"
+  },
+  {
+   "unit_id": "T03743",
+   "translation": "00真强啊…叔父大人　比平时更添几分鬼气"
+  },
+  {
+   "unit_id": "T03744",
+   "translation": "00柴田大人真是个不肯变通的人啊"
+  },
+  {
+   "unit_id": "T03745",
+   "translation": "00我若妥协，你们的时代就会歪掉"
+  },
+  {
+   "unit_id": "T03746",
+   "translation": "00真是辛苦胜家了"
+  },
+  {
+   "unit_id": "T03747",
+   "translation": "00而让阿巿大人受的苦还要更多"
+  },
+  {
+   "unit_id": "T03748",
+   "translation": "00禀报，羽柴军援军正在接近！"
+  },
+  {
+   "unit_id": "T03749",
+   "translation": "00…是吗"
+  },
+  {
+   "unit_id": "T03750",
+   "translation": "00我们已经没有阻挡敌军的力量了"
+  },
+  {
+   "unit_id": "T03751",
+   "translation": "00诸位，感谢你们至今的厚情"
+  },
+  {
+   "unit_id": "T03752",
+   "translation": "00我要回北之庄…去做最后的了结"
+  },
+  {
+   "unit_id": "T03753",
+   "translation": "00胜家…对不起…"
+  },
+  {
+   "unit_id": "T03754",
+   "translation": "00我用这么粗糙的方式坚持了意气…这场仗，就到这里吧！"
+  },
+  {
+   "unit_id": "T03755",
+   "translation": "00赞同[01浓姬]之言的诸将，开始向[03杂贺孙市]进军！"
+  },
+  {
+   "unit_id": "T03756",
+   "translation": "00战胜这片战场上的所有美女，将天下第一的称号握在手中！"
+  },
+  {
+   "unit_id": "T03757",
+   "translation": "00[01阿巿]开始向[02北之庄城]后退！"
+  },
+  {
+   "unit_id": "T03758",
+   "translation": "00在[02北之庄城]归返前将其击破！"
+  },
+  {
+   "unit_id": "T03759",
+   "translation": "32[01阿巿]返回[02北之庄城]！"
+  },
+  {
+   "unit_id": "T03760",
+   "translation": "00击破[01阿巿]失败！"
+  },
+  {
+   "unit_id": "T03761",
+   "translation": "00[01稻姬]开始后退！"
+  },
+  {
+   "unit_id": "T03762",
+   "translation": "00击破[01立花訚千代]和[01稻姬]！"
+  },
+  {
+   "unit_id": "T03763",
+   "translation": "00[01阿国]开始进军！"
+  },
+  {
+   "unit_id": "T03764",
+   "translation": "00成功击破[01立花訚千代]和[01稻姬]！"
+  },
+  {
+   "unit_id": "T03765",
+   "translation": "00[01稻姬]掉头！　开始向[03杂贺孙市]进军！"
+  },
+  {
+   "unit_id": "T03766",
+   "translation": "00[01浓姬]开始进军！"
+  },
+  {
+   "unit_id": "T03767",
+   "translation": "00[03杂贺孙市]捕获[01浓姬]，移送至砦！"
+  },
+  {
+   "unit_id": "T03768",
+   "translation": "00[03杂贺孙市]捕获[01阿巿]，移送至砦！"
+  },
+  {
+   "unit_id": "T03769",
+   "translation": "00[03杂贺孙市]捕获[01立花訚千代]，移送至砦！"
+  },
+  {
+   "unit_id": "T03770",
+   "translation": "00[03杂贺孙市]捕获[01稻姬]，移送至砦！"
+  },
+  {
+   "unit_id": "T03771",
+   "translation": "00[03杂贺孙市]捕获[01阿国]，移送至砦！"
+  },
+  {
+   "unit_id": "T03772",
+   "translation": "00[01织田信长]、[01森兰丸]、[01阿巿]作为援军出现！"
+  },
+  {
+   "unit_id": "T03773",
+   "translation": "00[01织田信长]、[01阿巿]、[01森兰丸]开始进军！"
+  },
+  {
+   "unit_id": "T03774",
+   "translation": "22由于[03杂贺孙市]败走，我军败北！"
+  },
+  {
+   "unit_id": "T03775",
+   "translation": "00砦门似乎已经关闭！"
+  },
+  {
+   "unit_id": "T03776",
+   "translation": "00女人的直觉告诉我，[03杂贺孙市]在隐藏着什么！"
+  },
+  {
+   "unit_id": "T03777",
+   "translation": "00先优先击破美女们！"
+  },
+  {
+   "unit_id": "T03778",
+   "translation": "11已击破所有美女！"
+  },
+  {
+   "unit_id": "T03779",
+   "translation": "00[03杂贺孙市]为准备什么而暂时撤退！"
+  },
+  {
+   "unit_id": "T03780",
+   "translation": "33救出被囚禁的美女，击破[01杂贺孙市]！"
+  },
+  {
+   "unit_id": "T03781",
+   "translation": "00[01敌军]守备头目在各砦出现！"
+  },
+  {
+   "unit_id": "T03782",
+   "translation": "00救出[01浓姬]！"
+  },
+  {
+   "unit_id": "T03783",
+   "translation": "00救出[01阿巿]！"
+  },
+  {
+   "unit_id": "T03784",
+   "translation": "00救出[01立花訚千代]！"
+  },
+  {
+   "unit_id": "T03785",
+   "translation": "00救出[01稻姬]！"
+  },
+  {
+   "unit_id": "T03786",
+   "translation": "00救出[01阿国]！"
+  },
+  {
+   "unit_id": "T03787",
+   "translation": "00囚禁[01浓姬]的砦门开启！"
+  },
+  {
+   "unit_id": "T03788",
+   "translation": "00成功救出[01浓姬]！"
+  },
+  {
+   "unit_id": "T03789",
+   "translation": "00囚禁[01阿巿]的砦门开启！"
+  },
+  {
+   "unit_id": "T03790",
+   "translation": "00成功救出[01阿巿]！"
+  },
+  {
+   "unit_id": "T03791",
+   "translation": "00囚禁[01立花訚千代]的砦门开启！"
+  },
+  {
+   "unit_id": "T03792",
+   "translation": "00成功救出[01立花訚千代]！"
+  },
+  {
+   "unit_id": "T03793",
+   "translation": "00囚禁[01稻姬]的砦门开启！"
+  },
+  {
+   "unit_id": "T03794",
+   "translation": "00成功救出[01稻姬]！"
+  },
+  {
+   "unit_id": "T03795",
+   "translation": "00囚禁[01阿国]的砦门开启！"
+  },
+  {
+   "unit_id": "T03796",
+   "translation": "00成功救出[01阿国]！"
+  },
+  {
+   "unit_id": "T03797",
+   "translation": "11成功救出所有美女！"
+  },
+  {
+   "unit_id": "T03798",
+   "translation": "11[01%s]，支援[03伽罗奢]！"
+  },
+  {
+   "unit_id": "T03799",
+   "translation": "00给[01杂贺孙市]一点教训！"
+  },
+  {
+   "unit_id": "T03800",
+   "translation": "00放弃救出[01浓姬]！"
+  },
+  {
+   "unit_id": "T03801",
+   "translation": "00放弃救出[01阿巿]！"
+  },
+  {
+   "unit_id": "T03802",
+   "translation": "00放弃救出[01立花訚千代]！"
+  },
+  {
+   "unit_id": "T03803",
+   "translation": "00放弃救出[01稻姬]！"
+  },
+  {
+   "unit_id": "T03804",
+   "translation": "00放弃救出[01阿国]！"
+  },
+  {
+   "unit_id": "T03805",
+   "translation": "00真是会玩呢～、天下第一美女决定战…别名贱岳之变"
+  },
+  {
+   "unit_id": "T03806",
+   "translation": "00战斗暂时休战…讨厌的家伙出现了"
+  },
+  {
+   "unit_id": "T03807",
+   "translation": "00杂贺孙市…那个好色的家伙不能留在这里"
+  },
+  {
+   "unit_id": "T03808",
+   "translation": "00把孙市从这场天下第一美女决定战中排除！"
+  },
+  {
+   "unit_id": "T03809",
+   "translation": "00（切换镜头）"
+  },
+  {
+   "unit_id": "T03810",
+   "translation": "00孙，我走了…那样的战场，我实在承受不起"
+  },
+  {
+   "unit_id": "T03811",
+   "translation": "00说什么没自信的话，不像你啊"
+  },
+  {
+   "unit_id": "T03812",
+   "translation": "00好，为了建立自信，去当一次天下第一吧！"
+  },
+  {
+   "unit_id": "T03813",
+   "translation": "00决出天下第一之类的，果然毫无意义…我要回去了"
+  },
+  {
+   "unit_id": "T03814",
+   "translation": "00我这就回北之庄城…别追来！"
+  },
+  {
+   "unit_id": "T03815",
+   "translation": "00喂，给我站住！"
+  },
+  {
+   "unit_id": "T03816",
+   "translation": "00这就是调虎离山之计…中计了吧！"
+  },
+  {
+   "unit_id": "T03817",
+   "translation": "00稻殿下，你忍着后退的屈辱，引敌深入，干得好"
+  },
+  {
+   "unit_id": "T03818",
+   "translation": "00来得好…一对一，光明正大决胜负！"
+  },
+  {
+   "unit_id": "T03819",
+   "translation": "00哪怕只有刹那的胜机，我也用这张弓射穿给你看"
+  },
+  {
+   "unit_id": "T03820",
+   "translation": "00唔唔？　为什么孙要带走阿浓大人？"
+  },
+  {
+   "unit_id": "T03821",
+   "translation": "00把我关在这种地方，到底想干什么呢？"
+  },
+  {
+   "unit_id": "T03822",
+   "translation": "00秘密啦…待会儿就我们两个大人独自享受秘密吧"
+  },
+  {
+   "unit_id": "T03823",
+   "translation": "00唔唔？　为什么孙要带走阿巿大人？"
+  },
+  {
+   "unit_id": "T03824",
+   "translation": "00我只是想告诉你这个…原谅我的爱慕之心"
+  },
+  {
+   "unit_id": "T03825",
+   "translation": "00不只是这些吧…真拿你没办法呢"
+  },
+  {
+   "unit_id": "T03826",
+   "translation": "00唔唔？　为什么孙要带走訚千代？"
+  },
+  {
+   "unit_id": "T03827",
+   "translation": "00你想干什么！　放开我！　放开我…！"
+  },
+  {
+   "unit_id": "T03828",
+   "translation": "00冷静点，大小姐，没什么好怕的"
+  },
+  {
+   "unit_id": "T03829",
+   "translation": "00我们的未来里，只有让心沉醉的东西"
+  },
+  {
+   "unit_id": "T03830",
+   "translation": "00唔唔？　为什么孙要带走稻姬？"
+  },
+  {
+   "unit_id": "T03831",
+   "translation": "00不是陷阱啦，这大概会是某种开始"
+  },
+  {
+   "unit_id": "T03832",
+   "translation": "00非常甜蜜、令人心动，就是那样的开始，对吧"
+  },
+  {
+   "unit_id": "T03833",
+   "translation": "00唔唔？　为什么孙要带走阿国？"
+  },
+  {
+   "unit_id": "T03834",
+   "translation": "00阿国小姐，原谅我吧…我想和你单独相处"
+  },
+  {
+   "unit_id": "T03835",
+   "translation": "00不过，真正有罪的是让我发狂的你的美貌"
+  },
+  {
+   "unit_id": "T03836",
+   "translation": "00唔唔，妖艳得不得了，打起来都不知道眼睛该往哪儿放"
+  },
+  {
+   "unit_id": "T03837",
+   "translation": "00真可爱呢"
+  },
+  {
+   "unit_id": "T03838",
+   "translation": "00阿巿大人、信长大人，上了…三位一体的攻击！"
+  },
+  {
+   "unit_id": "T03839",
+   "translation": "00别无他法"
+  },
+  {
+   "unit_id": "T03840",
+   "translation": "00请跟紧我！"
+  },
+  {
+   "unit_id": "T03841",
+   "translation": "00光秀的女儿吗…天下第一之类的，毫无意义啊"
+  },
+  {
+   "unit_id": "T03842",
+   "translation": "00如此从容不迫！　这份沉稳，我可没有"
+  },
+  {
+   "unit_id": "T03843",
+   "translation": "00冷静点，阿巿，想想你以前不也毫无沉稳可言！"
+  },
+  {
+   "unit_id": "T03844",
+   "translation": "00真英姿飒爽…孙，我推举訚千代当天下第一！"
+  },
+  {
+   "unit_id": "T03845",
+   "translation": "00唔唔…我父亲在天下排第几呢"
+  },
+  {
+   "unit_id": "T03846",
+   "translation": "00光秀的头发柔顺度也是天下第一…自信点！"
+  },
+  {
+   "unit_id": "T03847",
+   "translation": "00为什么…明明那么文静，却让人感到发怵…"
+  },
+  {
+   "unit_id": "T03848",
+   "translation": "00阿巿，为什么回来了？　不是天下第一就等于没有，知道吗？"
+  },
+  {
+   "unit_id": "T03849",
+   "translation": "00又煽动人…你还真是喜欢混乱啊…"
+  },
+  {
+   "unit_id": "T03850",
+   "translation": "00阿兰，交给你了…证明我们兄妹才是天下第一"
+  },
+  {
+   "unit_id": "T03851",
+   "translation": "00诶，我吗？"
+  },
+  {
+   "unit_id": "T03852",
+   "translation": "00如果是兰丸指挥我们兄妹，倒可以考虑"
+  },
+  {
+   "unit_id": "T03853",
+   "translation": "00诶，连阿巿大人也！？"
+  },
+  {
+   "unit_id": "T03854",
+   "translation": "00那么！　恕我僭越，由阿兰为二位引路"
+  },
+  {
+   "unit_id": "T03855",
+   "translation": "00孙——！"
+  },
+  {
+   "unit_id": "T03856",
+   "translation": "00喂！　你现在该做的，就是天下第一…没错吧？"
+  },
+  {
+   "unit_id": "T03857",
+   "translation": "00孙，做到了！　终于成为天下第一美女了！"
+  },
+  {
+   "unit_id": "T03858",
+   "translation": "00太好了，我也很高兴！　那个，一、二…"
+  },
+  {
+   "unit_id": "T03859",
+   "translation": "00要对付５个人吗…体力撑得住吗？　准备一下吧！"
+  },
+  {
+   "unit_id": "T03860",
+   "translation": "00不对劲…孙在打什么主意？　难道…"
+  },
+  {
+   "unit_id": "T03861",
+   "translation": "00我被利用了？　不，怎么能怀疑朋友…！"
+  },
+  {
+   "unit_id": "T03862",
+   "translation": "00我该怎么办…我到底该怎么办啊？"
+  },
+  {
+   "unit_id": "T03863",
+   "translation": "00没人会给你答案…答案应该就在你自己心里"
+  },
+  {
+   "unit_id": "T03864",
+   "translation": "00我觉得…孙做的事很不对劲！"
+  },
+  {
+   "unit_id": "T03865",
+   "translation": "00所以，我要去阻止他…这是作为朋友的义务！"
+  },
+  {
+   "unit_id": "T03866",
+   "translation": "00阿浓大人好像就被关在这里"
+  },
+  {
+   "unit_id": "T03867",
+   "translation": "00我说，能不能把我从这里放出去？"
+  },
+  {
+   "unit_id": "T03868",
+   "translation": "00阿巿大人好像就被关在这里"
+  },
+  {
+   "unit_id": "T03869",
+   "translation": "00你是自己得出答案，来救我的吧"
+  },
+  {
+   "unit_id": "T03870",
+   "translation": "00嗯！　我遵从了自己认为正确的道路！"
+  },
+  {
+   "unit_id": "T03871",
+   "translation": "00訚千代好像就被关在这里"
+  },
+  {
+   "unit_id": "T03872",
+   "translation": "00稻姬好像就被关在这里"
+  },
+  {
+   "unit_id": "T03873",
+   "translation": "00阿国好像就被关在这里"
+  },
+  {
+   "unit_id": "T03874",
+   "translation": "00…就算被关了，好像也没怎么受打击啊"
+  },
+  {
+   "unit_id": "T03875",
+   "translation": "00谢谢你救我出来"
+  },
+  {
+   "unit_id": "T03876",
+   "translation": "00阿浓大人是我父亲的堂姐…算是我的姑姑，当然要救！"
+  },
+  {
+   "unit_id": "T03877",
+   "translation": "00姑姑…？　算了，无所谓"
+  },
+  {
+   "unit_id": "T03878",
+   "translation": "00虽然救出了阿巿大人…但孙会不会失望呢…"
+  },
+  {
+   "unit_id": "T03879",
+   "translation": "00不会的"
+  },
+  {
+   "unit_id": "T03880",
+   "translation": "00请对自己的决定抱有自信"
+  },
+  {
+   "unit_id": "T03881",
+   "translation": "00是！"
+  },
+  {
+   "unit_id": "T03882",
+   "translation": "00你救了我，那个…谢谢…"
+  },
+  {
+   "unit_id": "T03883",
+   "translation": "00訚千代，真可爱啊…！"
+  },
+  {
+   "unit_id": "T03884",
+   "translation": "00稻姬才是…那份武勇，借我一用吧"
+  },
+  {
+   "unit_id": "T03885",
+   "translation": "00你和阿国以前就…那个…认识吧…？"
+  },
+  {
+   "unit_id": "T03886",
+   "translation": "00难道…我妨碍到你们两个了？"
+  }
+ ]
+}

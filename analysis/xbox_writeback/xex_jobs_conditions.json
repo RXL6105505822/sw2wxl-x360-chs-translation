@@ -1,0 +1,272 @@
+[
+ {
+  "offset": 129808,
+  "bytes": 5,
+  "text": "0なし",
+  "direct_ptr": true
+ },
+ {
+  "offset": 129816,
+  "bytes": 42,
+  "text": "2[03民兵]の全滅、\\\nあるいは%sいずれかの陥落",
+  "direct_ptr": true
+ },
+ {
+  "offset": 129860,
+  "bytes": 15,
+  "text": "1%sの救援に失敗",
+  "direct_ptr": true
+ },
+ {
+  "offset": 129876,
+  "bytes": 29,
+  "text": "0時間内の[01敵]武将全滅に失敗",
+  "direct_ptr": true
+ },
+ {
+  "offset": 129908,
+  "bytes": 21,
+  "text": "1時間内の%s撃破に失敗",
+  "direct_ptr": true
+ },
+ {
+  "offset": 129932,
+  "bytes": 25,
+  "text": "0時間内の[01敵]殲滅に失敗",
+  "direct_ptr": true
+ },
+ {
+  "offset": 129960,
+  "bytes": 23,
+  "text": "0[03味方]部隊の脱出失敗",
+  "direct_ptr": true
+ },
+ {
+  "offset": 129984,
+  "bytes": 17,
+  "text": "0ミッションの失敗",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130008,
+  "bytes": 64,
+  "text": "1[03味方]武将いずれかの敗走、\\\nあるいは[01敵]武将いずれかの%s到達",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130076,
+  "bytes": 30,
+  "text": "3%sの陥落、\\\nあるいは%sの%s到達",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130108,
+  "bytes": 44,
+  "text": "2%sの敗走、%sの陥落、\\\nあるいは[03民兵]の全滅",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130156,
+  "bytes": 42,
+  "text": "5%s、%sまたは%sの敗走、\\\nあるいは%sの%s到達",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130200,
+  "bytes": 40,
+  "text": "4%s、%sまたは%sの敗走、\\\nあるいは%sの陥落",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130244,
+  "bytes": 46,
+  "text": "4%sの陥落、%sの敗走、\\\nあるいは%sによる%sの撃破",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130292,
+  "bytes": 44,
+  "text": "4%sまたは%sの敗走、\\\nあるいは%sによる%sの撃破",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130340,
+  "bytes": 44,
+  "text": "4%sまたは%sの敗走、\\\nあるいは%sいずれかの陥落",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130388,
+  "bytes": 15,
+  "text": "0[03民兵]の全滅",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130404,
+  "bytes": 44,
+  "text": "5%s、%s、%sおよび\\\n%sの全滅、あるいは%sの敗走",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130456,
+  "bytes": 72,
+  "text": "1[03自分]以外、[03味方]全武将の敗走、\\\nあるいは[01敵]武将いずれかの%s到達",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130532,
+  "bytes": 17,
+  "text": "2%sいずれかの陥落",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130552,
+  "bytes": 36,
+  "text": "3%sまたは%sの敗走、\\\nあるいは%sの陥落",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130592,
+  "bytes": 28,
+  "text": "2%sの敗走、\\\nあるいは%sの陥落",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130624,
+  "bytes": 9,
+  "text": "1%sの陥落",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130636,
+  "bytes": 38,
+  "text": "4%sまたは%sの敗走、\\\nあるいは%sの%s到達",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130676,
+  "bytes": 30,
+  "text": "3%sの敗走、\\\nあるいは%sの%s到達",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130708,
+  "bytes": 38,
+  "text": "2%sおよび%s以外、\\\n[03味方]全武将の敗走",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130748,
+  "bytes": 29,
+  "text": "1%s以外、[03味方]全武将の敗走",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130780,
+  "bytes": 27,
+  "text": "0[03味方]武将いずれかの敗走",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130808,
+  "bytes": 26,
+  "text": "4%s、%s、\\\n%sまたは%sの敗走",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130836,
+  "bytes": 22,
+  "text": "3%s、%s\\\nまたは%sの敗走",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130860,
+  "bytes": 17,
+  "text": "2%sまたは%sの敗走",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130880,
+  "bytes": 9,
+  "text": "1%sの敗走",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130892,
+  "bytes": 7,
+  "text": "0ダミー",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130900,
+  "bytes": 28,
+  "text": "3%sの撃破、\\\nおよび%sの%s到達",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130932,
+  "bytes": 21,
+  "text": "1%sの[02退却地点]到達",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130956,
+  "bytes": 21,
+  "text": "1[03味方]武将の%s到達",
+  "direct_ptr": true
+ },
+ {
+  "offset": 130980,
+  "bytes": 34,
+  "text": "6%s、%s、%s、\\\n%s、%sおよび%sの撃破",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131016,
+  "bytes": 38,
+  "text": "4%sの撃破、あるいは\\\n%sおよび%sの%s到達",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131056,
+  "bytes": 30,
+  "text": "3%sの撃破、\\\nあるいは%sの%s到達",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131088,
+  "bytes": 11,
+  "text": "2%sの%s到達",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131100,
+  "bytes": 19,
+  "text": "0[01敵]全武将の撃破",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131120,
+  "bytes": 26,
+  "text": "4%s、%s、\\\n%sおよび%sの撃破",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131148,
+  "bytes": 22,
+  "text": "3%s、%s\\\nおよび%sの撃破",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131172,
+  "bytes": 17,
+  "text": "2%sおよび%sの撃破",
+  "direct_ptr": true
+ },
+ {
+  "offset": 131192,
+  "bytes": 9,
+  "text": "1%sの撃破",
+  "direct_ptr": true
+ }
+]

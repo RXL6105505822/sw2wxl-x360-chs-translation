@@ -1,0 +1,1038 @@
+[
+ {
+  "offset": 165904,
+  "final_text": "一齐射击之域"
+ },
+ {
+  "offset": 165920,
+  "final_text": "枪阵之域"
+ },
+ {
+  "offset": 165940,
+  "final_text": "枪阵之域"
+ },
+ {
+  "offset": 165952,
+  "final_text": "坚牢之域"
+ },
+ {
+  "offset": 165968,
+  "final_text": "坚牢之域"
+ },
+ {
+  "offset": 165980,
+  "final_text": "飞翔之域"
+ },
+ {
+  "offset": 165996,
+  "final_text": "飞翔之域"
+ },
+ {
+  "offset": 166008,
+  "final_text": "范围宝珠"
+ },
+ {
+  "offset": 166020,
+  "final_text": "无增宝珠"
+ },
+ {
+  "offset": 166032,
+  "final_text": "幸运宝珠"
+ },
+ {
+  "offset": 166044,
+  "final_text": "瞬发宝珠"
+ },
+ {
+  "offset": 166056,
+  "final_text": "移动宝珠"
+ },
+ {
+  "offset": 166068,
+  "final_text": "马术宝珠"
+ },
+ {
+  "offset": 166080,
+  "final_text": "防御宝珠"
+ },
+ {
+  "offset": 166092,
+  "final_text": "攻击宝珠"
+ },
+ {
+  "offset": 166104,
+  "final_text": "无双宝珠"
+ },
+ {
+  "offset": 166116,
+  "final_text": "体力宝珠"
+ },
+ {
+  "offset": 166128,
+  "final_text": "修罗宝珠"
+ },
+ {
+  "offset": 166140,
+  "final_text": "烈空宝珠"
+ },
+ {
+  "offset": 166152,
+  "final_text": "闪光宝珠"
+ },
+ {
+  "offset": 166164,
+  "final_text": "冻牙宝珠"
+ },
+ {
+  "offset": 166176,
+  "final_text": "红莲宝珠"
+ },
+ {
+  "offset": 166188,
+  "final_text": "萨摩"
+ },
+ {
+  "offset": 166196,
+  "final_text": "肥后"
+ },
+ {
+  "offset": 166204,
+  "final_text": "肥前"
+ },
+ {
+  "offset": 166212,
+  "final_text": "筑前"
+ },
+ {
+  "offset": 166220,
+  "final_text": "日向"
+ },
+ {
+  "offset": 166228,
+  "final_text": "丰后"
+ },
+ {
+  "offset": 166236,
+  "final_text": "伊予"
+ },
+ {
+  "offset": 166244,
+  "final_text": "土佐"
+ },
+ {
+  "offset": 166252,
+  "final_text": "阿波"
+ },
+ {
+  "offset": 166260,
+  "final_text": "安艺"
+ },
+ {
+  "offset": 166268,
+  "final_text": "赞岐"
+ },
+ {
+  "offset": 166276,
+  "final_text": "备后"
+ },
+ {
+  "offset": 166284,
+  "final_text": "出云"
+ },
+ {
+  "offset": 166292,
+  "final_text": "备前"
+ },
+ {
+  "offset": 166300,
+  "final_text": "摄津"
+ },
+ {
+  "offset": 166308,
+  "final_text": "播磨"
+ },
+ {
+  "offset": 166316,
+  "final_text": "因幡"
+ },
+ {
+  "offset": 166324,
+  "final_text": "和泉"
+ },
+ {
+  "offset": 166332,
+  "final_text": "河内"
+ },
+ {
+  "offset": 166340,
+  "final_text": "但马"
+ },
+ {
+  "offset": 166348,
+  "final_text": "纪伊"
+ },
+ {
+  "offset": 166356,
+  "final_text": "丹后"
+ },
+ {
+  "offset": 166364,
+  "final_text": "大和"
+ },
+ {
+  "offset": 166372,
+  "final_text": "山城"
+ },
+ {
+  "offset": 166380,
+  "final_text": "伊贺"
+ },
+ {
+  "offset": 166388,
+  "final_text": "近江"
+ },
+ {
+  "offset": 166396,
+  "final_text": "越前"
+ },
+ {
+  "offset": 166404,
+  "final_text": "尾张"
+ },
+ {
+  "offset": 166412,
+  "final_text": "美浓"
+ },
+ {
+  "offset": 166420,
+  "final_text": "加贺"
+ },
+ {
+  "offset": 166428,
+  "final_text": "未使用"
+ },
+ {
+  "offset": 166436,
+  "final_text": "三河"
+ },
+ {
+  "offset": 166444,
+  "final_text": "信浓"
+ },
+ {
+  "offset": 166452,
+  "final_text": "越中"
+ },
+ {
+  "offset": 166460,
+  "final_text": "远江"
+ },
+ {
+  "offset": 166468,
+  "final_text": "甲斐"
+ },
+ {
+  "offset": 166476,
+  "final_text": "越后"
+ },
+ {
+  "offset": 166484,
+  "final_text": "相模"
+ },
+ {
+  "offset": 166492,
+  "final_text": "上野"
+ },
+ {
+  "offset": 166500,
+  "final_text": "出羽"
+ },
+ {
+  "offset": 166508,
+  "final_text": "下野"
+ },
+ {
+  "offset": 166516,
+  "final_text": "港"
+ },
+ {
+  "offset": 166520,
+  "final_text": "上总"
+ },
+ {
+  "offset": 166528,
+  "final_text": "下总"
+ },
+ {
+  "offset": 166536,
+  "final_text": "常陆"
+ },
+ {
+  "offset": 166544,
+  "final_text": "陆奥"
+ },
+ {
+  "offset": 166552,
+  "final_text": "神社"
+ },
+ {
+  "offset": 166560,
+  "final_text": "荒地"
+ },
+ {
+  "offset": 166568,
+  "final_text": "继续"
+ },
+ {
+  "offset": 166596,
+  "final_text": "合并"
+ },
+ {
+  "offset": 166604,
+  "final_text": "各种设定"
+ },
+ {
+  "offset": 166616,
+  "final_text": "战国事典"
+ },
+ {
+  "offset": 166628,
+  "final_text": "宝物库"
+ },
+ {
+  "offset": 166636,
+  "final_text": "无限城"
+ },
+ {
+  "offset": 166644,
+  "final_text": "模拟演武"
+ },
+ {
+  "offset": 166656,
+  "final_text": "无双演武"
+ },
+ {
+  "offset": 166668,
+  "final_text": "小跑一段时间后"
+ },
+ {
+  "offset": 166692,
+  "final_text": "跳跃中"
+ },
+ {
+  "offset": 166704,
+  "final_text": "骑乘中"
+ },
+ {
+  "offset": 166712,
+  "final_text": "冲刺攻击"
+ },
+ {
+  "offset": 166728,
+  "final_text": "追击攻击"
+ },
+ {
+  "offset": 166744,
+  "final_text": "跳跃攻击"
+ },
+ {
+  "offset": 166760,
+  "final_text": "骑乘无双奥义"
+ },
+ {
+  "offset": 166776,
+  "final_text": "共通攻击招式"
+ },
+ {
+  "offset": 166796,
+  "final_text": "＋方向键"
+ },
+ {
+  "offset": 166812,
+  "final_text": "特殊架势移动"
+ },
+ {
+  "offset": 166828,
+  "final_text": "后视角移动"
+ },
+ {
+  "offset": 166840,
+  "final_text": "乘马中"
+ },
+ {
+  "offset": 166848,
+  "final_text": "在马附近"
+ },
+ {
+  "offset": 166860,
+  "final_text": "防御"
+ },
+ {
+  "offset": 166868,
+  "final_text": "下马"
+ },
+ {
+  "offset": 166876,
+  "final_text": "上马"
+ },
+ {
+  "offset": 166884,
+  "final_text": "共通泛用招式"
+ },
+ {
+  "offset": 166904,
+  "final_text": "战国无双２ 猛将传开场动画"
+ },
+ {
+  "offset": 166936,
+  "final_text": "献给子辈时代的祝杯"
+ },
+ {
+  "offset": 166956,
+  "final_text": "作为必须跨越的高墙"
+ },
+ {
+  "offset": 166976,
+  "final_text": "父亲之念"
+ },
+ {
+  "offset": 166988,
+  "final_text": "活人之剑"
+ },
+ {
+  "offset": 167004,
+  "final_text": "前往关原"
+ },
+ {
+  "offset": 167016,
+  "final_text": "对等的存在"
+ },
+ {
+  "offset": 167028,
+  "final_text": "怜人之剑"
+ },
+ {
+  "offset": 167044,
+  "final_text": "漫长旅途的终点"
+ },
+ {
+  "offset": 167060,
+  "final_text": "漫长旅途的起点"
+ },
+ {
+  "offset": 167076,
+  "final_text": "答案"
+ },
+ {
+  "offset": 167084,
+  "final_text": "重逢"
+ },
+ {
+  "offset": 167092,
+  "final_text": "疑问"
+ },
+ {
+  "offset": 167100,
+  "final_text": "消失的声音"
+ },
+ {
+  "offset": 167112,
+  "final_text": "波涛袭来"
+ },
+ {
+  "offset": 167124,
+  "final_text": "诀别与决意"
+ },
+ {
+  "offset": 167136,
+  "final_text": "悲怆之雨"
+ },
+ {
+  "offset": 167148,
+  "final_text": "时代来临"
+ },
+ {
+  "offset": 167160,
+  "final_text": "孩子之思"
+ },
+ {
+  "offset": 167172,
+  "final_text": "追寻父辈的时代"
+ },
+ {
+  "offset": 167208,
+  "final_text": "制作群２"
+ },
+ {
+  "offset": 167224,
+  "final_text": "制作群１"
+ },
+ {
+  "offset": 167240,
+  "final_text": "Omega Force标志"
+ },
+ {
+  "offset": 167260,
+  "final_text": "杜比标志"
+ },
+ {
+  "offset": 167276,
+  "final_text": "光荣标志"
+ },
+ {
+  "offset": 167292,
+  "final_text": "战国无双２开场动画"
+ },
+ {
+  "offset": 167316,
+  "final_text": "持续求道之路"
+ },
+ {
+  "offset": 167332,
+  "final_text": "岩流岛"
+ },
+ {
+  "offset": 167340,
+  "final_text": "斩人之剑"
+ },
+ {
+  "offset": 167352,
+  "final_text": "关原之武藏"
+ },
+ {
+  "offset": 167368,
+  "final_text": "风魔天下一统"
+ },
+ {
+  "offset": 167384,
+  "final_text": "混沌降临"
+ },
+ {
+  "offset": 167396,
+  "final_text": "和睦相处"
+ },
+ {
+  "offset": 167412,
+  "final_text": "来自小田原的信"
+ },
+ {
+  "offset": 167432,
+  "final_text": "内助之功"
+ },
+ {
+  "offset": 167444,
+  "final_text": "继承遗志者"
+ },
+ {
+  "offset": 167456,
+  "final_text": "友之志"
+ },
+ {
+  "offset": 167464,
+  "final_text": "长谷堂之危机"
+ },
+ {
+  "offset": 167480,
+  "final_text": "立花之敌"
+ },
+ {
+  "offset": 167492,
+  "final_text": "刚勇镇西一"
+ },
+ {
+  "offset": 167504,
+  "final_text": "临终飘落的雪"
+ },
+ {
+  "offset": 167520,
+  "final_text": "萨摩的武士"
+ },
+ {
+  "offset": 167532,
+  "final_text": "左近无资格拥有之物"
+ },
+ {
+  "offset": 167552,
+  "final_text": "以同志身份"
+ },
+ {
+  "offset": 167564,
+  "final_text": "三成无资格拥有之物"
+ },
+ {
+  "offset": 167584,
+  "final_text": "洞之峠"
+ },
+ {
+  "offset": 167592,
+  "final_text": "为爱而活的义"
+ },
+ {
+  "offset": 167608,
+  "final_text": "梦与现实"
+ },
+ {
+  "offset": 167620,
+  "final_text": "前路"
+ },
+ {
+  "offset": 167628,
+  "final_text": "扭曲苦恼"
+ },
+ {
+  "offset": 167640,
+  "final_text": "义与爱"
+ },
+ {
+  "offset": 167648,
+  "final_text": "雾中"
+ },
+ {
+  "offset": 167656,
+  "final_text": "义之誓言"
+ },
+ {
+  "offset": 167668,
+  "final_text": "天下统一"
+ },
+ {
+  "offset": 167680,
+  "final_text": "重担"
+ },
+ {
+  "offset": 167688,
+  "final_text": "忍耐的意义"
+ },
+ {
+  "offset": 167708,
+  "final_text": "泰平的黎明"
+ },
+ {
+  "offset": 167720,
+  "final_text": "战场的终焉"
+ },
+ {
+  "offset": 167732,
+  "final_text": "约定的天下"
+ },
+ {
+  "offset": 167744,
+  "final_text": "参阵小田原"
+ },
+ {
+  "offset": 167756,
+  "final_text": "夺取天下的理由"
+ },
+ {
+  "offset": 167772,
+  "final_text": "暗跃之影"
+ },
+ {
+  "offset": 167784,
+  "final_text": "凶风二阵"
+ },
+ {
+  "offset": 167796,
+  "final_text": "蝶之归所"
+ },
+ {
+  "offset": 167812,
+  "final_text": "无云晴空"
+ },
+ {
+  "offset": 167824,
+  "final_text": "真之军略"
+ },
+ {
+  "offset": 167836,
+  "final_text": "兵为诡道"
+ },
+ {
+  "offset": 167848,
+  "final_text": "约定"
+ },
+ {
+  "offset": 167856,
+  "final_text": "一丝笑容"
+ },
+ {
+  "offset": 167868,
+  "final_text": "无明荒野"
+ },
+ {
+  "offset": 167880,
+  "final_text": "消失的笑容"
+ },
+ {
+  "offset": 167892,
+  "final_text": "言笑之友"
+ },
+ {
+  "offset": 167904,
+  "final_text": "藤花"
+ },
+ {
+  "offset": 167912,
+  "final_text": "分别的道路"
+ },
+ {
+  "offset": 167928,
+  "final_text": "预感"
+ },
+ {
+  "offset": 167936,
+  "final_text": "红叶下的酒杯"
+ },
+ {
+  "offset": 167952,
+  "final_text": "光秀之愿"
+ },
+ {
+  "offset": 167964,
+  "final_text": "邂逅与道别"
+ },
+ {
+  "offset": 167976,
+  "final_text": "赴本能寺…"
+ },
+ {
+  "offset": 167988,
+  "final_text": "无战之地平"
+ },
+ {
+  "offset": 168000,
+  "final_text": "信长之愿"
+ },
+ {
+  "offset": 168012,
+  "final_text": "桶狭间之交错"
+ },
+ {
+  "offset": 168028,
+  "final_text": "该背负的证明"
+ },
+ {
+  "offset": 168044,
+  "final_text": "乱之舞"
+ },
+ {
+  "offset": 168052,
+  "final_text": "战士大暴动"
+ },
+ {
+  "offset": 168068,
+  "final_text": "信念之枪"
+ },
+ {
+  "offset": 168080,
+  "final_text": "各自的生存方式"
+ },
+ {
+  "offset": 168100,
+  "final_text": "友情之誓"
+ },
+ {
+  "offset": 168112,
+  "final_text": "丧失"
+ },
+ {
+  "offset": 168120,
+  "final_text": "视角旋转"
+ },
+ {
+  "offset": 168132,
+  "final_text": "切换地图"
+ },
+ {
+  "offset": 168144,
+  "final_text": "紧急回避"
+ },
+ {
+  "offset": 168156,
+  "final_text": "跳跃"
+ },
+ {
+  "offset": 168168,
+  "final_text": "防御、后视角移动"
+ },
+ {
+  "offset": 168188,
+  "final_text": "特殊架势"
+ },
+ {
+  "offset": 168200,
+  "final_text": "无双奥义"
+ },
+ {
+  "offset": 168212,
+  "final_text": "蓄力攻击"
+ },
+ {
+  "offset": 168228,
+  "final_text": "普通攻击"
+ },
+ {
+  "offset": 168240,
+  "final_text": "中止"
+ },
+ {
+  "offset": 168248,
+  "final_text": "成功"
+ },
+ {
+  "offset": 168256,
+  "final_text": "执行中"
+ },
+ {
+  "offset": 168264,
+  "final_text": "速武者"
+ },
+ {
+  "offset": 168272,
+  "final_text": "爆忍"
+ },
+ {
+  "offset": 168280,
+  "final_text": "突忍"
+ },
+ {
+  "offset": 168288,
+  "final_text": "巫女"
+ },
+ {
+  "offset": 168296,
+  "final_text": "僧侣"
+ },
+ {
+  "offset": 168304,
+  "final_text": "弓兵"
+ },
+ {
+  "offset": 168312,
+  "final_text": "铳兵"
+ },
+ {
+  "offset": 168320,
+  "final_text": "女忍者"
+ },
+ {
+  "offset": 168328,
+  "final_text": "忍者"
+ },
+ {
+  "offset": 168336,
+  "final_text": "女武者"
+ },
+ {
+  "offset": 168344,
+  "final_text": "武者"
+ },
+ {
+  "offset": 168352,
+  "final_text": "背水之阵"
+ },
+ {
+  "offset": 168368,
+  "final_text": "为虎添翼"
+ },
+ {
+  "offset": 168384,
+  "final_text": "永劫回归"
+ },
+ {
+  "offset": 168400,
+  "final_text": "气焰万丈"
+ },
+ {
+  "offset": 168420,
+  "final_text": "快刀乱麻"
+ },
+ {
+  "offset": 168436,
+  "final_text": "天命反转"
+ },
+ {
+  "offset": 168456,
+  "final_text": "虎视眈眈"
+ },
+ {
+  "offset": 168472,
+  "final_text": "大山鸣动"
+ },
+ {
+  "offset": 168492,
+  "final_text": "一射神通"
+ },
+ {
+  "offset": 168512,
+  "final_text": "电光石火"
+ },
+ {
+  "offset": 168528,
+  "final_text": "行云流水"
+ },
+ {
+  "offset": 168548,
+  "final_text": "青云之志"
+ },
+ {
+  "offset": 168572,
+  "final_text": "狮子奋迅"
+ },
+ {
+  "offset": 168588,
+  "final_text": "现世御身"
+ },
+ {
+  "offset": 168600,
+  "final_text": "明镜止水"
+ },
+ {
+  "offset": 168620,
+  "final_text": "千里天眼"
+ },
+ {
+  "offset": 168636,
+  "final_text": "金刚坚固"
+ },
+ {
+  "offset": 168652,
+  "final_text": "前田庆次之请求　真相是…"
+ },
+ {
+  "offset": 168680,
+  "final_text": "前田庆次之请求　其二"
+ },
+ {
+  "offset": 168704,
+  "final_text": "前田庆次之请求"
+ },
+ {
+  "offset": 168720,
+  "final_text": "明智光秀之请求　其三"
+ },
+ {
+  "offset": 168744,
+  "final_text": "明智光秀之请求　其二"
+ },
+ {
+  "offset": 168768,
+  "final_text": "明智光秀之请求"
+ },
+ {
+  "offset": 168784,
+  "final_text": "森兰丸之请求　其二"
+ },
+ {
+  "offset": 168808,
+  "final_text": "森兰丸之请求"
+ },
+ {
+  "offset": 168824,
+  "final_text": "听天由命"
+ },
+ {
+  "offset": 168840,
+  "final_text": "秘密比武　开幕！"
+ },
+ {
+  "offset": 168860,
+  "final_text": "无限的极致"
+ },
+ {
+  "offset": 168872,
+  "final_text": "鬼岛津的侵攻"
+ },
+ {
+  "offset": 168888,
+  "final_text": "甲斐之虎的军略"
+ },
+ {
+  "offset": 168904,
+  "final_text": "越后之龙的斗争"
+ },
+ {
+  "offset": 168920,
+  "final_text": "夺取黄金"
+ },
+ {
+  "offset": 168936,
+  "final_text": "埋藏金传闻"
+ },
+ {
+  "offset": 168948,
+  "final_text": "财宝的地图"
+ },
+ {
+  "offset": 168960,
+  "final_text": "驱逐山贼"
+ },
+ {
+  "offset": 168972,
+  "final_text": "火场救援"
+ },
+ {
+  "offset": 168988,
+  "final_text": "大猎物"
+ },
+ {
+  "offset": 169000,
+  "final_text": "生命代价"
+ },
+ {
+  "offset": 169012,
+  "final_text": "挑战无双之人"
+ },
+ {
+  "offset": 169032,
+  "final_text": "薄幸佳人"
+ },
+ {
+  "offset": 169044,
+  "final_text": "立身出世之志"
+ },
+ {
+  "offset": 169060,
+  "final_text": "巫女的劝诱行脚"
+ },
+ {
+  "offset": 169076,
+  "final_text": "难攻不落之堂"
+ },
+ {
+  "offset": 169092,
+  "final_text": "被监禁的公主"
+ },
+ {
+  "offset": 169108,
+  "final_text": "登庸试验"
+ },
+ {
+  "offset": 169120,
+  "final_text": "试炼之堂"
+ },
+ {
+  "offset": 169132,
+  "final_text": "捕获浪人"
+ },
+ {
+  "offset": 169144,
+  "final_text": "劝诱武将"
+ },
+ {
+  "offset": 169156,
+  "final_text": "秘药的材料"
+ },
+ {
+  "offset": 169168,
+  "final_text": "护卫杂货店主人"
+ },
+ {
+  "offset": 169188,
+  "final_text": "护卫商人"
+ },
+ {
+  "offset": 169200,
+  "final_text": "荷驮头救出战"
+ }
+]

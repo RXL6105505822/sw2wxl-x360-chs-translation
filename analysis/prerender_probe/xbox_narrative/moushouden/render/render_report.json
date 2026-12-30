@@ -1,0 +1,4566 @@
+[
+ {
+  "font_size": 33,
+  "n_lines": 13,
+  "n_blocks": 6,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 545,
+  "last_ink_bottom": 752,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "永禄三年 (1560)，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 265,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "东海道第一弓取‧今川义元",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 378,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "率领大军从骏府出发，目标直指京都。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 545,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "途中，今川军侵入织田领地。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "义元下令将其压制。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "织田军将被轻易击溃，",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "在任何人看来都显而易见。",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "因为织田的兵力，",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 246,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "连今川军的十分之一都不到。",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "织田将士们抱持悲壮的觉悟出阵。",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "其中就有家老‧柴田胜家，",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 356,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 5,
+    "line": 0,
+    "text": "以及敬称胜家为「叔父大人」的",
+    "ink_top": 677,
+    "ink_left": 6,
+    "ink_right": 466,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 5,
+    "line": 1,
+    "text": "前田利家的身影…。",
+    "ink_top": 719,
+    "ink_left": 6,
+    "ink_right": 280,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3087,
+  "char": "前田利家",
+  "stage": "桶狭间之战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 13,
+  "n_blocks": 5,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 479,
+  "last_ink_bottom": 710,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "在桶狭间，织田军取得胜利，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "名门今川家就此灭亡。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "此后，织田信长进入京都，",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "转眼间平定畿内，",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 2,
+    "text": "又为讨伐朝仓氏而远征越前。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "信长势如破竹。",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 215,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "然而，在他的背后，",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 2,
+    "text": "妹婿浅井长政的军队正逼近而来。",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "长政重朝仓同盟之义，",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "选择了离反。",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 182,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "为免遭夹击，信长下令全军撤退。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "担当几乎无生还希望的殿军者，",
+    "ink_top": 635,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 2,
+    "text": "正是羽柴秀吉与前田利家…。",
+    "ink_top": 677,
+    "ink_left": 6,
+    "ink_right": 412,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3088,
+  "char": "前田利家",
+  "stage": "金崎撤退战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 11,
+  "n_blocks": 4,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 497,
+  "last_ink_bottom": 585,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "前田利家圆满完成殿军之责，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "织田信长渡过了最大的危机。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "回到岐阜的信长重整态势后，",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 411,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "在近江‧姊川与浅井‧朝仓联军决战，",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 497,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 2,
+    "text": "将其击破。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 149,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "挽回战局的信长，",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "为扫荡畿内的敌对势力，",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 2,
+    "text": "任命羽柴秀吉为先锋。",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "利家决定",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 138,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "与崭露头角的秀吉共同行动，",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 2,
+    "text": "以此立身处世。",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 214,
+    "ink_height": 34,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3089,
+  "char": "前田利家",
+  "stage": "大坂湾之战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 11,
+  "n_blocks": 5,
+  "n_lines_scaled": 1,
+  "min_xscale": 0.9521,
+  "max_ink_right": 582,
+  "last_ink_bottom": 626,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "在大坂湾获胜的织田军，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "乘势扩大版图。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 215,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "与此同时，在四国，",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "土佐之雄‧长宗我部元亲",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 345,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 2,
+    "text": "降服邻近势力，逐渐崛起。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 379,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "信长对这一动向深感警惕，决心四国征伐，",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 582,
+    "ink_height": 33,
+    "xscale": 0.9521
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "遂派遣羽柴秀吉与前田利家。",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "奉命出征的秀吉与利家，",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "进驻四国登陆最前线的小岛，",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 2,
+    "text": "研究对长宗我部之战的军略。",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "就在此时，一名急使冲进了阵幕。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3090,
+  "char": "前田利家",
+  "stage": "四国征伐"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 11,
+  "n_blocks": 5,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 545,
+  "last_ink_bottom": 626,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "前田利家与羽柴秀吉击破长宗我部军，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 545,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "又大返军讨伐了主君之仇明智光秀。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 512,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "凭此胜利，",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 149,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "秀吉取得了织田信长继承者的地位。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 512,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "天下人心归向秀吉，",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "唯有柴田胜家不肯顺从时代潮流。",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 478,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "秀吉与胜家的对决已不可避，",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "两军各自向贱岳进军。",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "决战前夜，在凄怆的雨中，",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "利家前往他所敬称「叔父大人」的",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 500,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 2,
+    "text": "胜家之处…。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 181,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3091,
+  "char": "前田利家",
+  "stage": "贱岳之战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 11,
+  "n_blocks": 5,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 545,
+  "last_ink_bottom": 627,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "前田利家惊呆了。",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "主君织田信长突然下令他",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 369,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "进行一场模拟战。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "主命难违，他急忙赶赴现场一看，",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "作为攻略目标的城中竟满是敌影。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "城外却连一个友军的影子都没有，",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "武田信玄等古今名将却挤得满满当当。",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 545,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "为什么没有友军？",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 253,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "为什么突然要打模拟战？",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 352,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "利家百思不得其解，",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "抱持呕血般的心情站上了战场。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 34,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3092,
+  "char": "前田利家",
+  "stage": "天正御前仕合"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 12,
+  "n_blocks": 4,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 511,
+  "last_ink_bottom": 626,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "天正十三年 (1585)，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 298,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "土佐之雄‧长宗我部元亲",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 345,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "完成了四国统一。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "同一时期，丰臣秀吉继承信长遗志，",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 511,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "开始迈向天下统一的行动。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 2,
+    "text": "亲率大军出阵四国。",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "面对与丰臣军悬殊的兵力差距，",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "长宗我部元亲知晓，时代的大浪",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 468,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 2,
+    "text": "正要将自己吞没。",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "然而，元亲",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 171,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "依然要抵抗时代潮流，",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 2,
+    "text": "向丰臣军发起了挑战。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 312,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3093,
+  "char": "长宗我部元亲",
+  "stage": "四国征伐"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 10,
+  "n_blocks": 5,
+  "n_lines_scaled": 1,
+  "min_xscale": 0.8324,
+  "max_ink_right": 582,
+  "last_ink_bottom": 584,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "长宗我部元亲击破了丰臣军。",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "然而，在战斗之中，",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "元亲被秀吉的人情味所吸引，",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 2,
+    "text": "决定归顺丰臣家。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "由此收服四国的秀吉，",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 312,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "将目光投向了九州。",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "恰在此时，九州被称作「鬼岛津」而令人畏惧的",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 582,
+    "ink_height": 33,
+    "xscale": 0.8324
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "岛津军正企图压制全土。",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 345,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "元亲作为丰臣军先锋，",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "踏上了那片九州之地。",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3094,
+  "char": "长宗我部元亲",
+  "stage": "九州征伐"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 12,
+  "n_blocks": 5,
+  "n_lines_scaled": 2,
+  "min_xscale": 0.8597,
+  "max_ink_right": 582,
+  "last_ink_bottom": 668,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "击破岛津军、将九州也收入囊中的",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 500,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "丰臣秀吉着手讨伐残存的对抗势力——",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 573,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "关东‧北条氏。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 191,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "北条氏据守的小田原城，是天下闻名的坚城。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 582,
+    "ink_height": 33,
+    "xscale": 0.9028
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "秀吉则动员全国大名，",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "以压倒性的物量发起挑战。",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 379,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "诸大名从东西两面围攻小田原城。",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "土佐之雄‧长宗我部元亲",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 345,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 2,
+    "text": "就在攻打城东侧的军中。",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "将最信赖的男子‧信亲的心怀揣于胸…",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 540,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "跨越信亲之死，",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 215,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 2,
+    "text": "为了信亲，为了在这时代中凄绝地贯彻意志…。",
+    "ink_top": 635,
+    "ink_left": 6,
+    "ink_right": 582,
+    "ink_height": 33,
+    "xscale": 0.8597
+   }
+  ],
+  "xb_entry": 3095,
+  "char": "长宗我部元亲",
+  "stage": "小田原城攻略战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 14,
+  "n_blocks": 6,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 512,
+  "last_ink_bottom": 795,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "小田原城陷落，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 215,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "丰臣秀吉统一了天下。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "然而秀吉死后，",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 215,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "欲守护丰臣之世的石田三成",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 402,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 2,
+    "text": "与欲建立新世的德川家康相互对立。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 512,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "诸大名分成三成的西军",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 336,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "与家康的东军，在美浓对峙。",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "两军持续虎视眈眈之际，",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "西军参谋‧岛左近",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 246,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 2,
+    "text": "派出一军进至杭濑川。",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "此乃诱引并歼灭东军一部之策。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 5,
+    "line": 0,
+    "text": "天下大势流向德川之际，",
+    "ink_top": 677,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 5,
+    "line": 1,
+    "text": "为抵抗时代，",
+    "ink_top": 719,
+    "ink_left": 6,
+    "ink_right": 182,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 5,
+    "line": 2,
+    "text": "元亲也站上了战场。",
+    "ink_top": 761,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 34,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3096,
+  "char": "长宗我部元亲",
+  "stage": "杭濑川之战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 10,
+  "n_blocks": 5,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 446,
+  "last_ink_bottom": 585,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "西军赢得杭濑川之战，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "士气大为高涨。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 215,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "当夜。",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 82,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "收到东军有所行动的消息后，",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 2,
+    "text": "西军也开始移动。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "拂晓时分，两军在关原对峙。",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "庆长五年 (1600) 九月十五日，",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 440,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "史上最大的合战即将开始。",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "元亲也作为西军将领立于此地，",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "准备抗击大敌…。",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 247,
+    "ink_height": 34,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3097,
+  "char": "长宗我部元亲",
+  "stage": "关原之战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 15,
+  "n_blocks": 6,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 576,
+  "last_ink_bottom": 836,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "天正十年 (1582)，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 265,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "长宗我部元亲即将完成四国统一。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "与此同时，织田信长开始西方攻略。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 512,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "中国方面，派明智光秀增援羽柴秀吉。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 543,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "光秀也不返军京都，径直西进。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 2,
+    "text": "四国方面，则命其子信孝讨伐长宗我部。",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 576,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "对此，元亲",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 171,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "与纪伊‧杂贺众的杂贺孙市联手，",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 455,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 2,
+    "text": "在大坂湾击破信孝的军队。",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "寄宿本能寺的信长闻讯大怒。",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "亲率大军压制长宗我部军。",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 2,
+    "text": "元亲被逼至最终防线小岛。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "更甚者，得到光秀援军的秀吉在中国路",
+    "ink_top": 677,
+    "ink_left": 6,
+    "ink_right": 567,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "击破毛利，大返军杀向四国。",
+    "ink_top": 719,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 5,
+    "line": 0,
+    "text": "元亲就此迎来了最大的危机。",
+    "ink_top": 803,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3098,
+  "char": "长宗我部元亲",
+  "stage": "信长四国征伐"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 10,
+  "n_blocks": 4,
+  "n_lines_scaled": 2,
+  "min_xscale": 0.9187,
+  "max_ink_right": 582,
+  "last_ink_bottom": 542,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "伽罗奢为了开阔自己的见闻，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "正打算踏上巡游诸国的旅程。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "就在出发前夕，伽罗奢",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 336,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "遇见了率领铁炮佣兵集团‧杂贺众的孙市。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 582,
+    "ink_height": 33,
+    "xscale": 0.9914
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "孙市受织田军之托，",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "正前往近江，准备参加讨伐离反的浅井长政",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 582,
+    "ink_height": 34,
+    "xscale": 0.9187
+   },
+   {
+    "block": 2,
+    "line": 2,
+    "text": "及其盟友朝仓氏之战。",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "对见识过未知世界的孙市，",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "伽罗奢心怀敬意。",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 2,
+    "text": "她决定与孙市一同行动。",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3099,
+  "char": "伽罗奢",
+  "stage": "姊川之战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 11,
+  "n_blocks": 5,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 545,
+  "last_ink_bottom": 627,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "在伽罗奢的活跃之下，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "织田军击破了浅井‧朝仓联军。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 422,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "此战之后，",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 149,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "伽罗奢与杂贺孙市一同前往远江。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "在此之前，甲斐的武田信玄",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 402,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "为向天下施行王道而决意上洛，",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 2,
+    "text": "侵入远江‧德川领地。",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 290,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "为助德川家康对抗战国最强的武田军，",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 545,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "羽柴秀吉派出了杂贺众。",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "孙市投身决死之战。",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "在他身旁，有伽罗奢的身影…。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 445,
+    "ink_height": 34,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3100,
+  "char": "伽罗奢",
+  "stage": "三方原之战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 13,
+  "n_blocks": 6,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 479,
+  "last_ink_bottom": 753,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "伽罗奢与杂贺孙市一同",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 335,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "从三方原的激战中生还。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "给孙市的下一份委托，",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "来自一揆众的参阵请求。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "此时，一揆众",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 204,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "正遭受信长所率织田军的攻势。",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "一揆众向西国的毛利军",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 336,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "请求物资援助。",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 215,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 2,
+    "text": "欲加阻止的织田军则封锁了海上。",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "以大坂湾为舞台，",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 247,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "一场大规模攻防战即将展开。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 5,
+    "line": 0,
+    "text": "孙市站在一揆众一方。",
+    "ink_top": 677,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 5,
+    "line": 1,
+    "text": "伽罗奢的身影也在那里。",
+    "ink_top": 719,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 34,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3101,
+  "char": "伽罗奢",
+  "stage": "大坂湾之战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 11,
+  "n_blocks": 5,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 545,
+  "last_ink_bottom": 625,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "多亏伽罗奢奋战，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "孙市等人击破了封锁大坂湾的织田军，",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 545,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "完成了委托。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 182,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "然而，对此勃然大怒的织田信长",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 468,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "下令将杂贺众的根据地彻底毁灭。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "对杂贺之里",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 171,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "执拗的攻击开始了。",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "接到消息的孙市，",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "急忙赶回同伴等候的村子。",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "担心孙市安危的伽罗奢也",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 369,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "急忙赶往杂贺之里…。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 313,
+    "ink_height": 32,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3102,
+  "char": "伽罗奢",
+  "stage": "杂贺攻伐"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 14,
+  "n_blocks": 6,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 512,
+  "last_ink_bottom": 794,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "漫长的岁月流逝。",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "孙市生死不明，",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 215,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "伽罗奢被带回娘家，",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 2,
+    "text": "成为了细川忠兴的妻子。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "在此期间，织田信长陨落于本能寺，",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 512,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "继承其位的丰臣秀吉也离开了人世。",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 512,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "时代陷入混乱。",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 213,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "石田三成与德川家康的对立",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 401,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 2,
+    "text": "发展成关原之战。",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "三成等西军为拉拢",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 270,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "加入家康东军的忠兴，",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 2,
+    "text": "包围了伽罗奢的宅邸。",
+    "ink_top": 635,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 5,
+    "line": 0,
+    "text": "伽罗奢拒绝成为人质后，",
+    "ink_top": 719,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 5,
+    "line": 1,
+    "text": "西军便动用了武力。",
+    "ink_top": 761,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3103,
+  "char": "伽罗奢",
+  "stage": "大坂屋敷脱出战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 10,
+  "n_blocks": 4,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 545,
+  "last_ink_bottom": 542,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "一场以豪腕决出战国第一美女的战斗，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 545,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "正在贱岳之地展开。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "此即世间所称的“贱岳之变”。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "伽罗奢与杂贺孙市",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 269,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "踏入了这片可怕的修罗之地。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "面对被杀气吓到的伽罗奢，",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "孙市主张参战。",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 215,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "浓姬、阿市、阿国、稻姬、訚千代…",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 531,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "在艳美无双的美女们面前，",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 2,
+    "text": "孙市似乎另有图谋…。",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 313,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3104,
+  "char": "伽罗奢",
+  "stage": "贱岳之变乱入"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 11,
+  "n_blocks": 5,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 542,
+  "last_ink_bottom": 626,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "被称为东海道第一弓取的",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 368,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "骏河大名‧今川义元，",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 290,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "酷爱蹴鞠。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 149,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "某日他心血来潮，为寻找愿与自己",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 501,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "一同蹴鞠的同伴，踏上了旅途。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "他首先拜访有姻亲关系的",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 368,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "甲斐之虎‧武田信玄。",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 288,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "当时，信玄正欲与越后之龙‧上杉谦信",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 542,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "一决雌雄，即将出阵。",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "义元便与信玄一同，",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "意气风发地前往川中岛。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3105,
+  "char": "今川义元",
+  "stage": "川中岛之战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 10,
+  "n_blocks": 4,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 578,
+  "last_ink_bottom": 542,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "川中岛之战因义元的活跃而获胜，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "但信玄与谦信只是互相认可对方的军略，",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 578,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "始终未能与大家一起蹴鞠。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "义元再次寻找蹴鞠同伴，踏上漂泊之旅，",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 578,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "随后，漫长的时光流逝。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 346,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "义元偶然来到浅井长政的居城‧小谷，",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 521,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "这里正被织田信长的大军包围，",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 2,
+    "text": "他恰好路过此地。",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "义元不经意间，决定与长政等人一起",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 534,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "与织田军作战。",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 215,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3106,
+  "char": "今川义元",
+  "stage": "小谷城防卫战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 11,
+  "n_blocks": 5,
+  "n_lines_scaled": 2,
+  "min_xscale": 0.9028,
+  "max_ink_right": 582,
+  "last_ink_bottom": 625,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "因今川义元的活跃，小谷之战取得了胜利。",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 582,
+    "ink_height": 34,
+    "xscale": 0.9552
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "然而，大家又一次",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 270,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "没能一起蹴鞠。",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 215,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 2,
+    "text": "义元再度寻找蹴鞠同伴，继续漂泊。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 512,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "随后，漫长的时光流逝。",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 346,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "抵达九州的义元，",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 2,
+    "text": "与成为天下人的丰臣秀吉重逢。",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "得知秀吉是为统一天下，",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "前来征伐九州霸主‧岛津军。",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 389,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "义元决定，这次一定要为了与众人一起蹴鞠，",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 582,
+    "ink_height": 33,
+    "xscale": 0.9028
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "加入丰臣军。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 182,
+    "ink_height": 32,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3107,
+  "char": "今川义元",
+  "stage": "九州征伐"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 10,
+  "n_blocks": 5,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 498,
+  "last_ink_bottom": 584,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "因今川义元奋战，岛津军被降服，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 477,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "丰臣秀吉平定了九州。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "秀吉为完成天下统一，",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "决意讨伐小田原‧北条氏。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 356,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "动员诸大名，以大军包围",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 368,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "天下闻名的坚城‧小田原城。",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 389,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "一个大家都能踢蹴鞠生活的世间…",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 498,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "为了创造这样的世间，",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "与秀吉一同行动的义元，",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 2,
+    "text": "也在这支包围小田原城的军中。",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3108,
+  "char": "今川义元",
+  "stage": "小田原城攻略战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 10,
+  "n_blocks": 5,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 578,
+  "last_ink_bottom": 585,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "小田原城陷落，丰臣秀吉完成天下统一。",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 578,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "然而，诸大名只顾为太平到来而欢庆，",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 545,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "义元却始终无法与大家一起蹴鞠。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "随后，时光流逝。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 247,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "秀吉死后，天下被德川家康的东军",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 501,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "与石田三成的西军一分为二。",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "东西两军在美浓‧关原对峙。",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 389,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "决定天下归属的大战即将开始。",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "义元为了与大家一起蹴鞠，",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "加入了曾为今川家人质的家康一方。",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 512,
+    "ink_height": 34,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3109,
+  "char": "今川义元",
+  "stage": "关原之战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 10,
+  "n_blocks": 5,
+  "n_lines_scaled": 2,
+  "min_xscale": 0.9028,
+  "max_ink_right": 582,
+  "last_ink_bottom": 584,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "永禄三年 (1560)，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 265,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "东海道第一弓取‧今川义元为实现上洛，",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 554,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "亲率大军从骏府出发。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "义元侵入邻国尾张后，",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "下令全军压制尾张。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "义元与甲斐武田信玄、关东北条氏康结盟，",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 582,
+    "ink_height": 34,
+    "xscale": 0.9521
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "全无后顾之忧，况且",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 303,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 2,
+    "text": "统治尾张的不过是个被称为「傻瓜」的男人。",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 582,
+    "ink_height": 33,
+    "xscale": 0.9028
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "义元确信胜利在握…",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 300,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "然而…。",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 115,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3110,
+  "char": "今川义元",
+  "stage": "桶狭间之战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 11,
+  "n_blocks": 5,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 512,
+  "last_ink_bottom": 627,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "天下人‧丰臣秀吉亡故后，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 356,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "德川家康与石田三成的对立公开化。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 512,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "太平之世开始蒙上阴影，",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "各地盗贼出没。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 215,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "年轻的剑客‧佐佐木小次郎，",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 389,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "在这样的时势中游历诸国。",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "某日，在小次郎落脚的一个寒村，",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "海盗的袭击正刚刚开始。",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "抢夺者与被夺者。",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "小次郎亲眼目睹了",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 269,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 2,
+    "text": "这幅可称乱世缩影的光景。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 34,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3111,
+  "char": "佐佐木小次郎",
+  "stage": "海贼讨伐战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 11,
+  "n_blocks": 4,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 545,
+  "last_ink_bottom": 585,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "佐佐木小次郎",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 204,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "被德川家臣‧本多正信看中其本领，",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 488,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "开始为德川家效力。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "庆长五年 (1600年)，",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 298,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "德川家康与石田三成的对立达到顶点，",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 545,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 2,
+    "text": "两阵营分为东西两军，在美浓对峙。",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 512,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "东军将领‧野一色赖母",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 312,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "因西军参谋‧岛左近之计，",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 354,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 2,
+    "text": "在突出至杭濑川时遭伏兵袭击。",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "东军各队陷入混乱。",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "佐佐木小次郎就在这片战场上。",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 34,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3112,
+  "char": "佐佐木小次郎",
+  "stage": "杭濑川之战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 11,
+  "n_blocks": 4,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 545,
+  "last_ink_bottom": 584,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "佐佐木小次郎",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 204,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "为东军在杭濑川的胜利立下大功。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "德川家康率领的东军，",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "开始移动以将战局引入其擅长的野战，",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 545,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 2,
+    "text": "在关原布阵。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 182,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "在杭濑川战败的西军也于当夜",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 435,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "将阵地转移至关原，",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 2,
+    "text": "企图以大会战屠灭东军。",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "战国最大的战斗即将开始之际，",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 445,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "小次郎察觉到，",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 215,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 2,
+    "text": "西军之中有剑豪‧宫本武藏。",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 389,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3113,
+  "char": "佐佐木小次郎",
+  "stage": "关原之战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 12,
+  "n_blocks": 4,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 446,
+  "last_ink_bottom": 626,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "东军赢得关原之战。",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "德川家康就任征夷大将军，",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "在江户开设幕府。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "家康见幕府政治步入正轨后，",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "为谋求与丰臣家融和，",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 2,
+    "text": "决定在京都‧二条城会见秀赖。",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 422,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "然而，家康的谋臣‧本多正信",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 411,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "视之为除掉秀赖的好机会，",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 2,
+    "text": "驱使佐佐木小次郎出手。",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "另一方面，丰臣将领‧真田幸村",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 444,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "察觉正信的谋略，为加以阻止，",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 2,
+    "text": "与宫本武藏一同潜入京都。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3114,
+  "char": "佐佐木小次郎",
+  "stage": "京洛动乱"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 11,
+  "n_blocks": 5,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 446,
+  "last_ink_bottom": 626,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "自岩流岛败北以来，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 278,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "小次郎一直期盼着",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 270,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "与宫本武藏再战。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "此时，天下局势风云告急。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "德川家康终于发兵讨伐大坂。",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "对此，真田幸村",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 237,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "贯彻义与友情，进入大坂城。",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 2,
+    "text": "为助幸村，武藏也加入丰臣方。",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "与武藏再次一战。",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "为达成这个目的，",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 2,
+    "text": "小次郎加入了大坂城的围攻。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3115,
+  "char": "佐佐木小次郎",
+  "stage": "大坂之阵"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 10,
+  "n_blocks": 5,
+  "n_lines_scaled": 2,
+  "min_xscale": 0.9028,
+  "max_ink_right": 582,
+  "last_ink_bottom": 584,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "年轻的天才剑士‧佐佐木小次郎，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 455,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "想要近距离感受宫本武藏的剑。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "恰在此时，织田信长麾下重镇",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 435,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "羽柴秀吉与柴田胜家各自率军，",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 2,
+    "text": "听说将要举行模拟战。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 313,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "那阵容可谓群英荟萃。",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "无一不是声名显赫的名将。",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "魔王之军…若挡在前路，唯有死。",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 478,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "要感受武藏的剑，没有比这更好的舞台了…",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 582,
+    "ink_height": 33,
+    "xscale": 0.9231
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "这样想的瞬间，小次郎的身体已经动了起来。",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 582,
+    "ink_height": 33,
+    "xscale": 0.9028
+   }
+  ],
+  "xb_entry": 3116,
+  "char": "佐佐木小次郎",
+  "stage": "天正御前仕合乱入"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 11,
+  "n_blocks": 4,
+  "n_lines_scaled": 1,
+  "min_xscale": 0.9187,
+  "max_ink_right": 582,
+  "last_ink_bottom": 584,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "永禄三年 (1560)，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 265,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "东海道第一弓取‧今川义元",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 378,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "率领大军从骏府出发，目标直指京都。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 545,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "途中，今川军侵入织田领地。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "义元下令压制织田领地。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "对此，织田家老‧柴田胜家",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 378,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "与敬称自己为「叔父大人」的前田利家等人",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 582,
+    "ink_height": 34,
+    "xscale": 0.9187
+   },
+   {
+    "block": 2,
+    "line": 2,
+    "text": "急忙赶往桶狭间。",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "胜家等人的军队连今川军的十分之一",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 534,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "都不到。然而，胜家为守护织田家，",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 512,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 2,
+    "text": "毅然迎向了今川的大军。",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3117,
+  "char": "柴田胜家",
+  "stage": "桶狭间之战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 13,
+  "n_blocks": 6,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 545,
+  "last_ink_bottom": 752,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "柴田胜家等人突袭并击破了今川义元。",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 545,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "此战令今川灭亡。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "织田信长威名远播，",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 2,
+    "text": "踏上通向天下布武之路。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "另一方面，在武田家，",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "信玄之子‧胜赖行动日趋活跃，",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 422,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 2,
+    "text": "频频威胁织田领地。",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "与武田的对决已不可避免。",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "做出这一判断的信长，",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "为葬送战国最强的武田骑马军团，",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 2,
+    "text": "发兵出征。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 149,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 5,
+    "line": 0,
+    "text": "三河‧长筱。",
+    "ink_top": 677,
+    "ink_left": 6,
+    "ink_right": 158,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 5,
+    "line": 1,
+    "text": "改变时代的合战即将在这里开始。",
+    "ink_top": 719,
+    "ink_left": 6,
+    "ink_right": 478,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3118,
+  "char": "柴田胜家",
+  "stage": "长筱之战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 11,
+  "n_blocks": 4,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 554,
+  "last_ink_bottom": 584,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "织田军在长筱一战中",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 301,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "给武田军以毁灭性打击。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "武士的时代结束了。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "信长乘势追击，",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 215,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "图谋讨灭敌对势力浅井‧朝仓。",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 421,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "朝仓是越前的旧豪族。",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 313,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "浅井长政重朝仓同盟之义，",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 2,
+    "text": "虽是妹婿，却成了离反的仇敌。",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "织田军包围了长政的居城近江‧小谷城。",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 554,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "想亲眼确认长政临终之姿的",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 401,
+    "ink_height": 34,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 2,
+    "text": "胜家，也在这支围攻军中。",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3119,
+  "char": "柴田胜家",
+  "stage": "小谷城攻略战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 11,
+  "n_blocks": 5,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 512,
+  "last_ink_bottom": 627,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "小谷城陷落，与织田信长对抗的",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 467,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "浅井‧朝仓就此灭亡。",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 290,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "此后，信长对敌对势力",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 334,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "展开多方面作战，加速天下布武。",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "前田利家与羽柴秀吉",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 303,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "在大坂湾击败一揆众后，",
+    "ink_top": 299,
+    "ink_left": 6,
+    "ink_right": 347,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 2,
+    "text": "转战至毛利治下的中国地方。",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 413,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "胜家则保持着依然不可轻视的势力，",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 512,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "前往征伐武田胜赖。",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "胜赖则接受谋将‧真田昌幸之邀，",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 455,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "准备在信浓迎击胜家。",
+    "ink_top": 593,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 34,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3120,
+  "char": "柴田胜家",
+  "stage": "武田歼灭战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 10,
+  "n_blocks": 5,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 552,
+  "last_ink_bottom": 584,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "织田信长灭亡了名门‧武田家。",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 422,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "然而，信长本人也",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 270,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "因家臣‧明智光秀谋反，陨落于本能寺。",
+    "ink_top": 131,
+    "ink_left": 6,
+    "ink_right": 552,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "胜家得知本能寺之变，",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "却因正与上杉军对阵，动弹不得。",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "就在这段时间里，",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 248,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 1,
+    "text": "羽柴秀吉讨伐光秀，",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 281,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 2,
+    "text": "逐步巩固了信长继承者的地位。",
+    "ink_top": 425,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "胜家下定决心与秀吉对决。",
+    "ink_top": 509,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 1,
+    "text": "在他心中，还有一个决意。",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3121,
+  "char": "柴田胜家",
+  "stage": "贱岳之战"
+ },
+ {
+  "font_size": 33,
+  "n_lines": 10,
+  "n_blocks": 5,
+  "n_lines_scaled": 0,
+  "min_xscale": 1.0,
+  "max_ink_right": 488,
+  "last_ink_bottom": 584,
+  "positions": [
+   {
+    "block": 0,
+    "line": 0,
+    "text": "天正十年 (1582)，",
+    "ink_top": 5,
+    "ink_left": 6,
+    "ink_right": 265,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 1,
+    "text": "柴田胜家受织田信长之命，",
+    "ink_top": 47,
+    "ink_left": 6,
+    "ink_right": 380,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 0,
+    "line": 2,
+    "text": "率领北国方面军攻略上杉领地。",
+    "ink_top": 89,
+    "ink_left": 6,
+    "ink_right": 446,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 0,
+    "text": "就在此时，一封急报",
+    "ink_top": 173,
+    "ink_left": 6,
+    "ink_right": 303,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 1,
+    "text": "送到胜家手中：",
+    "ink_top": 215,
+    "ink_left": 6,
+    "ink_right": 215,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 1,
+    "line": 2,
+    "text": "明智光秀有谋反的动静。",
+    "ink_top": 257,
+    "ink_left": 6,
+    "ink_right": 345,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 0,
+    "text": "如今兵力分散于各方，",
+    "ink_top": 341,
+    "ink_left": 6,
+    "ink_right": 314,
+    "ink_height": 32,
+    "xscale": 1.0
+   },
+   {
+    "block": 2,
+    "line": 1,
+    "text": "信长的护卫正变得薄弱…。",
+    "ink_top": 383,
+    "ink_left": 6,
+    "ink_right": 379,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 3,
+    "line": 0,
+    "text": "直觉信长有危险的胜家当即掉头。",
+    "ink_top": 467,
+    "ink_left": 6,
+    "ink_right": 479,
+    "ink_height": 33,
+    "xscale": 1.0
+   },
+   {
+    "block": 4,
+    "line": 0,
+    "text": "单骑直奔信长所驻的京都‧本能寺。",
+    "ink_top": 551,
+    "ink_left": 6,
+    "ink_right": 488,
+    "ink_height": 33,
+    "xscale": 1.0
+   }
+  ],
+  "xb_entry": 3122,
+  "char": "柴田胜家",
+  "stage": "本能寺之变"
+ }
+]

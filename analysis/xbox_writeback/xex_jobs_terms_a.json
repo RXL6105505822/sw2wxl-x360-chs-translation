@@ -1,0 +1,986 @@
+[
+ {
+  "offset": 151552,
+  "bytes": 16,
+  "text": "ユーザーサポート",
+  "direct_ptr": true
+ },
+ {
+  "offset": 151584,
+  "bytes": 12,
+  "text": "セーブデータ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 151600,
+  "bytes": 8,
+  "text": "通信対戦",
+  "direct_ptr": true
+ },
+ {
+  "offset": 151612,
+  "bytes": 16,
+  "text": "カラーモデル変更",
+  "direct_ptr": true
+ },
+ {
+  "offset": 151632,
+  "bytes": 12,
+  "text": "難易度の追加",
+  "direct_ptr": true
+ },
+ {
+  "offset": 151648,
+  "bytes": 16,
+  "text": "成長上限引き上げ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 151668,
+  "bytes": 14,
+  "text": "秘蔵武器の追加",
+  "direct_ptr": true
+ },
+ {
+  "offset": 151684,
+  "bytes": 14,
+  "text": "新チャージ攻撃",
+  "direct_ptr": true
+ },
+ {
+  "offset": 151700,
+  "bytes": 4,
+  "text": "宝珠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 151708,
+  "bytes": 4,
+  "text": "秘技",
+  "direct_ptr": true
+ },
+ {
+  "offset": 151716,
+  "bytes": 8,
+  "text": "傭兵演武",
+  "direct_ptr": true
+ },
+ {
+  "offset": 151728,
+  "bytes": 14,
+  "text": "新たな参戦武将",
+  "direct_ptr": true
+ },
+ {
+  "offset": 151808,
+  "bytes": 6,
+  "text": "未作成",
+  "direct_ptr": true
+ },
+ {
+  "offset": 151816,
+  "bytes": 57,
+  "text": "真実は闇の中、いや城の中って\\\nやつだ。共に探してみないか。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 151876,
+  "bytes": 45,
+  "text": "城で華でも咲かせてみないか。\\\n喧嘩という華を。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 151924,
+  "bytes": 47,
+  "text": "強いやつが集まるという城で喧\\\n嘩をしてみないか。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 151976,
+  "bytes": 72,
+  "text": "どうやら疑われてしまったよう\\\nです。退却の手はずを整えてい\\\nただけますか。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 152056,
+  "bytes": 76,
+  "text": "あと少し奥まで誰にも気づかれ\\\nずに侵入したいのです。\\\n手伝っていただけますか。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 152136,
+  "bytes": 66,
+  "text": "誰にも気づかれずに城に侵入し\\\nたいのです。手伝っていただけ\\\nますか。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 152204,
+  "bytes": 28,
+  "text": "一緒に情報を集めてください。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 152240,
+  "bytes": 68,
+  "text": "信長様の安寧を邪魔するものた\\\nちを排除してください。\\\n報酬は払います。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 152312,
+  "bytes": 35,
+  "text": "吉凶は運なり。\\\n己の運を試すがよい。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 152348,
+  "bytes": 62,
+  "text": "裏御前仕合を開催する。\\\n我こそは天下無双と思う者はこ\\\nこに集え。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 152412,
+  "bytes": 58,
+  "text": "ここまでよく来た。\\\n己の名誉を賭け無限の極みに上\\\nるがよい。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 152472,
+  "bytes": 26,
+  "text": "我が軍略を打ち破れるかな。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 152504,
+  "bytes": 70,
+  "text": "黄金の階層を見つけた。\\\n見張りがいるので、見つからな\\\nいように奪うのだ。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 152576,
+  "bytes": 76,
+  "text": "徳川の大名が、黄金をどこかに\\\n隠そうとしているらしい。\\\n探してみてはいかがか。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 152656,
+  "bytes": 76,
+  "text": "財宝の地図を手に入れた。\\\nだが、一人では心細い。\\\n一緒についてきてくれないか。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 152736,
+  "bytes": 72,
+  "text": "山賊が城を占拠したようだ。\\\n退治したら、ためこんだ金塊を\\\nもらえるらしい。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 152816,
+  "bytes": 74,
+  "text": "燃える城の中に人が取り残され\\\nた。炎に巻き込まれずに多くの\\\n人を助けてくれ。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 152896,
+  "bytes": 70,
+  "text": "賞金首の居場所の情報を買わな\\\nいか。自分が捕まえた分だけ賞\\\n金がでるぞ。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 152968,
+  "bytes": 37,
+  "text": "自分の実力を見極めよ。\\\n退くも勇気だ。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 153008,
+  "bytes": 41,
+  "text": "無限城に臨む強きものよ、我を\\\n倒してみよ。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 153052,
+  "bytes": 26,
+  "text": "お市さんを捕まえてほしい。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 153080,
+  "bytes": 33,
+  "text": "我が身立てるため訓練してほし\\\nい。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 153116,
+  "bytes": 41,
+  "text": "出雲に社をたてるため手伝って\\\nおくれやす。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 153160,
+  "bytes": 68,
+  "text": "城内にある仕掛けが複雑で先に\\\n進めない。\\\n先にいけるかためしてほしい。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 153232,
+  "bytes": 64,
+  "text": "さらわれた姫を見つけて助けて\\\nほしい。\\\nそして犯人を捕まえてくれ。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 153300,
+  "bytes": 39,
+  "text": "己の実力を見せよ。\\\n更なる力を手にせん！",
+  "direct_ptr": true
+ },
+ {
+  "offset": 153340,
+  "bytes": 50,
+  "text": "実力を見せよ。\\\n合格すれば剣の師として禄を出\\\nそう。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 153392,
+  "bytes": 56,
+  "text": "ただの猛者では突破できない。\\\n眠れる己の力を見い出せよ。\\\n",
+  "direct_ptr": true
+ },
+ {
+  "offset": 153456,
+  "bytes": 78,
+  "text": "城の中で荷駄頭が捕まった。\\\nあの秘宝があれば店の馬を強く\\\nできそうなのだが・・・",
+  "direct_ptr": true
+ },
+ {
+  "offset": 153536,
+  "bytes": 45,
+  "text": "軍団の強化のため有能な人材を\\\n集めてきてくれ。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 153584,
+  "bytes": 84,
+  "text": "秘術書にある薬の材料を探して\\\nいる。城の奥深くに眠っている\\\nのでとってきてくれないか。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 153672,
+  "bytes": 47,
+  "text": "大事な馬を持ち帰りたい。\\\n護衛をしてくれないか。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 153720,
+  "bytes": 64,
+  "text": "荷駄頭が城の中で何者かに捕ま\\\nってしまったようだ。\\\n救出してくれ。",
+  "direct_ptr": true
+ },
+ {
+  "offset": 153788,
+  "bytes": 37,
+  "text": "戦いを求めている侍がいるらし\\\nい・・・",
+  "direct_ptr": true
+ },
+ {
+  "offset": 153828,
+  "bytes": 41,
+  "text": "上の階で戦いを求めている侍が\\\nいるらしい…",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164136,
+  "bytes": 4,
+  "text": "商人",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164144,
+  "bytes": 4,
+  "text": "町娘",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164152,
+  "bytes": 2,
+  "text": "侍",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164156,
+  "bytes": 12,
+  "text": "室町幕府将軍",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164172,
+  "bytes": 4,
+  "text": "公家",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164180,
+  "bytes": 10,
+  "text": "大典太光世",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164192,
+  "bytes": 10,
+  "text": "三日月宗近",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164204,
+  "bytes": 4,
+  "text": "小篠",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164212,
+  "bytes": 10,
+  "text": "童子切安綱",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164224,
+  "bytes": 8,
+  "text": "日光助眞",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164236,
+  "bytes": 8,
+  "text": "桐一文字",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164248,
+  "bytes": 4,
+  "text": "落葉",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164256,
+  "bytes": 10,
+  "text": "大般若長光",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164268,
+  "bytes": 4,
+  "text": "村雨",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164276,
+  "bytes": 8,
+  "text": "九字兼定",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164288,
+  "bytes": 18,
+  "text": "天下統一戦前、%s家",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164308,
+  "bytes": 12,
+  "text": "%s家より鼓舞",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164324,
+  "bytes": 12,
+  "text": "%s家より恩賞",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164340,
+  "bytes": 14,
+  "text": "%s家からの褒美",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164356,
+  "bytes": 16,
+  "text": "姫護衛・弐のお礼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164376,
+  "bytes": 14,
+  "text": "将軍からの褒賞",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164392,
+  "bytes": 16,
+  "text": "公家からの献上品",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164412,
+  "bytes": 16,
+  "text": "農民からの献上品",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164432,
+  "bytes": 16,
+  "text": "商人からの献上品",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164452,
+  "bytes": 16,
+  "text": "商人からの贈り物",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164472,
+  "bytes": 16,
+  "text": "町娘からの贈り物",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164492,
+  "bytes": 14,
+  "text": "姫からの贈り物",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164508,
+  "bytes": 16,
+  "text": "山賊からの贈り物",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164528,
+  "bytes": 16,
+  "text": "農民からの贈り物",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164548,
+  "bytes": 14,
+  "text": "一騎駆けのお礼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164564,
+  "bytes": 14,
+  "text": "財宝輸送のお礼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164580,
+  "bytes": 14,
+  "text": "一揆鎮圧のお礼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164596,
+  "bytes": 14,
+  "text": "蹴鞠捜索のお礼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164612,
+  "bytes": 14,
+  "text": "敵中突破のお礼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164628,
+  "bytes": 14,
+  "text": "密書奪回のお礼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164644,
+  "bytes": 16,
+  "text": "姫護衛・壱のお礼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164664,
+  "bytes": 14,
+  "text": "無双共闘のお礼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164680,
+  "bytes": 14,
+  "text": "剣豪撃破のお礼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164696,
+  "bytes": 16,
+  "text": "影武者撃破のお礼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164716,
+  "bytes": 10,
+  "text": "姫より激励",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164728,
+  "bytes": 12,
+  "text": "忍者より激励",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164744,
+  "bytes": 12,
+  "text": "商人より激励",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164760,
+  "bytes": 12,
+  "text": "町娘より激励",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164776,
+  "bytes": 12,
+  "text": "山賊より激励",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164792,
+  "bytes": 14,
+  "text": "密書移送のお礼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164808,
+  "bytes": 14,
+  "text": "財宝略奪のお礼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164824,
+  "bytes": 14,
+  "text": "義士救出のお礼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164840,
+  "bytes": 12,
+  "text": "姫救出のお礼",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164856,
+  "bytes": 18,
+  "text": "特殊任務：無双共闘",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164876,
+  "bytes": 18,
+  "text": "特殊任務：一騎駆け",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164896,
+  "bytes": 18,
+  "text": "特殊任務：密書移送",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164916,
+  "bytes": 18,
+  "text": "特殊任務：財宝略奪",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164936,
+  "bytes": 18,
+  "text": "特殊任務：剣豪撃破",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164956,
+  "bytes": 18,
+  "text": "特殊任務：財宝輸送",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164976,
+  "bytes": 18,
+  "text": "特殊任務：一揆鎮圧",
+  "direct_ptr": true
+ },
+ {
+  "offset": 164996,
+  "bytes": 20,
+  "text": "特殊任務：影武者撃破",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165020,
+  "bytes": 18,
+  "text": "特殊任務：蹴鞠捜索",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165040,
+  "bytes": 18,
+  "text": "特殊任務：敵中突破",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165060,
+  "bytes": 18,
+  "text": "特殊任務：義士救出",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165080,
+  "bytes": 18,
+  "text": "特殊任務：密書奪回",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165100,
+  "bytes": 20,
+  "text": "特殊任務：姫護衛・弐",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165124,
+  "bytes": 20,
+  "text": "特殊任務：姫護衛・壱",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165148,
+  "bytes": 16,
+  "text": "特殊任務：姫救出",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165168,
+  "bytes": 18,
+  "text": "大名家仕官（%s家）",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165188,
+  "bytes": 14,
+  "text": "傭兵雇用（%s）",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165204,
+  "bytes": 18,
+  "text": "レベルアップ（%s）",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165224,
+  "bytes": 8,
+  "text": "強襲突撃",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165236,
+  "bytes": 8,
+  "text": "無双号令",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165248,
+  "bytes": 4,
+  "text": "幸運",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165256,
+  "bytes": 4,
+  "text": "神速",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165264,
+  "bytes": 8,
+  "text": "粘り号令",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165276,
+  "bytes": 8,
+  "text": "三段射撃",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165288,
+  "bytes": 8,
+  "text": "強打槍衾",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165300,
+  "bytes": 6,
+  "text": "金剛鎧",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165308,
+  "bytes": 4,
+  "text": "粘り",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165316,
+  "bytes": 4,
+  "text": "奮起",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165324,
+  "bytes": 12,
+  "text": "車懸かりの陣",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165340,
+  "bytes": 8,
+  "text": "鋼弾射撃",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165352,
+  "bytes": 8,
+  "text": "鋼尖槍衾",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165364,
+  "bytes": 4,
+  "text": "賦活",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165372,
+  "bytes": 6,
+  "text": "毒消し",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165380,
+  "bytes": 10,
+  "text": "薬草の心得",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165392,
+  "bytes": 12,
+  "text": "トリモチ切断",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165408,
+  "bytes": 10,
+  "text": "五十人当玉",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165420,
+  "bytes": 6,
+  "text": "鍵開け",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165428,
+  "bytes": 4,
+  "text": "人徳",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165436,
+  "bytes": 8,
+  "text": "無双防壁",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165448,
+  "bytes": 8,
+  "text": "火計看破",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165460,
+  "bytes": 4,
+  "text": "練心",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165468,
+  "bytes": 10,
+  "text": "総攻撃号令",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165480,
+  "bytes": 4,
+  "text": "鉄壁",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165488,
+  "bytes": 2,
+  "text": "敵",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165492,
+  "bytes": 4,
+  "text": "味方",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165500,
+  "bytes": 20,
+  "text": "テンシンカイヒ・コウ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165524,
+  "bytes": 12,
+  "text": "転身回避・攻",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165540,
+  "bytes": 20,
+  "text": "クウチュウソウウケミ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165564,
+  "bytes": 10,
+  "text": "空中総受身",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165576,
+  "bytes": 20,
+  "text": "テンシンガマエ・ボウ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165600,
+  "bytes": 12,
+  "text": "転身構え・防",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165616,
+  "bytes": 20,
+  "text": "テンシンガマエ・コウ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165640,
+  "bytes": 12,
+  "text": "転身構え・攻",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165656,
+  "bytes": 14,
+  "text": "ハドウノカマエ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165672,
+  "bytes": 10,
+  "text": "波動の構え",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165684,
+  "bytes": 16,
+  "text": "ハンシャノマモリ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165704,
+  "bytes": 10,
+  "text": "反射の護り",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165716,
+  "bytes": 16,
+  "text": "カッシンノマモリ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165736,
+  "bytes": 10,
+  "text": "活心の護り",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165748,
+  "bytes": 14,
+  "text": "セツナノマモリ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165764,
+  "bytes": 10,
+  "text": "刹那の護り",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165776,
+  "bytes": 18,
+  "text": "テキハジキノマモリ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165796,
+  "bytes": 12,
+  "text": "敵弾きの護り",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165812,
+  "bytes": 14,
+  "text": "シホウノマモリ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165828,
+  "bytes": 10,
+  "text": "四方の護り",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165840,
+  "bytes": 22,
+  "text": "テッペキトツゲキノイキ",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165864,
+  "bytes": 12,
+  "text": "鉄壁突撃の域",
+  "direct_ptr": true
+ },
+ {
+  "offset": 165880,
+  "bytes": 22,
+  "text": "イッセイシャゲキノイキ",
+  "direct_ptr": true
+ }
+]

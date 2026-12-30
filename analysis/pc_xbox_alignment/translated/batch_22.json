@@ -1,0 +1,157 @@
+{
+  "batch": "batch_22.json",
+  "translations": [
+    {
+      "unit_id": "S0001",
+      "translation": "00竟在这种地方…虽不甘心，但我退了！"
+    },
+    {
+      "unit_id": "S0002",
+      "translation": "00灭！"
+    },
+    {
+      "unit_id": "S0003",
+      "translation": "00呢？"
+    },
+    {
+      "unit_id": "S0004",
+      "translation": "11压制[02北砦]！"
+    },
+    {
+      "unit_id": "S0005",
+      "translation": "00阻止[01矶野员昌]的追击！"
+    },
+    {
+      "unit_id": "S0006",
+      "translation": "00压制[02海津城]！"
+    },
+    {
+      "unit_id": "S0007",
+      "translation": "00与[03宫本武藏]一同击破[01敌军]先手！"
+    },
+    {
+      "unit_id": "S0008",
+      "translation": "32[01敌军]部队开始向[03我方]本阵进军！"
+    },
+    {
+      "unit_id": "S0009",
+      "translation": "00小早川倒戈，我方处于劣势…到此为止了吗"
+    },
+    {
+      "unit_id": "S0010",
+      "translation": "00这下能回大坂了！　武藏大人，多谢了"
+    },
+    {
+      "unit_id": "S0011",
+      "translation": "00孙…！"
+    },
+    {
+      "unit_id": "S0012",
+      "translation": "00小次郎…你这家伙…话还没说完呢！"
+    },
+    {
+      "unit_id": "S0013",
+      "translation": "00[03德川]军似乎在各地遭到[01武田]军猛攻！"
+    },
+    {
+      "unit_id": "S0014",
+      "translation": "00呜…"
+    },
+    {
+      "unit_id": "S0015",
+      "translation": "00唔…"
+    },
+    {
+      "unit_id": "S0016",
+      "translation": "00不能让义弘去秀赖君所在的大坂"
+    },
+    {
+      "unit_id": "S0017",
+      "translation": "00敌人众多…信长大人究竟打算怎么办啊，秀吉"
+    },
+    {
+      "unit_id": "S0018",
+      "translation": "00大人…！"
+    },
+    {
+      "unit_id": "S0019",
+      "translation": "00…唔！"
+    },
+    {
+      "unit_id": "S0020",
+      "translation": "00[01北大筒]、[01南大筒]开始炮击！"
+    },
+    {
+      "unit_id": "S0021",
+      "translation": "00秀吉大人从大筒砦炮击，阻止敌军援军接近…"
+    },
+    {
+      "unit_id": "S0022",
+      "translation": "00饶命啊～！"
+    },
+    {
+      "unit_id": "S0023",
+      "translation": "00藏身处的位置？　我可不知道啊"
+    },
+    {
+      "unit_id": "S0024",
+      "translation": "00一边守护[03武田胜赖]，一边将[01敌军]全部击破！"
+    },
+    {
+      "unit_id": "S0025",
+      "translation": "00来，试着打倒我吧"
+    },
+    {
+      "unit_id": "S0026",
+      "translation": "00光是强，可不能算最强！"
+    },
+    {
+      "unit_id": "S0027",
+      "translation": "00是[01%s]！"
+    },
+    {
+      "unit_id": "S0028",
+      "translation": "00欲速则不达！"
+    },
+    {
+      "unit_id": "S0029",
+      "translation": "00走自己喜欢的路，以楼梯为目标！"
+    },
+    {
+      "unit_id": "S0030",
+      "translation": "00很遗憾，只能撤退了呢…"
+    },
+    {
+      "unit_id": "S0031",
+      "translation": "00这边！　把贼人逼入绝境！"
+    },
+    {
+      "unit_id": "S0032",
+      "translation": "00竟有入侵者闯到这种地方…"
+    },
+    {
+      "unit_id": "S0033",
+      "translation": "00让[01木下藤吉郎]满意！"
+    },
+    {
+      "unit_id": "S0034",
+      "translation": "00歼灭[01敌军]武将失败！"
+    },
+    {
+      "unit_id": "S0035",
+      "translation": "11突然提问，战国时代问答！"
+    },
+    {
+      "unit_id": "S0036",
+      "translation": "00在１０分钟内，将[01%s]及]%d名]击破！"
+    },
+    {
+      "unit_id": "S0037",
+      "translation": "00在１０秒内击破[02%d名]！"
+    },
+    {
+      "unit_id": "S0038",
+      "translation": "00[01立花訚千代]与[04岛津义弘]似乎在争斗！"
+    }
+  ]
+}

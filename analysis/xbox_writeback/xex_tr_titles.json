@@ -1,0 +1,882 @@
+[
+ {
+  "offset": 170940,
+  "final_text": "鬼金刚士"
+ },
+ {
+  "offset": 170952,
+  "final_text": "金刚武者"
+ },
+ {
+  "offset": 170964,
+  "final_text": "暴虎冯河之将"
+ },
+ {
+  "offset": 170980,
+  "final_text": "北之庄猛将"
+ },
+ {
+  "offset": 170996,
+  "final_text": "突击柴田"
+ },
+ {
+  "offset": 171008,
+  "final_text": "武骨之士"
+ },
+ {
+  "offset": 171020,
+  "final_text": "突击队长"
+ },
+ {
+  "offset": 171036,
+  "final_text": "乱世之剑神"
+ },
+ {
+  "offset": 171048,
+  "final_text": "修罗剑豪"
+ },
+ {
+  "offset": 171060,
+  "final_text": "疾风迅雷"
+ },
+ {
+  "offset": 171072,
+  "final_text": "最狂剑士"
+ },
+ {
+  "offset": 171084,
+  "final_text": "不败剑客"
+ },
+ {
+  "offset": 171096,
+  "final_text": "异相之武艺者"
+ },
+ {
+  "offset": 171112,
+  "final_text": "晾衣竿名手"
+ },
+ {
+  "offset": 171124,
+  "final_text": "幽玄之大将军"
+ },
+ {
+  "offset": 171140,
+  "final_text": "王城之雅人"
+ },
+ {
+  "offset": 171152,
+  "final_text": "骏河公方"
+ },
+ {
+  "offset": 171164,
+  "final_text": "芳菊之贵将"
+ },
+ {
+  "offset": 171176,
+  "final_text": "梅岳之麻吕"
+ },
+ {
+  "offset": 171188,
+  "final_text": "武家公卿"
+ },
+ {
+  "offset": 171200,
+  "final_text": "黑齿大将"
+ },
+ {
+  "offset": 171212,
+  "final_text": "天火明名"
+ },
+ {
+  "offset": 171224,
+  "final_text": "不空贤者"
+ },
+ {
+  "offset": 171236,
+  "final_text": "十六夜之月虹"
+ },
+ {
+  "offset": 171252,
+  "final_text": "大和抚子"
+ },
+ {
+  "offset": 171264,
+  "final_text": "丰轮姬"
+ },
+ {
+  "offset": 171272,
+  "final_text": "三色堇姬"
+ },
+ {
+  "offset": 171284,
+  "final_text": "流浪娘"
+ },
+ {
+  "offset": 171292,
+  "final_text": "天之大星神"
+ },
+ {
+  "offset": 171304,
+  "final_text": "天驰将星"
+ },
+ {
+  "offset": 171320,
+  "final_text": "天下之烈士"
+ },
+ {
+  "offset": 171332,
+  "final_text": "四国之勇将"
+ },
+ {
+  "offset": 171344,
+  "final_text": "土佐英杰"
+ },
+ {
+  "offset": 171360,
+  "final_text": "无鸟岛之蝙蝠"
+ },
+ {
+  "offset": 171376,
+  "final_text": "姬若子"
+ },
+ {
+  "offset": 171384,
+  "final_text": "武侠第一猛将"
+ },
+ {
+  "offset": 171400,
+  "final_text": "一世之斗将"
+ },
+ {
+  "offset": 171412,
+  "final_text": "五大老之勇"
+ },
+ {
+  "offset": 171424,
+  "final_text": "加贺百万石"
+ },
+ {
+  "offset": 171436,
+  "final_text": "赤母衣众"
+ },
+ {
+  "offset": 171448,
+  "final_text": "枪之又左"
+ },
+ {
+  "offset": 171460,
+  "final_text": "任侠者"
+ },
+ {
+  "offset": 171468,
+  "final_text": "风云之剑神"
+ },
+ {
+  "offset": 171480,
+  "final_text": "剑圣"
+ },
+ {
+  "offset": 171488,
+  "final_text": "天下第一兵家"
+ },
+ {
+  "offset": 171504,
+  "final_text": "二刀之达人"
+ },
+ {
+  "offset": 171516,
+  "final_text": "无败之剑豪"
+ },
+ {
+  "offset": 171528,
+  "final_text": "漂流之武艺者"
+ },
+ {
+  "offset": 171544,
+  "final_text": "播磨之暴乱者"
+ },
+ {
+  "offset": 171560,
+  "final_text": "战祸之阎魔天"
+ },
+ {
+  "offset": 171576,
+  "final_text": "破灭之暗黑天"
+ },
+ {
+  "offset": 171592,
+  "final_text": "阴影之破坏者"
+ },
+ {
+  "offset": 171608,
+  "final_text": "终焉之化身"
+ },
+ {
+  "offset": 171620,
+  "final_text": "箱根大天狗"
+ },
+ {
+  "offset": 171636,
+  "final_text": "风魔之头领"
+ },
+ {
+  "offset": 171648,
+  "final_text": "北条之忍"
+ },
+ {
+  "offset": 171660,
+  "final_text": "战国女豪杰"
+ },
+ {
+  "offset": 171676,
+  "final_text": "满天之天照"
+ },
+ {
+  "offset": 171688,
+  "final_text": "丰国之女王"
+ },
+ {
+  "offset": 171700,
+  "final_text": "北政所"
+ },
+ {
+  "offset": 171708,
+  "final_text": "羽柴之贤夫人"
+ },
+ {
+  "offset": 171724,
+  "final_text": "内助之良妻"
+ },
+ {
+  "offset": 171736,
+  "final_text": "伶俐巧妇"
+ },
+ {
+  "offset": 171748,
+  "final_text": "战野之大明王"
+ },
+ {
+  "offset": 171764,
+  "final_text": "征野之明王"
+ },
+ {
+  "offset": 171776,
+  "final_text": "仁爱之策士"
+ },
+ {
+  "offset": 171788,
+  "final_text": "勇略山城守"
+ },
+ {
+  "offset": 171800,
+  "final_text": "今孔明"
+ },
+ {
+  "offset": 171808,
+  "final_text": "越后之名军师"
+ },
+ {
+  "offset": 171824,
+  "final_text": "上杉之心腹"
+ },
+ {
+  "offset": 171836,
+  "final_text": "鬼雷神"
+ },
+ {
+  "offset": 171844,
+  "final_text": "雷神"
+ },
+ {
+  "offset": 171852,
+  "final_text": "四海第一才媛"
+ },
+ {
+  "offset": 171868,
+  "final_text": "镇西第一"
+ },
+ {
+  "offset": 171880,
+  "final_text": "立花之勇妇"
+ },
+ {
+  "offset": 171892,
+  "final_text": "豪气女城主"
+ },
+ {
+  "offset": 171908,
+  "final_text": "鬼之女"
+ },
+ {
+  "offset": 171916,
+  "final_text": "勇武英略之杰"
+ },
+ {
+  "offset": 171932,
+  "final_text": "英略之武神"
+ },
+ {
+  "offset": 171944,
+  "final_text": "不断之斗将"
+ },
+ {
+  "offset": 171956,
+  "final_text": "西海之侠勇"
+ },
+ {
+  "offset": 171968,
+  "final_text": "鬼岛津"
+ },
+ {
+  "offset": 171976,
+  "final_text": "勇武之士"
+ },
+ {
+  "offset": 171988,
+  "final_text": "萨摩隼人"
+ },
+ {
+  "offset": 172000,
+  "final_text": "武略神通之将"
+ },
+ {
+  "offset": 172016,
+  "final_text": "神武命世"
+ },
+ {
+  "offset": 172028,
+  "final_text": "军场罗刹"
+ },
+ {
+  "offset": 172040,
+  "final_text": "刚毅之武略家"
+ },
+ {
+  "offset": 172056,
+  "final_text": "尚武之鬼子"
+ },
+ {
+  "offset": 172068,
+  "final_text": "勇名之侍大将"
+ },
+ {
+  "offset": 172084,
+  "final_text": "奈良之猛武者"
+ },
+ {
+  "offset": 172100,
+  "final_text": "武义之大神将"
+ },
+ {
+  "offset": 172116,
+  "final_text": "武侠之神将"
+ },
+ {
+  "offset": 172128,
+  "final_text": "信义之骁将"
+ },
+ {
+  "offset": 172140,
+  "final_text": "侠义少将"
+ },
+ {
+  "offset": 172156,
+  "final_text": "近江少鹰"
+ },
+ {
+  "offset": 172168,
+  "final_text": "湖北勇者"
+ },
+ {
+  "offset": 172180,
+  "final_text": "旭日少殿"
+ },
+ {
+  "offset": 172192,
+  "final_text": "绝世神谋者"
+ },
+ {
+  "offset": 172208,
+  "final_text": "神算鬼谋"
+ },
+ {
+  "offset": 172220,
+  "final_text": "参谋治部少"
+ },
+ {
+  "offset": 172232,
+  "final_text": "五奉行之首"
+ },
+ {
+  "offset": 172244,
+  "final_text": "治国秀才"
+ },
+ {
+  "offset": 172256,
+  "final_text": "赤心少将"
+ },
+ {
+  "offset": 172268,
+  "final_text": "小才子"
+ },
+ {
+  "offset": 172276,
+  "final_text": "日本之战神"
+ },
+ {
+  "offset": 172292,
+  "final_text": "东照大权现"
+ },
+ {
+  "offset": 172304,
+  "final_text": "冲天之内府"
+ },
+ {
+  "offset": 172316,
+  "final_text": "东海弓取"
+ },
+ {
+  "offset": 172332,
+  "final_text": "葵之名将"
+ },
+ {
+  "offset": 172344,
+  "final_text": "三河之小大名"
+ },
+ {
+  "offset": 172360,
+  "final_text": "高天原之弓神"
+ },
+ {
+  "offset": 172376,
+  "final_text": "天弓之姬神"
+ },
+ {
+  "offset": 172388,
+  "final_text": "秀丽战姬"
+ },
+ {
+  "offset": 172400,
+  "final_text": "豪胆女将军"
+ },
+ {
+  "offset": 172416,
+  "final_text": "女与一"
+ },
+ {
+  "offset": 172424,
+  "final_text": "苍穹之弓箭手"
+ },
+ {
+  "offset": 172440,
+  "final_text": "弓矢之才女"
+ },
+ {
+  "offset": 172452,
+  "final_text": "英雄豪杰"
+ },
+ {
+  "offset": 172464,
+  "final_text": "无伤之斗神"
+ },
+ {
+  "offset": 172476,
+  "final_text": "古今独步之士"
+ },
+ {
+  "offset": 172492,
+  "final_text": "德川之飞将"
+ },
+ {
+  "offset": 172504,
+  "final_text": "花实兼备之将"
+ },
+ {
+  "offset": 172520,
+  "final_text": "不屈之豪勇"
+ },
+ {
+  "offset": 172532,
+  "final_text": "丰国大明神"
+ },
+ {
+  "offset": 172544,
+  "final_text": "丰太阁"
+ },
+ {
+  "offset": 172552,
+  "final_text": "一世之雄"
+ },
+ {
+  "offset": 172564,
+  "final_text": "奋勇之筑前守"
+ },
+ {
+  "offset": 172580,
+  "final_text": "机略纵横"
+ },
+ {
+  "offset": 172592,
+  "final_text": "破竹之热血汉"
+ },
+ {
+  "offset": 172608,
+  "final_text": "诳子"
+ },
+ {
+  "offset": 172620,
+  "final_text": "至诚之若狮子"
+ },
+ {
+  "offset": 172636,
+  "final_text": "忠魂童子"
+ },
+ {
+  "offset": 172648,
+  "final_text": "乱世麒麟儿"
+ },
+ {
+  "offset": 172664,
+  "final_text": "霸王之侍卫"
+ },
+ {
+  "offset": 172676,
+  "final_text": "若狮子"
+ },
+ {
+  "offset": 172684,
+  "final_text": "尾张之美丈夫"
+ },
+ {
+  "offset": 172700,
+  "final_text": "美小姓"
+ },
+ {
+  "offset": 172708,
+  "final_text": "冥府执行官"
+ },
+ {
+  "offset": 172724,
+  "final_text": "冥界之诛人"
+ },
+ {
+  "offset": 172736,
+  "final_text": "漆黑之影法师"
+ },
+ {
+  "offset": 172752,
+  "final_text": "暗夜之刺客"
+ },
+ {
+  "offset": 172764,
+  "final_text": "皓月之暗枭"
+ },
+ {
+  "offset": 172776,
+  "final_text": "黑暗细作"
+ },
+ {
+  "offset": 172788,
+  "final_text": "伊贺之上忍"
+ },
+ {
+  "offset": 172800,
+  "final_text": "妖花烂漫"
+ },
+ {
+  "offset": 172812,
+  "final_text": "缭乱美丽"
+ },
+ {
+  "offset": 172824,
+  "final_text": "艳美之紫凤"
+ },
+ {
+  "offset": 172836,
+  "final_text": "岐阜之鬼姬"
+ },
+ {
+  "offset": 172848,
+  "final_text": "魔性之蝶"
+ },
+ {
+  "offset": 172860,
+  "final_text": "织田妖妇"
+ },
+ {
+  "offset": 172872,
+  "final_text": "蝮之女"
+ },
+ {
+  "offset": 172880,
+  "final_text": "武振彦命"
+ },
+ {
+  "offset": 172892,
+  "final_text": "稀世英杰"
+ },
+ {
+  "offset": 172904,
+  "final_text": "单眼之奥州王"
+ },
+ {
+  "offset": 172920,
+  "final_text": "战国之枭雄"
+ },
+ {
+  "offset": 172932,
+  "final_text": "独眼龙"
+ },
+ {
+  "offset": 172940,
+  "final_text": "婆娑罗大名"
+ },
+ {
+  "offset": 172952,
+  "final_text": "军略神通"
+ },
+ {
+  "offset": 172964,
+  "final_text": "不动之帝王"
+ },
+ {
+  "offset": 172976,
+  "final_text": "天下之巨人"
+ },
+ {
+  "offset": 172988,
+  "final_text": "战国巨兽"
+ },
+ {
+  "offset": 173000,
+  "final_text": "甲斐之虎"
+ },
+ {
+  "offset": 173012,
+  "final_text": "源氏之栋梁"
+ },
+ {
+  "offset": 173024,
+  "final_text": "战入道"
+ },
+ {
+  "offset": 173032,
+  "final_text": "稀世狙击者"
+ },
+ {
+  "offset": 173048,
+  "final_text": "狙击之技神"
+ },
+ {
+  "offset": 173060,
+  "final_text": "八咫乌炮将"
+ },
+ {
+  "offset": 173076,
+  "final_text": "杂贺众头领"
+ },
+ {
+  "offset": 173088,
+  "final_text": "熊野之佣兵"
+ },
+ {
+  "offset": 173100,
+  "final_text": "火筒名人"
+ },
+ {
+  "offset": 173112,
+  "final_text": "一匹狼"
+ },
+ {
+  "offset": 173120,
+  "final_text": "镇魂归神"
+ },
+ {
+  "offset": 173132,
+  "final_text": "镇魂女神子"
+ },
+ {
+  "offset": 173148,
+  "final_text": "技艺天之市子"
+ },
+ {
+  "offset": 173164,
+  "final_text": "祓除之舞妓"
+ },
+ {
+  "offset": 173176,
+  "final_text": "神乐巫女"
+ },
+ {
+  "offset": 173188,
+  "final_text": "京之舞妓"
+ },
+ {
+  "offset": 173200,
+  "final_text": "神道见习"
+ },
+ {
+  "offset": 173212,
+  "final_text": "大光明天"
+ },
+ {
+  "offset": 173224,
+  "final_text": "天界光天女"
+ },
+ {
+  "offset": 173240,
+  "final_text": "九天圣女"
+ },
+ {
+  "offset": 173252,
+  "final_text": "倾国美女"
+ },
+ {
+  "offset": 173264,
+  "final_text": "乱世之静淑"
+ },
+ {
+  "offset": 173276,
+  "final_text": "战场芙蓉"
+ },
+ {
+  "offset": 173288,
+  "final_text": "小谷之白百合"
+ },
+ {
+  "offset": 173304,
+  "final_text": "三法荒军神"
+ },
+ {
+  "offset": 173316,
+  "final_text": "军神"
+ },
+ {
+  "offset": 173324,
+  "final_text": "天下之圣将"
+ },
+ {
+  "offset": 173336,
+  "final_text": "毗沙门之化身"
+ },
+ {
+  "offset": 173352,
+  "final_text": "越后之龙"
+ },
+ {
+  "offset": 173364,
+  "final_text": "北国义将"
+ },
+ {
+  "offset": 173376,
+  "final_text": "春日信士"
+ },
+ {
+  "offset": 173388,
+  "final_text": "战乱之大宰相"
+ },
+ {
+  "offset": 173404,
+  "final_text": "治乱宰相"
+ },
+ {
+  "offset": 173416,
+  "final_text": "仁君贤者"
+ },
+ {
+  "offset": 173428,
+  "final_text": "智将日向守"
+ },
+ {
+  "offset": 173440,
+  "final_text": "礼节之贵公子"
+ },
+ {
+  "offset": 173456,
+  "final_text": "青云之士"
+ },
+ {
+  "offset": 173468,
+  "final_text": "土岐之名门"
+ },
+ {
+  "offset": 173480,
+  "final_text": "梦幻魔王"
+ },
+ {
+  "offset": 173492,
+  "final_text": "乱世霸王"
+ },
+ {
+  "offset": 173504,
+  "final_text": "常胜之恶鬼"
+ },
+ {
+  "offset": 173516,
+  "final_text": "雨将军"
+ },
+ {
+  "offset": 173524,
+  "final_text": "尾张大傻瓜"
+ },
+ {
+  "offset": 173540,
+  "final_text": "天下之大鬼神"
+ },
+ {
+  "offset": 173556,
+  "final_text": "战乱之鬼神"
+ },
+ {
+  "offset": 173568,
+  "final_text": "大武边者"
+ },
+ {
+  "offset": 173580,
+  "final_text": "放荡无赖"
+ },
+ {
+  "offset": 173592,
+  "final_text": "不败猛者"
+ },
+ {
+  "offset": 173604,
+  "final_text": "乱世徒花"
+ },
+ {
+  "offset": 173616,
+  "final_text": "满天下之豪杰"
+ },
+ {
+  "offset": 173632,
+  "final_text": "日本第一兵"
+ },
+ {
+  "offset": 173648,
+  "final_text": "仁义勇猛"
+ },
+ {
+  "offset": 173660,
+  "final_text": "兵乱之男子汉"
+ },
+ {
+  "offset": 173676,
+  "final_text": "红威勇将"
+ },
+ {
+  "offset": 173688,
+  "final_text": "十勇士之长"
+ },
+ {
+  "offset": 173700,
+  "final_text": "晓之武士"
+ },
+ {
+  "offset": 173712,
+  "final_text": "美女联合"
+ },
+ {
+  "offset": 173724,
+  "final_text": "羽柴‧前田军"
+ }
+]

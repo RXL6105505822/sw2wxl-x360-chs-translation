@@ -1,0 +1,106 @@
+selected 119 by kind {'general': 14, 'army': 11, 'horse': 8, 'weapon': 64, 'ability': 20, 'name': 2}
+army     0x2a718  12 '北条・伊達軍'                           conv='北条·伊达军'                       pc=None
+army     0x2a728  12 '風魔・徳川軍'                           conv='风魔·徳川军'                       pc=None
+army     0x2a738  12 '浅井・朝倉軍'                           conv='浅井·朝仓军'                       pc=None
+army     0x2a748  12 '徳川・北条軍'                           conv='徳川·北条军'                       pc=None
+army     0x2a758  12 '豊臣・九州軍'                           conv='丰臣·九州军'                       pc=None
+army     0x2a768  12 '豊臣・徳川軍'                           conv='丰臣·徳川军'                       pc=None
+army     0x2a778  12 '伊達・最上軍'                           conv='伊达·最上军'                       pc=None
+army     0x2a788  12 '武田・上杉軍'                           conv='武田·上杉军'                       pc=None
+army     0x2a798  12 '織田・浅井軍'                           conv='织田·浅井军'                       pc=None
+army     0x2a7a8  12 '織田・九州軍'                           conv='织田·九州军'                       pc=None
+army     0x2a7b8  12 '織田・徳川軍'                           conv='织田·徳川军'                       pc=None
+horse    0x2a928   4 '葦毛'                               conv='苇毛'                           pc=[(2412556, '葦毛')]
+horse    0x2a93c   6 '三国黒'                              conv='三国黑'                          pc=[(2412564, '三國黑')]
+horse    0x2a950   6 '鬼鹿毛'                              conv='鬼鹿毛'                          pc=[(2412572, '鬼鹿毛')]
+horse    0x2a964   4 '薄墨'                               conv='薄墨'                           pc=[(2412580, '薄墨')]
+horse    0x2a974   4 '鹿毛'                               conv='鹿毛'                           pc=[(2412588, '鹿毛')]
+horse    0x2a988   4 '桜野'                               conv='樱野'                           pc=[(2412596, '櫻野')]
+horse    0x2a99c   6 '小雲雀'                              conv='小云雀'                          pc=[(2412604, '小雲雀')]
+horse    0x2a9ac   4 '栗毛'                               conv='栗毛'                           pc=[(2412612, '栗毛')]
+weapon   0x2a9c8  10 '雷公武神斧'                            conv='雷公武神斧'                        pc=None
+weapon   0x2a9e4   8 '金剛武斧'                             conv='金刚武斧'                         pc=None
+weapon   0x2aa00   8 '天地双星'                             conv='天地双星'                         pc=None
+weapon   0x2aa1c   6 '黒旋風'                              conv='黑旋风'                          pc=None
+weapon   0x2aa34   6 '二丁斧'                              conv='二丁斧'                          pc=None
+weapon   0x2aa4c  10 '神皇産霊刀'                            conv='神皇产灵刀'                        pc=None
+weapon   0x2aa68  10 '田道間守刀'                            conv='田道间守刀'                        pc=None
+weapon   0x2aa84   6 '物干竿'                              conv='物干竿'                          pc=None
+weapon   0x2aa9c   6 '暗風刀'                              conv='暗风刀'                          pc=None
+weapon   0x2aab0   6 '子闇丸'                              conv='子暗丸'                          pc=None
+weapon   0x2aad8  12 '鳳眼光明遍照'                           conv='凤眼光明遍照'                       pc=None
+weapon   0x2aaf8  12 '意富加牟豆美'                           conv='意富加牟豆美'                       pc=None
+weapon   0x2ab1c   8 '蹴覇将鞠'                             conv='蹴霸将鞠'                         pc=None
+weapon   0x2ab38   6 '蹴雅鞠'                              conv='蹴雅鞠'                          pc=None
+weapon   0x2ab5c  10 '伊豆能売釧'                            conv='伊豆能卖钏'                        pc=None
+weapon   0x2ab7c   8 '神直毘釧'                             conv='神直毘钏'                         pc=None
+weapon   0x2ab9c   8 '天雷召輪'                             conv='天雷召轮'                         pc=None
+weapon   0x2abb4   6 '淡紅環'                              conv='淡红环'                          pc=None
+weapon   0x2abc4   6 '多羅輪'                              conv='多罗轮'                          pc=None
+weapon   0x2abe4   8 '蝙蝠髑髏'                             conv='蝙蝠髑髅'                         pc=None
+weapon   0x2ac08  12 '天津甕三味星'                           conv='天津瓮三味星'                       pc=None
+weapon   0x2ac2c  10 '和楽號三線'                            conv='和乐号三线'                        pc=None
+weapon   0x2ac48   8 '轟蛇皮線'                             conv='轰蛇皮线'                         pc=None
+weapon   0x2ac60   6 '三味線'                              conv='三味线'                          pc=None
+weapon   0x2ac7c  10 '正勝々速日'                            conv='正胜胜速日'                        pc=None
+weapon   0x2aca0  12 '葦原火遠理命'                           conv='苇原火远理命'                       pc=None
+weapon   0x2acc8  10 '天侠一文字'                            conv='天侠一文字'                        pc=None
+weapon   0x2ace0   6 '奏仁武'                              conv='奏仁武'                          pc=None
+weapon   0x2acf8   6 '数打物'                              conv='数打物'                          pc=None
+weapon   0x2ad10  10 '甕速桶速剣'                            conv='瓮速桶速剑'                        pc=None
+weapon   0x2ad30  10 '石裂岩刀剣'                            conv='石裂岩刀剑'                        pc=[(2412632, '石裂岩刀劍')]
+weapon   0x2ad50  10 '天地円明刀'                            conv='天地圆明刀'                        pc=[(2412644, '天地圓明刀')]
+weapon   0x2ad6c   8 '無念無想'                             conv='无念无想'                         pc=[(2412656, '無念無想')]
+weapon   0x2ad84   4 '双剣'                               conv='双剑'                           pc=[(2412668, '雙劍')]
+weapon   0x2ada0   8 '風雷双頭'                             conv='风雷双头'                         pc=None
+weapon   0x2adb8   8 '闇御津破'                             conv='暗御津破'                         pc=[(2412676, '闇御津破')]
+weapon   0x2add4   8 '魔迅鉄甲'                             conv='魔迅铁甲'                         pc=[(2412688, '魔迅鐵甲')]
+weapon   0x2adec   8 '刃金篭手'                             conv='刃金篭手'                         pc=None
+weapon   0x2ae04   6 '鉄篭手'                              conv='铁篭手'                          pc=None
+weapon   0x2ae24  12 '宝鳥心眼太刀'                           conv='宝鸟心眼太刀'                       pc=None
+weapon   0x2ae4c  12 '豊玉翔小太刀'                           conv='丰玉翔小太刀'                       pc=[(2412720, '豐玉翔小太刀')]
+weapon   0x2ae70   8 '天昇翼刃'                             conv='天升翼刃'                         pc=[(2412736, '天昇翼刃')]
+weapon   0x2ae88   6 '蒼空牙'                              conv='苍空牙'                          pc=[(2412748, '蒼空牙')]
+weapon   0x2ae98   4 '飛刀'                               conv='飞刀'                           pc=[(2412756, '飛刀')]
+weapon   0x2aed8  10 '神直毘御剣'                            conv='神直毘御剑'                        pc=[(2412764, '神直毘御劍')]
+weapon   0x2aef4   8 '伏鬼兼光'                             conv='伏鬼兼光'                         pc=[(2412776, '伏鬼兼光')]
+weapon   0x2af0c   6 '独鈷剣'                              conv='独钴剑'                          pc=[(2412788, '獨鈷劍')]
+weapon   0x2af20   4 '宝剣'                               conv='宝剑'                           pc=[(2412796, '寶劍')]
+weapon   0x2af3c   8 '天雷磐長'                             conv='天雷磐长'                         pc=None
+weapon   0x2af58  10 '雷鋼須世理'                            conv='雷钢须世理'                        pc=[(2412804, '雷鋼須世理')]
+weapon   0x2af78   8 '鴻爪迅雷'                             conv='鸿爪迅雷'                         pc=[(2412816, '鴻爪迅雷')]
+weapon   0x2af94   6 '雷霆剣'                              conv='雷霆剑'                          pc=[(2412828, '雷霆劍')]
+weapon   0x2afac   6 '稲妻刀'                              conv='稻妻刀'                          pc=[(2412836, '稻妻刀')]
+weapon   0x2afc4   6 '武甕槌'                              conv='武瓮槌'                          pc=None
+weapon   0x2afdc  10 '大鎚伊武岐'                            conv='大锤伊武岐'                        pc=[(2412844, '大鎚伊武岐')]
+weapon   0x2aff8   8 '豪打波砕'                             conv='豪打波碎'                         pc=[(2412856, '豪打波碎')]
+weapon   0x2b0d0  12 '御伽騎士・市'                           conv='御伽骑士·市'                       pc=None
+weapon   0x2b434  10 '神剣カムド'                            conv='神剑カムド'                        pc=None
+weapon   0x2b774  12 '瑠璃弁天・長'                           conv='瑠璃辩天·长'                       pc=None
+weapon   0x2b79c  12 '木花開耶・菊'                           conv='木花开耶·菊'                       pc=None
+weapon   0x2b7c4  12 '如意宝珠・菫'                           conv='如意宝珠·菫'                       pc=None
+weapon   0x2b7e8  10 '剣美玉・桜'                            conv='剑美玉·樱'                        pc=None
+weapon   0x2b804   8 '剣玉・梅'                             conv='剑玉·梅'                         pc=None
+weapon   0x2b9b4  12 '圧し切長谷部'                           conv='压し切长谷部'                       pc=None
+ability  0x2bc74   8 '立志の才'                             conv='立志の才'                         pc=None
+ability  0x2bc90   8 '指南の才'                             conv='指南の才'                         pc=None
+ability  0x2bcac   8 '開運の才'                             conv='开运の才'                         pc=None
+ability  0x2bcc8   8 '飛天の才'                             conv='飞天の才'                         pc=None
+ability  0x2bce8   8 '俊足の才'                             conv='俊足の才'                         pc=None
+ability  0x2bd04   8 '騎戦の才'                             conv='骑战の才'                         pc=None
+ability  0x2bd20   8 '堅守の才'                             conv='坚守の才'                         pc=None
+ability  0x2bd3c   8 '猛攻の才'                             conv='猛攻の才'                         pc=None
+ability  0x2bd58   8 '練心の才'                             conv='练心の才'                         pc=None
+ability  0x2bd74   8 '鍛身の才'                             conv='锻身の才'                         pc=None
+ability  0x2bd90   8 '英傑の技'                             conv='英杰の技'                         pc=None
+ability  0x2bda8   8 '指南の技'                             conv='指南の技'                         pc=None
+ability  0x2bdc4   8 '開運の技'                             conv='开运の技'                         pc=None
+ability  0x2bddc   8 '飛天の技'                             conv='飞天の技'                         pc=None
+ability  0x2bdf8   8 '俊足の技'                             conv='俊足の技'                         pc=None
+ability  0x2be10   8 '騎戦の技'                             conv='骑战の技'                         pc=None
+ability  0x2be2c   8 '堅守の技'                             conv='坚守の技'                         pc=None
+ability  0x2be48   8 '猛攻の技'                             conv='猛攻の技'                         pc=None
+ability  0x2be64   8 '練心の技'                             conv='练心の技'                         pc=None
+ability  0x2be80   8 '鍛身の技'                             conv='锻身の技'                         pc=None
+name     0x2c07c   4 'お通'                               conv='お通'                           pc=None
+name     0x2c3e8   4 'まつ'                               conv='まつ'                           pc=None

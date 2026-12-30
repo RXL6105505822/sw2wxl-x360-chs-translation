@@ -1,0 +1,11 @@
+0x8149 idx 9 page 1 cell 4 row 0 col 4 ink 78
+0x8141 idx 1 page 1 cell 0 row 0 col 0 ink 27
+0x8142 idx 2 page 0 cell 1 row 0 col 1 ink 47
+0x8143 idx 3 page 1 cell 1 row 0 col 1 ink 22
+0x82a0 idx 209 page 1 cell 104 row 2 col 20 ink 225
+0x824f idx 146 page 0 cell 73 row 1 col 31 ink 252
+0x8260 idx 156 page 0 cell 78 row 1 col 36 ink 197
+0x88ea idx 436 page 0 cell 218 row 5 col 8 ink 70
+0x93fa idx 1950 page 0 cell 975 row 23 col 9 ink 220
+0x8a4a idx 598 page 0 cell 299 row 7 col 5 ink 359
+0x8c52 idx 871 page 1 cell 435 row 10 col 15 ink 307

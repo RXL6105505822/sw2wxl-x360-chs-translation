@@ -1,0 +1,91 @@
+# ============================================================================
+# 游戏文件 / 补丁二进制 / 大文件（保留在作者本地，不纳入版本库）
+# 本仓库为工程产物仓库；以下规则同时用于后续更新时自动过滤。
+# ============================================================================
+*.iso
+*.xex
+*.xbe
+*.bin
+*.pkl
+*.wmv
+*.wav
+*.mp3
+*.dds
+*.ttf
+*.otf
+*.ttc
+*.idx
+*.lnk
+sources/
+build/
+baselines/*/game/
+dist/*/data/
+dist/*/default.xex
+dist/*/screenshots/
+experiments/*/game/
+experiments/pc_playtest/
+experiments/xbox_narrative_probe/
+*.toml
+
+# 图片 / 截图 / 字体预览（游戏派生素材，版权 + 体积）
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.tga
+
+# 原始文本 dump / 探测输出 / 中间提取物
+analysis/text_inventory/output/
+analysis/samples/
+analysis/iso_listing/
+analysis/prerender_probe/*.txt
+analysis/prerender_probe/ps3_probe/
+analysis/prerender_probe/ps3_new/
+analysis/prerender_probe/pc_pages/
+analysis/prerender_probe/pc_bns/
+analysis/prerender_probe/pc_dns/
+analysis/prerender_probe/movies/
+analysis/prerender_probe/dictionary/
+analysis/prerender_probe/narrative_dump/
+analysis/prerender_probe/mem_textures*/
+analysis/xbox_writeback/*.tsv
+analysis/xbox_writeback/final_font/*.bin
+analysis/xbox_writeback/final_font/*.xex
+analysis/xbox_writeback/test_font3/
+analysis/xbox_writeback/test_font22/
+analysis/xbox_writeback/final_test_screens/
+analysis/prerender_probe/xbox_narrative/ocr_lines/
+analysis/prerender_probe/xbox_narrative/ocr_pages_full/
+analysis/prerender_probe/xbox_narrative/ocr_pages_full2/
+analysis/prerender_probe/xbox_narrative/ocr_test/
+analysis/prerender_probe/xbox_narrative/pc_pages/
+analysis/prerender_probe/xbox_narrative/test_screens/
+analysis/prerender_probe/xbox_narrative/moushouden/text_*.png
+analysis/prerender_probe/xbox_narrative/moushouden/portrait_*.png
+analysis/prerender_probe/xbox_narrative/moushouden/title_*.png
+analysis/prerender_probe/xbox_narrative/moushouden/review_*.png
+analysis/prerender_probe/xbox_narrative/moushouden/portraits_groups.png
+analysis/prerender_probe/xbox_narrative/moushouden/titles_*.png
+analysis/prerender_probe/xbox_narrative/moushouden/render/*.png
+analysis/prerender_probe/xbox_narrative/render_batch/*.png
+analysis/prerender_probe/xbox_narrative/prototype/*.bin
+analysis/prerender_probe/xbox_narrative/render/*.pkl
+
+# 日志 / 缓存 / 临时文件 / 本机环境配置
+*.log
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+Thumbs.db
+build/xenia_test/
+experiments/xbox_narrative_probe/xenia/
+
+# 第三方工具与库（版权 / 许可 / 二进制 / 体积；仅本地使用）
+tools/*
+!tools/analysis-env.ps1
+analysis/vendor/
+analysis/xbox_writeback/vendor/
+references/

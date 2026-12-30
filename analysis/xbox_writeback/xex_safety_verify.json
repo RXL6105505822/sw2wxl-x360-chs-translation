@@ -1,0 +1,26 @@
+{
+  "v2_xex_sha256": "663de279534d120026c0e45a9d242a92773d1464ec611a16a983bb5b77cad38a",
+  "v3_xex_sha256": "54013de4b87a7e3ee4f0eda92b7c25835355694ab1846069b8011bcb6d4a2099",
+  "v2_verify_passed": true,
+  "v3_verify_passed": true,
+  "v2_basefile_size": 13697024,
+  "v3_basefile_size": 13697024,
+  "diff_byte_count": 54107,
+  "diff_by_kind": {
+    "string": 45219,
+    "reading_slot": 8540,
+    "code_table": 347,
+    "descriptor": 1
+  },
+  "outside_allowed_count": 0,
+  "outside_allowed_first": [],
+  "pe_header_first_4k_equal": true,
+  "descriptor_v2": "82 4d 20 00 00 00 0f da 00 00 00 00 04 00 04 00 00 16 00 16 00 2e 00 2e 02 00 00 00 00 00 00 00",
+  "descriptor_v3": "82 4d 20 00 00 00 0f f9 00 00 00 00 04 00 04 00 00 16 00 16 00 2e 00 2e 02 00 00 00 00 00 00 00",
+  "overlay_string_slots": 4308,
+  "overlay_string_bytes": 77853,
+  "reading_slots": 949,
+  "reading_extensions": 183,
+  "reading_padding_bytes_used": 199,
+  "reading_problems": []
+}
