@@ -2,6 +2,8 @@
 
 > 详细报告见 [analysis/prerender_probe/xbox_narrative/README.md](analysis/prerender_probe/xbox_narrative/README.md)。
 > **状态（2026-12-30）：182 / 182 个关卡包已完成，并已并入 v4 正式交付与整游戏基线。** v3 基线、v2 基线、PC/Xbox 原始资料均未改动。
+>
+> **2027-01-02 清理备注**：`build/final_stage/game`、`build/v5_stage/game` 与 `experiments/` 下的旧完整游戏副本已删除；v4 完整游戏只保留 `baselines/v4_full_game/game/`，v4 Xenia 测试环境 `build/xenia_test/` 指向该基线。本文其余涉及旧实验副本的路径均为历史记录，构建脚本与报告保留在 `analysis/prerender_probe/xbox_narrative/`。
 
 ## 做了什么
 
@@ -15,7 +17,7 @@
 5. **重渲染**：与日文原页同版式的 588×1050 卡片、行距 42、段间空行；统一微软雅黑粗体 33px；超宽行逐行横向压缩（182 页中 min xscale 0.818）。RGB 反色层 + alpha 掩码按 Xbox 原页约定生成，自写 BC3 编码器（146 页 RGB 中位 39.88 dB / alpha 50.03 dB；36 页 R 中位 40.15 dB / A 中位 50.6 dB）。
 6. **写回 v4**：从 v3 基线出发，仅替换每关文字页 G1TG 的像素数据；append-only 追加 **182 条**到 BNS（IDX 53,584 B 不变；LNK 2,144,147,456 → **3,570,841,600 B**；总扇区 1,046,947 → 1,743,575）。回读 182 条全等；3,166 条未改条目索引一致；原 LNK 前缀逐字节一致。
 7. **实机验证（Xenia canary）**：v4 最终归档中 **柴田胜家 第一话**（猛将传）、**真田幸村 第一话**（本传）显示新译文与滚动正常；**上杉谦信 第一话**在 146 关批量验证过，v4 包含同一 payload。
-   证据（截图保留在作者本地，未随仓库分发）：Xenia v4 对照总图 `dist/xbox360_cn_patch/screenshots/34_v4_narrative_evidence_sheet.png`、批量对照图 `analysis/prerender_probe/xbox_narrative/test_screens/batch_evidence/xenia_batch_evidence_sheet.png`。
+   证据：[Xenia v4 对照总图](dist/xbox360_cn_patch/screenshots/34_v4_narrative_evidence_sheet.png)、[批量对照图](analysis/prerender_probe/xbox_narrative/test_screens/batch_evidence/xenia_batch_evidence_sheet.png)。
 
 ## 结果与产物
 
@@ -25,12 +27,12 @@
 | 文本合计 | **1,817 行 / 782 段 / 25,633 字**（146 关 1,411 行 606 段；36 关 406 行 176 段） |
 | 标题美术字 | 未改（保留原版金色书法字，如「長篠撤退戦」）；属美术图范围 |
 | 正式交付（v4） | `dist/xbox360_cn_patch/`（`default.xex` + v4 BNS + README/manifest/SHA256SUMS/截图） |
-| 可玩目录（v4） | `build/final_stage/game/` |
+| 可玩/基线目录（v4） | `baselines/v4_full_game/game/`（唯一完整副本；原 `build/final_stage/game/` 已清理） |
 | 整游戏基线 | `baselines/v4_full_game/`（112 文件、7,919,301,944 B = 7.375 GiB，全量 SHA256SUMS） |
 | 历史基线 | `baselines/v3_full_game/`（未动）、`dist/xbox360_cn_patch_v2_baseline/`（未动） |
-| 实验副本 | `experiments/xbox_narrative_v4/game/`（182 关；除 BNS 为独立副本外多为硬链接，勿原地改写） |
-| 测试运行目录 | `experiments/xbox_narrative_probe/xenia/`（`recent.toml` 已指向 `build/final_stage/game` 最终 v4） |
-| 单关/146 关实验 | `experiments/xbox_narrative_probe/game/`、`experiments/xbox_narrative_batch/game/`（历史保留） |
+| 实验副本 | 原 `experiments/xbox_narrative_v4/game/` 与 v4 基线逐字节相同，已于 2027-01-02 清理；保留 README |
+| 测试运行目录 | `build/xenia_test/`（清理后 `recent.toml` 指向 `baselines/v4_full_game/game/default.xex`；原实验用 Xenia 已清理） |
+| 单关/146 关实验 | 原 `experiments/xbox_narrative_probe/game/`、`experiments/xbox_narrative_batch/game/` 已于 2027-01-02 清理；保留 README |
 
 ### v4 哈希
 

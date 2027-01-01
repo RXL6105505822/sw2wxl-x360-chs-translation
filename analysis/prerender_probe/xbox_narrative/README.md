@@ -1,7 +1,9 @@
 # Xbox 360《战国无双2 with 猛将传》关卡典故预渲染文字汉化（v4 最终版）
 
 > 状态：**182 / 182 个关卡包已完成简体中文替换**（146 关 PC 官方文案转写 + 36 关猛将传新增武将重译），已并入 **v4 正式交付**（`dist/xbox360_cn_patch/`）与整游戏基线（`baselines/v4_full_game/`），并在 Xenia 实机验证 真田幸村、上杉谦信、柴田胜家 第一话。
-> `baselines/v3_full_game/` 原样保留；实验副本仍保留在 `experiments/`。
+> `baselines/v3_full_game/` 原样保留；实验游戏副本已于 2027-01-02 清理，`experiments/` 仅保留说明文档，构建报告/脚本仍在本目录。
+>
+> **2027-01-02 清理备注**：`build/final_stage/game`、`build/v5_stage/game` 以及 `experiments/*/game` 旧完整游戏副本已删除；v4 完整游戏现只保留在 `baselines/v4_full_game/game/`，v4 Xenia 测试环境为 `build/xenia_test/`（指向该基线）。本目录的构建脚本与报告保留作记录；依赖旧实验游戏目录的中间步骤需先按脚本重建相应输入。
 
 ## 1. 结论速览
 
@@ -13,7 +15,7 @@
 | 首关定位 | 真田幸村 第一话「長篠撤退戦」= PC `IM00_00`（DNS 258）↔ Xbox BNS **2941** |
 | 文本来源 | 146 关：PC 官方繁体中文页 OCR → 简体化（OpenCC + v3 术语）→ 按 PC 页原始段/行结构重渲染；36 关：Xbox 日文原页 OCR（406 行）→ 重译为简体（PS3 汉化版同位置为 4×4 网点，实测 OCR 不可用） |
 | 最终结果 | **182 页 / 1,817 行 / 782 段**全部替换（146 页 1,411 行 606 段；36 页 406 行 176 段） |
-| 正式归档 | `dist/xbox360_cn_patch/`（`default.xex` + v4 BNS IDX/LNK），`build/final_stage/game/` 为 v4 可玩目录 |
+| 正式归档 | `dist/xbox360_cn_patch/`（`default.xex` + v4 BNS IDX/LNK）；`baselines/v4_full_game/game/` 为 v4 唯一完整可玩/基线目录（原 `build/final_stage/game/` 已清理） |
 | 整游戏基线 | `baselines/v4_full_game/`（112 文件、7.375 GiB，全量 SHA256SUMS）；v3 基线 `baselines/v3_full_game/` 未改 |
 | 实机验证 | Xenia：真田幸村 第一话（XB2941）、上杉谦信 第一话（XB2965）、柴田胜家 第一话（XB3117）均显示简体中文，滚动、立绘、地图、背景切换正常 |
 
@@ -121,7 +123,7 @@ PC 官图 OCR 难点：字形为“浅色笔画芯 + 深色描边”，直接 OC
 - **本传 真田幸村 第一话「長篠撤退戦」**（XB 2941）：换装 v4 后回归正常。
 - **本传 上杉谦信 第一话「川中島の戦い」**（XB 2965）：146 批量验证过，v4 包含同一 payload（逐字节相同）。
 - 证据：`test_screens/v4_evidence/XB3117_chaibata_01..05.webp`、`XB2941_yukimura_01/02.webp`、`batch_evidence/batch_IM05_00_scroll_00.png`；交付截图 `dist/xbox360_cn_patch/screenshots/30`–`34`。
-- 启动：`experiments/xbox_narrative_probe/xenia/xenia_canary.exe`（其 `recent.toml` 已指向 `build/final_stage/game/default.xex`，即最终 v4），或直接加载 `build/final_stage/game/default.xex`。存档槽 1 有 32 名武将（含猛将传 6 名）；Start = 键盘 X 可跳过影片；真田幸村默认，右移 4 次 = 上杉谦信，左移 1 次（名单末尾）= 柴田胜家。无手柄时键盘映射 A=`;`、B=`'`、方向=Ctrl+W/A/S/D。
+- 启动（清理后现行路径）：`build/xenia_test/xenia_canary.exe`，其 `recent.toml` 已指向 `baselines/v4_full_game/game/default.xex`；也可直接加载该基线 `default.xex`。存档槽 1 有 32 名武将（含猛将传 6 名）；Start = 键盘 X 可跳过影片；真田幸村默认，右移 4 次 = 上杉谦信，左移 1 次（名单末尾）= 柴田胜家。无手柄时键盘映射 A=`;`、B=`'`、方向=Ctrl+W/A/S/D。
 
 ## 6. 归档哈希
 
@@ -135,7 +137,7 @@ PC 官图 OCR 难点：字形为“浅色笔画芯 + 深色描边”，直接 OC
 | **v4 最终 `LINKDATA_BNS.IDX`** | 53,584 | `24900b3bdb2d82ee870fde21e2ba30b993e78155e3e6dfb9edffdc65cbe3379e` |
 | **v4 最终 `LINKDATA_BNS.LNK`** | 3,570,841,600 | `cc13a37f6e7cd6203a93cdf12a5e2b5c44d300a88742fc9f7a78c780811ba7be` |
 
-v4 的 `dist/xbox360_cn_patch/`、`build/final_stage/game/` 与 `baselines/v4_full_game/game/` 三份 BNS 哈希一致；v3 基线只读保留。
+v4 的 `dist/xbox360_cn_patch/` 与 `baselines/v4_full_game/game/` 的 BNS 哈希一致；原 `build/final_stage/game/` 曾为同一内容的第三份副本，已于 2027-01-02 清理。v3 基线只读保留。
 
 ## 7. 未完成 / 后续建议
 
@@ -176,10 +178,9 @@ analysis/prerender_probe/xbox_narrative/
   build_v4.py / v4/build_v4_report.json   182 关 v4 归档构建与回读校验
   update_delivery_v4.py        v4 交付文档/截图/清单/基线同步脚本
   test_screens/                Xenia 实机截图（prototype、batch_evidence、v4_evidence）
-experiments/xbox_narrative_probe/game   单关原型实验（仅 XB 2941）
-experiments/xbox_narrative_probe/xenia  Xenia 便携测试运行目录（recent.toml → v4 最终 build）
-experiments/xbox_narrative_batch/game   146 关批量实验（硬链接 + 独立 BNS 副本）
-experiments/xbox_narrative_v4/game      182 关 v4 实验副本（硬链接 + 独立 BNS 副本）
+experiments/xbox_narrative_probe/       已清理（原单关原型与实验 Xenia）
+experiments/xbox_narrative_batch/game   已清理（仅保留 README；146 关批量实验）
+experiments/xbox_narrative_v4/game      已清理（仅保留 README；与 v4 基线逐字节相同）
 dist/xbox360_cn_patch/                  v4 正式交付（三文件 + README/manifest/SHA256SUMS/截图）
 baselines/v4_full_game/                 v4 整游戏基线（完整 112 文件 + 全量 SHA256SUMS）
 NARRATIVE_PRERENDER_LOCALIZATION.md     根目录摘要文档

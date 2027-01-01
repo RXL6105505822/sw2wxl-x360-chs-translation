@@ -74,7 +74,9 @@ class Codec:
         return sum(1 if ord(c) < 128 else 2 for c in text)
 
 
-def load_active_chars(master_csv: Path = MASTER_CSV) -> set[str]:
+def load_active_chars(
+    master_csv: Path = MASTER_CSV, xex_overlay: Path = XEX_OVERLAY
+) -> set[str]:
     chars: set[str] = set()
     with master_csv.open(encoding="utf-8-sig", newline="") as f:
         for row in csv.DictReader(f):
@@ -84,15 +86,17 @@ def load_active_chars(master_csv: Path = MASTER_CSV) -> set[str]:
     # XEX built-in strings (names, titles, UI, locations ...) are rendered with
     # the same font/code table, so their translated characters must be part of
     # the merged code table as well.
-    if XEX_OVERLAY.exists():
-        overlay = json.loads(XEX_OVERLAY.read_text(encoding="utf-8"))
+    if xex_overlay.exists():
+        overlay = json.loads(xex_overlay.read_text(encoding="utf-8"))
         for item in overlay:
             chars.update(c for c in item["final_text"] if ord(c) >= 128)
     return chars
 
 
 def build_codec(
-    basefile: Path = BASE_XEX_FILE, master_csv: Path = MASTER_CSV
+    basefile: Path = BASE_XEX_FILE,
+    master_csv: Path = MASTER_CSV,
+    xex_overlay: Path = XEX_OVERLAY,
 ) -> Codec:
     data = basefile.read_bytes()
     original_codes = list(struct.unpack_from(f">{CODE_COUNT}H", data, CODE_TABLE_OFFSET))
@@ -103,7 +107,7 @@ def build_codec(
     ]
     if len(set(original_chars)) != len(original_chars):
         raise ValueError("duplicate original font characters")
-    active = load_active_chars(master_csv)
+    active = load_active_chars(master_csv, xex_overlay)
     kana = sorted(c for c in active if 0x3040 <= ord(c) <= 0x30FF)
     original_set = set(original_chars)
     new_chars = sorted(active - original_set)

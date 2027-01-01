@@ -1,0 +1,31 @@
+﻿tier,decision,concept_id,scope,location,category,source,jp,current,proposed,slot_limit,bytes,fits,missing_chars,short_form_proposals,rationale
+C,review_short_form,generic.lord,XEX,150984,glossary_term,job:geog,お館様,御馆样,主公大人,6,8,False,,"主公(4B,fit)",XEX job:geog contains glossary/linguistic headwords. Current 御馆样 is a literal gloss; PC/Bns use 主公大人. Slot-limited; candidate short form 主公 or keep 御馆样 as glossary gloss—needs decision.
+A,auto_fix_candidate,army.pirate,XEX,173792,army_name,auto:army_horse,海賊,海贼,海盗,4,4,True,,,XEX 173792 auto:army_horse uses 海贼 and conflicts with both PC name table and BNS/narrative.
+B,review_pc_only,army.fisher,XEX,173800,army_name,auto:army_horse,漁師,渔师,渔夫,4,4,True,,,"No internal Xbox inconsistency found; PC-only difference. Under 宁缺毋滥, default is to leave unchanged unless a policy decision wants PC wording."
+A,auto_fix_candidate,army.ronin,XEX,173832,army_name,auto:army_horse,牢人衆,牢人众,浪人众,6,6,True,,,XEX 150500 牢人→浪人 and 169132 牢人の捕縛→捕获浪人 already match PC; only XEX 173832 牢人衆 (auto:army_horse) uses 牢人众.
+A,auto_fix_candidate,army.coalition,XEX,174024,army_name,auto:army_horse,反織田連合軍,反织田连合军,反织田联合军,12,12,True,,,Affects 5 auto:army_horse entries (反織田/反石田/織田/上杉/連合軍). All fit PC wording in their XEX slots.
+A,auto_fix_candidate,army.coalition,XEX,174040,army_name,auto:army_horse,反石田連合軍,反石田连合军,反石田联合军,12,12,True,,,Affects 5 auto:army_horse entries (反織田/反石田/織田/上杉/連合軍). All fit PC wording in their XEX slots.
+A,auto_fix_candidate,army.coalition,XEX,174056,army_name,auto:army_horse,織田連合軍,织田连合军,织田联合军,10,10,True,,,Affects 5 auto:army_horse entries (反織田/反石田/織田/上杉/連合軍). All fit PC wording in their XEX slots.
+A,auto_fix_candidate,army.coalition,XEX,174068,army_name,auto:army_horse,上杉連合軍,上杉连合军,上杉联合军,10,10,True,,,Affects 5 auto:army_horse entries (反織田/反石田/織田/上杉/連合軍). All fit PC wording in their XEX slots.
+A,auto_fix_candidate,army.coalition,XEX,174080,army_name,auto:army_horse,連合軍,连合军,联合军,6,6,True,,,Affects 5 auto:army_horse entries (反織田/反石田/織田/上杉/連合軍). All fit PC wording in their XEX slots.
+B,review_pc_only,name.kosuke,XEX,181440,person_name,auto:generic_names,鹿之介,鹿之介,鹿介,6,4,True,,,No internal Xbox inconsistency found; PC name table has shorter 鹿介 and XEX slot 6B fits 鹿介 (4B). PC-only review item.
+A,auto_fix_candidate,generic.shinobi,XEX,181580,generic_name,auto:generic_names,隠密,隐密,细作,4,4,True,,,XEX 181580 auto:generic_names uses 隐密; the unrelated 隐密 in BNS X19080 (PC 隱密) is not this unit term.
+C,review_short_form,generic.shinobi_chief,XEX,181780,generic_name,auto:generic_names,隠密頭,隐密头,细作头目,6,8,False,,"细作头(6B,fit)",Slot-limited; current XEX root 隐密 is non-PC. Candidate short form 细作头 (6B) would align the root but is not an attested standalone PC form; needs approval.
+A,char_normalize_candidate,char.実,XEX,182012,auto_name,auto:generic_names,親実,亲実,亲实,4,4,True,,,残留日文新字体；BNS/PC 使用简体字形
+A,char_normalize_candidate,char.実,XEX,183912,auto_name,auto:generic_names,宗実,宗実,宗实,4,4,True,,,残留日文新字体；BNS/PC 使用简体字形
+A,char_normalize_candidate,char.実,XEX,185548,auto_name,auto:generic_names,信実,信実,信实,4,4,True,,,残留日文新字体；BNS/PC 使用简体字形
+A,char_normalize_candidate,char.実,XEX,185876,auto_name,auto:generic_names,長実,长実,长实,4,4,True,,,残留日文新字体；BNS/PC 使用简体字形
+A,char_normalize_candidate,char.歳,XEX,186276,auto_name,auto:generic_names,歳久,歳久,岁久,4,4,True,,,残留日文新字体；BNS/PC 使用简体字形
+A,char_normalize_candidate,char.団,XEX,186556,auto_name,auto:generic_names,団右衛門,団右卫门,团右卫门,8,8,True,,,残留日文新字体；BNS/PC 使用简体字形
+A,char_normalize_candidate,char.実,XEX,187448,auto_name,auto:generic_names,成実,成実,成实,4,4,True,,,残留日文新字体；BNS/PC 使用简体字形
+A,char_normalize_candidate,char.曽,XEX,191876,auto_name,auto:generic_names,木曽,木曽,木曾,4,4,True,,,残留日文新字体；BNS/PC 使用简体字形
+O,typo_candidate,typo.yihan,BNS,X00614,sysmes,reuse_pc,00無念です…もう付いていけません,00遗撼…再也无法再跟著阁下了。,00遗憾…再也无法再跟著阁下了。,,,,,,"BNS final still has 遗撼 while PC uses 遺憾; XEX uses 遗憾. Orthographic, not a noun."
+O,typo_candidate,typo.yihan,BNS,X21469,scenario,reuse_pc,00ありがとうございます　先へ急ぎましょう！,00呜…！遗…遗撼…,00呜…！遗…遗憾…,,,,,,"BNS final still has 遗撼 while PC uses 遺憾; XEX uses 遗憾. Orthographic, not a noun."
+O,typo_candidate,typo.yihan,BNS,X21470,scenario,reuse_tm_exact,00ぐ…！　む…無念…,00呜…！遗…遗撼…,00呜…！遗…遗憾…,,,,,,"BNS final still has 遗撼 while PC uses 遺憾; XEX uses 遗憾. Orthographic, not a noun."
+O,typo_candidate,typo.yihan,BNS,X21494,scenario,reuse_pc,00ぐ…！　む…無念…,00呜…！遗…遗撼…,00呜…！遗…遗憾…,,,,,,"BNS final still has 遗撼 while PC uses 遺憾; XEX uses 遗憾. Orthographic, not a noun."
+O,typo_candidate,typo.yihan,BNS,X21515,scenario,reuse_pc,00ぐ…！　む…無念…,00呜…！遗…遗撼…,00呜…！遗…遗憾…,,,,,,"BNS final still has 遗撼 while PC uses 遺憾; XEX uses 遗憾. Orthographic, not a noun."
+O,typo_candidate,typo.yihan,BNS,X21531,scenario,reuse_pc,00ぐ…！　む…無念…,00呜…！遗…遗撼…,00呜…！遗…遗憾…,,,,,,"BNS final still has 遗撼 while PC uses 遺憾; XEX uses 遗憾. Orthographic, not a noun."
+O,typo_candidate,typo.yihan,BNS,X21553,scenario,reuse_pc,00とりあえずここは、お開きにしようや！,00呜…！遗…遗撼…,00呜…！遗…遗憾…,,,,,,"BNS final still has 遗撼 while PC uses 遺憾; XEX uses 遗憾. Orthographic, not a noun."
+O,typo_candidate,typo.yihan,BNS,X21554,scenario,reuse_tm_exact,00ぐ…！　む…無念…,00呜…！遗…遗撼…,00呜…！遗…遗憾…,,,,,,"BNS final still has 遗撼 while PC uses 遺憾; XEX uses 遗憾. Orthographic, not a noun."
+O,typo_candidate,typo.yihan,BNS,X24247,scenario,reuse_pc,00ぐ…！　む…無念…,00呜…！遗…遗撼…,00呜…！遗…遗憾…,,,,,,"BNS final still has 遗撼 while PC uses 遺憾; XEX uses 遗憾. Orthographic, not a noun."
+O,typo_candidate,typo.anqian,BNS,X17859,scenario,reuse_pc,00ばくちの相手は三成ずれではない　誾千代、お主だ,00但和老夫对赌的人，并不是三成，而是暗千代妳啊。,00但和老夫对赌的人，并不是三成，而是訚千代妳啊。,,,,,,BNS final has one 暗千代 while PC uses 誾千代 and the patch normally uses 訚千代. Orthographic/name typo.

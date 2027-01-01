@@ -121,7 +121,7 @@ v2 在 v1（BNS 全量文本）基础上完成两项重点改进：
 
 ### 方式 B：直接在本工作区运行
 
-- `build/final_stage/game/default.xex` 是已经组装好的完整可玩目录（未改文件为原始文件的硬链接，三个修改文件为实际副本）。
+- 原 `build/final_stage/game/default.xex` 已随 2027-01-02 工作区清理删除；现在 v4 的唯一完整可玩目录是 `baselines/v4_full_game/game/`（该目录同时保留 v4 版本内容）。
 - `build/xenia_test/xenia_canary.exe` 为便携 Xenia，`recent.toml` 已指向上述目录；键盘映射：Start=`X`、A=`;`、B=`'`，菜单上下=`W`/`S`。**如连接了手柄，请先拔下手柄，否则键盘可能无法接管。**
 
 ## 七、文件校验和

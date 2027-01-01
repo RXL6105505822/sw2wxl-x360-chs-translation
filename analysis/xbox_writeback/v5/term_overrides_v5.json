@@ -1,0 +1,216 @@
+{
+  "meta": {
+    "version": "v5",
+    "date": "2027-01-01",
+    "base_version": "v4",
+    "policy": "宁缺毋滥：本轮只应用 term_audit 的 Tier A 16 条与 Tier C 2 条（Tier C 采用已确认的 XEX 槽位短名）；Tier B、Tier O、Tier D 全部不动，BNS 正文不动。",
+    "font_change": "Microsoft YaHei Bold 22px -> DengXian Regular (等线) 21px",
+    "tier_a_count": 16,
+    "tier_c_count": 2,
+    "total": 18
+  },
+  "overrides": [
+    {
+      "offset": 150984,
+      "tier": "C",
+      "concept_id": "generic.lord",
+      "jp": "お館様",
+      "source": "job:geog",
+      "v4_final_text": "御馆样",
+      "v5_final_text": "主公",
+      "short_form": true,
+      "full_project_form": "主公大人",
+      "evidence": "PC exe 3 条字幕与 PC BNS 11 行均作“主公大人”，BNS 汉化版亦用“主公大人”；XEX 槽位 6B，完整写法 8B 放不下。",
+      "reason": "Tier C 短名：采用“主公”（4B）替换非 PC 用法的“御馆样”，避免 8B 完整写法超槽；与 PC/BNS 词根“主公”对齐。"
+    },
+    {
+      "offset": 173792,
+      "tier": "A",
+      "concept_id": "army.pirate",
+      "jp": "海賊",
+      "source": "auto:army_horse",
+      "v4_final_text": "海贼",
+      "v5_final_text": "海盗",
+      "evidence": "PC exe 名称表 海盜 @0x24ce1c；PC BNS 名称/标签用“海盜”32 次；BNS 汉化版 76 行、v4 典故页 10 处均用“海盗”。",
+      "reason": "auto:army_horse 只做了日文汉字转简体，未采用 PC/BNS 的“海盗”词形。"
+    },
+    {
+      "offset": 173832,
+      "tier": "A",
+      "concept_id": "army.ronin",
+      "jp": "牢人衆",
+      "source": "auto:army_horse",
+      "v4_final_text": "牢人众",
+      "v5_final_text": "浪人众",
+      "evidence": "PC exe 浪人眾 @0x24ce50；PC BNS 与 BNS 汉化版通用“浪人/浪人众”；XEX 150500 牢人→浪人、169132 牢人の捕縛→捕获浪人已对齐。",
+      "reason": "同一概念在 XEX 其他两处及 PC/BNS 均为“浪人”，仅 auto:army_horse 把“牢人衆”欠转换；槽位 6B 可容纳“浪人众”。"
+    },
+    {
+      "offset": 174024,
+      "tier": "A",
+      "concept_id": "army.coalition",
+      "jp": "反織田連合軍",
+      "source": "auto:army_horse",
+      "v4_final_text": "反织田连合军",
+      "v5_final_text": "反织田联合军",
+      "evidence": "PC exe 反織田聯合軍 @0x24cf10；PC BNS 用“聯合軍”；BNS 汉化版用“联合军”。",
+      "reason": "auto:army_horse 将“連合”逐字转为“连合”，不符合 PC/BNS 的“联合军”。"
+    },
+    {
+      "offset": 174040,
+      "tier": "A",
+      "concept_id": "army.coalition",
+      "jp": "反石田連合軍",
+      "source": "auto:army_horse",
+      "v4_final_text": "反石田连合军",
+      "v5_final_text": "反石田联合军",
+      "evidence": "PC exe 反石田聯合軍 @0x24cf20；PC BNS 用“聯合軍”；BNS 汉化版用“联合军”。",
+      "reason": "auto:army_horse 将“連合”逐字转为“连合”，不符合 PC/BNS 的“联合军”。"
+    },
+    {
+      "offset": 174056,
+      "tier": "A",
+      "concept_id": "army.coalition",
+      "jp": "織田連合軍",
+      "source": "auto:army_horse",
+      "v4_final_text": "织田连合军",
+      "v5_final_text": "织田联合军",
+      "evidence": "PC exe 織田聯合軍 @0x24cf30；PC BNS 用“聯合軍”；BNS 汉化版用“联合军”。",
+      "reason": "auto:army_horse 将“連合”逐字转为“连合”，不符合 PC/BNS 的“联合军”。"
+    },
+    {
+      "offset": 174068,
+      "tier": "A",
+      "concept_id": "army.coalition",
+      "jp": "上杉連合軍",
+      "source": "auto:army_horse",
+      "v4_final_text": "上杉连合军",
+      "v5_final_text": "上杉联合军",
+      "evidence": "PC exe 上杉聯合軍 @0x24cf3c；PC BNS 用“聯合軍”；BNS 汉化版用“联合军”。",
+      "reason": "auto:army_horse 将“連合”逐字转为“连合”，不符合 PC/BNS 的“联合军”。"
+    },
+    {
+      "offset": 174080,
+      "tier": "A",
+      "concept_id": "army.coalition",
+      "jp": "連合軍",
+      "source": "auto:army_horse",
+      "v4_final_text": "连合军",
+      "v5_final_text": "联合军",
+      "evidence": "PC exe 聯合軍 @0x24cf48；PC BNS 用“聯合軍”；BNS 汉化版用“联合军”。",
+      "reason": "auto:army_horse 将“連合”逐字转为“连合”，不符合 PC/BNS 的“联合军”。"
+    },
+    {
+      "offset": 181580,
+      "tier": "A",
+      "concept_id": "generic.shinobi",
+      "jp": "隠密",
+      "source": "auto:generic_names",
+      "v4_final_text": "隐密",
+      "v5_final_text": "细作",
+      "evidence": "PC exe 細作 @0x24d8f0；PC BNS 用“細作”18 次；BNS 汉化版 26 行及 v4 复用句用“细作”。",
+      "reason": "auto:generic_names 的“隐密”与 PC/BNS 通用译名“细作”不一致；槽位 4B 可行。"
+    },
+    {
+      "offset": 181780,
+      "tier": "C",
+      "concept_id": "generic.shinobi_chief",
+      "jp": "隠密頭",
+      "source": "auto:generic_names",
+      "v4_final_text": "隐密头",
+      "v5_final_text": "细作头",
+      "short_form": true,
+      "full_project_form": "细作头目",
+      "evidence": "PC exe 細作頭目 @0x24d940，BNS 汉化版用“细作头目”；XEX 槽位 6B，完整写法 8B 放不下。",
+      "reason": "Tier C 短名：采用“细作头”（6B）与 PC/BNS 词根“细作”对齐；完整“细作头目”超槽。"
+    },
+    {
+      "offset": 182012,
+      "tier": "A",
+      "concept_id": "char.実",
+      "jp": "親実",
+      "source": "auto:generic_names",
+      "v4_final_text": "亲実",
+      "v5_final_text": "亲实",
+      "evidence": "BNS 汉化版 6 行使用“亲实”；“実”是日文新字体，非简体中文标准字形。",
+      "reason": "残留日文新字体 実→实；与 BNS 统一。"
+    },
+    {
+      "offset": 183912,
+      "tier": "A",
+      "concept_id": "char.実",
+      "jp": "宗実",
+      "source": "auto:generic_names",
+      "v4_final_text": "宗実",
+      "v5_final_text": "宗实",
+      "evidence": "PC exe 作“宗實”；“実”是日文新字体，简体标准字形为“实”。",
+      "reason": "残留日文新字体 実→实。"
+    },
+    {
+      "offset": 185548,
+      "tier": "A",
+      "concept_id": "char.実",
+      "jp": "信実",
+      "source": "auto:generic_names",
+      "v4_final_text": "信実",
+      "v5_final_text": "信实",
+      "evidence": "PC exe 作“信實”；BNS 汉化版使用“信实”；“実”为日文新字体。",
+      "reason": "残留日文新字体 実→实；与 PC/BNS 统一。"
+    },
+    {
+      "offset": 185876,
+      "tier": "A",
+      "concept_id": "char.実",
+      "jp": "長実",
+      "source": "auto:generic_names",
+      "v4_final_text": "长実",
+      "v5_final_text": "长实",
+      "evidence": "PC exe 与 PC BNS 均作“長實”；BNS 汉化版 2 行使用“长实”；“実”为日文新字体。",
+      "reason": "残留日文新字体 実→实；与 PC/BNS 统一。"
+    },
+    {
+      "offset": 186276,
+      "tier": "A",
+      "concept_id": "char.歳",
+      "jp": "歳久",
+      "source": "auto:generic_names",
+      "v4_final_text": "歳久",
+      "v5_final_text": "岁久",
+      "evidence": "PC exe 与 PC BNS 均作“歲久”；BNS 汉化版 17 行使用“岁久”；“歳”为日文新字体。",
+      "reason": "残留日文新字体 歳→岁；与 PC/BNS 统一。"
+    },
+    {
+      "offset": 186556,
+      "tier": "A",
+      "concept_id": "char.団",
+      "jp": "団右衛門",
+      "source": "auto:generic_names",
+      "v4_final_text": "団右卫门",
+      "v5_final_text": "团右卫门",
+      "evidence": "PC exe 作“團右衛門”；BNS 汉化版 2 行使用“团右卫门”；“団”为日文新字体。",
+      "reason": "残留日文新字体 団→团；与 PC/BNS 统一。"
+    },
+    {
+      "offset": 187448,
+      "tier": "A",
+      "concept_id": "char.実",
+      "jp": "成実",
+      "source": "auto:generic_names",
+      "v4_final_text": "成実",
+      "v5_final_text": "成实",
+      "evidence": "PC exe 与 PC BNS 均作“成實”；BNS 汉化版 4 行使用“成实”；“実”为日文新字体。",
+      "reason": "残留日文新字体 実→实；与 PC/BNS 统一。"
+    },
+    {
+      "offset": 191876,
+      "tier": "A",
+      "concept_id": "char.曽",
+      "jp": "木曽",
+      "source": "auto:generic_names",
+      "v4_final_text": "木曽",
+      "v5_final_text": "木曾",
+      "evidence": "PC exe 与 PC BNS 均作“木曾”；BNS 汉化版 12 行使用“木曾”；“曽”为日文新字体。",
+      "reason": "残留日文新字体 曽→曾；与 PC/BNS 统一。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "version": "v5",
+  "source_xex": "sources\\xbox360_jpn_extracted\\game\\default.xex",
+  "out_xex": "analysis\\xbox_writeback\\v5\\final_font\\default_cn.xex",
+  "source_size": 5648384,
+  "out_size": 5595136,
+  "out_sha256": "e09ec26cedf66a8186c436d4fcb4c197330cea5aa9bb96552c454b5773e8df33",
+  "basefile_sha256": "2c2eda4186765f265c6706b30dcceed07ac5dd30635f23a7ab87e0dc275fffbb",
+  "verify_passed": true,
+  "basefile_roundtrip": true,
+  "original_base_size": 13697024,
+  "modified_base_size": 13697024,
+  "descriptor": "82 4d 20 00 00 00 0f f9 00 00 00 00 04 00 04 00 00 16 00 16 00 2e 00 2e 02 00 00 00 00 00 00 00"
+}

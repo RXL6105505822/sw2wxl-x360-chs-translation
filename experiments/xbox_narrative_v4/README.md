@@ -1,5 +1,7 @@
 # v4 实验副本：182 关关卡典故简体中文页
 
+> **2027-01-02 清理**：本目录的 `game/` 已删除（清理前核对与 `baselines/v4_full_game/game/` 112/112 文件逐字节相同）；仅保留本 README 作历史记录。当前 v4 唯一完整游戏目录为 `baselines/v4_full_game/game/`，Xenia 测试环境为 `build/xenia_test/`；`build_v4.py` 等构建脚本仍在 `analysis/prerender_probe/xbox_narrative/`，但旧实验输入数据已随清理删除。
+
 - **这是什么**：在 v3（`build/final_stage/game`）基础上，替换全部 **182 个关卡包**的文字页贴图（Xbox BNS 条目 **2941–3122**），正文改为简体中文：146 关由 PC 官方繁体中文文案 OCR 转写；36 关猛将传新增武将（6 名×6 话）由 Xbox 日文原页 OCR 后重译。
 - **状态**：本目录是 v4 发布前的实验验证副本（`build_v4.py` 的输出）；**v4 已正式发布**，正式文件在 `dist/xbox360_cn_patch/`、`build/final_stage/game/`，整游戏基线为 `baselines/v4_full_game/`。
 - **没有改什么**：`default.xex`、其余贴图、标题美术字、立绘、背景、音视频均保持原样（与 v3 相同）。

@@ -1,5 +1,7 @@
 # v3 / v4 基线独立性核查（2026-12-30）
 
+> **2027-01-02 清理备注**：本文件是清理前的独立性与硬链接审计记录。清理时已删除 `build/final_stage/game/` 以及 `experiments/` 下的旧完整游戏副本；`baselines/v3_full_game/` 与 `baselines/v4_full_game/` 保留且未改写。清理后每个版本只保留一份完整基线，详见根目录 `WORKSPACE_CLEANUP_2027-01-02.md`。
+
 ## 结论
 
 - **`baselines/v3_full_game/` 与 `baselines/v4_full_game/` 是两个完全独立的真实文件夹副本。**

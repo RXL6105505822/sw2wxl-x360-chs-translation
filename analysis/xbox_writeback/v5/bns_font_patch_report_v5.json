@@ -1,0 +1,33 @@
+{
+  "version": "v5",
+  "base_version": "v4",
+  "base_idx": "baselines\\v4_full_game\\game\\data\\linkdata\\LINKDATA_BNS.IDX",
+  "base_lnk": "baselines\\v4_full_game\\game\\data\\linkdata\\LINKDATA_BNS.LNK",
+  "out_idx": "analysis\\xbox_writeback\\v5\\bns\\LINKDATA_BNS.IDX",
+  "out_lnk": "analysis\\xbox_writeback\\v5\\bns\\LINKDATA_BNS.LNK",
+  "changed_entry_ids": [
+    17
+  ],
+  "entry17_readback_matches_v5_font": true,
+  "entry17_size": 8388656,
+  "entry17_sha256": "7ef72829592802bc432b81e94504b5e6422af301117664ac2309b5d8be0eb1b7",
+  "index_count": 3348,
+  "old_total_sectors": 1743575,
+  "new_total_sectors": 1747672,
+  "idx_size": 53584,
+  "lnk_size": 3579232256,
+  "idx_sha256": "c9b1896c7f689485d27874fe666be97b298d8e7e0f8cd1258d30ffa076dad0db",
+  "lnk_sha256": "384c2ea7e3a639f8c09a2268a6ab6b9783d8c5facb3cefd6be2ac631e849a45b",
+  "v4_lnk_prefix_identical": true,
+  "v4_lnk_prefix_bytes": 3570841600,
+  "appended_payloads": [
+    {
+      "entry_id": 17,
+      "sector": 1743575,
+      "allocated": 4097,
+      "size": 8388656
+    }
+  ],
+  "all_other_entries_index_identical_to_v4": true,
+  "note": "Only entry 17 (main font) is appended; all BNS text entries and all 182 narrative image entries remain byte-identical to v4."
+}

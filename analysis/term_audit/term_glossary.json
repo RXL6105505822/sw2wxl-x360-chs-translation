@@ -1,0 +1,367 @@
+{
+  "meta": {
+    "name": "SW2WXL Xbox 360 term glossary / 术语对齐词表",
+    "date": "2027-01-01",
+    "purpose": "Read-only terminology audit for the Xbox 360 Simplified Chinese patch (v4). PC official text is a reference, not an unconditional target. The audit follows '宁缺毋滥' (prefer fewer, well-supported changes): only flag clear internal mismatches or clear non-simplified characters; leave PC-missing, context-dependent, and ambiguous terms unchanged.",
+    "tiers": {
+      "A": "internal inconsistency + PC evidence (or clear non-simplified glyph) and XEX slot/codec passes -> auto-fix candidate, not applied",
+      "B": "PC-only difference, no internal inconsistency, slot passes -> review/optional (default: do not change under 宁缺毋滥)",
+      "C": "internal inconsistency + PC evidence but XEX slot too small for PC wording -> short-form policy / exception, not auto",
+      "D": "ambiguous, PC has no counterpart, or PC conflicts with existing project style -> manual decision, do not auto-change"
+    },
+    "char_normalization": {
+      "実": "实",
+      "歳": "岁",
+      "団": "团",
+      "曽": "曾"
+    },
+    "normalization_notes": [
+      "OpenCC t2s converts most Traditional chars but does not normalize Japanese shinjitai 実/歳/団/曽; those are mapped explicitly before comparison.",
+      "Term matching normalizes whitespace/newlines before containment checks; dictionary/etymology rows and documented PC exceptions are whitelisted.",
+      "XEX slot check uses text_codec.build_codec(): ASCII 1 byte, non-ASCII 2 bytes; slot limits come from xex_display_strings.tsv; tags/placeholders/PUA/newlines are checked by the audit script."
+    ]
+  },
+  "concepts": [
+    {
+      "id": "army.ronin",
+      "category": "army_name",
+      "jp_forms": ["牢人衆", "牢人"],
+      "project_forms": ["浪人众", "浪人"],
+      "pc_forms": ["浪人眾", "浪人"],
+      "xex_short_forms": [],
+      "replacements": {"牢人众": "浪人众"},
+      "tier": "A",
+      "decision": "auto_fix_candidate",
+      "evidence": [
+        "PC exe: 浪人眾 @0x24ce50 (2412112), 浪人 @0x24d930 (2414896), 捕獲浪人 @0x24c030",
+        "PC BNS: 浪人眾 used in scenario entry 2122 and elsewhere; 浪人 used in 2074/2122 etc.",
+        "BNS patch: 58 source rows containing 牢人/浪人; most final forms are 浪人/浪人众 (e.g. X15870-X15902, X15924/X15925, X06951)"
+      ],
+      "exceptions": [
+        {"scope": "BNS", "row_ids": ["X19256", "X19257"], "reason": "PC 原文为 00[02%d]破、[01牢人]脅！ / 00[02%d]、[01牢人]脅！；PC 自身此处用牢人，保留"},
+        {"scope": "BNS", "row_ids": ["X01326", "X01327"], "reason": "事典词条专门解释 牢人/浪人 的词源，不能用单一译名覆盖"}
+      ],
+      "notes": "XEX 150500 牢人→浪人 and 169132 牢人の捕縛→捕获浪人 already match PC; only XEX 173832 牢人衆 (auto:army_horse) uses 牢人众."
+    },
+    {
+      "id": "army.coalition",
+      "category": "army_name",
+      "jp_forms": ["連合軍"],
+      "project_forms": ["联合军"],
+      "pc_forms": ["聯合軍"],
+      "xex_short_forms": [],
+      "replacements": {"连合军": "联合军"},
+      "tier": "A",
+      "decision": "auto_fix_candidate",
+      "evidence": [
+        "PC exe: 反織田聯合軍 @0x24cf10, 反石田聯合軍 @0x24cf20, 織田聯合軍 @0x24cf30, 上杉聯合軍 @0x24cf3c, 聯合軍 @0x24cf48",
+        "PC BNS: 聯合軍 used in 12 Chinese rows",
+        "BNS patch: 21 final rows use 联合军"
+      ],
+      "exceptions": [],
+      "notes": "Affects 5 auto:army_horse entries (反織田/反石田/織田/上杉/連合軍). All fit PC wording in their XEX slots."
+    },
+    {
+      "id": "army.pirate",
+      "category": "army_name",
+      "jp_forms": ["海賊"],
+      "project_forms": ["海盗"],
+      "pc_forms": ["海盜"],
+      "xex_short_forms": [],
+      "replacements": {"海贼": "海盗"},
+      "tier": "A",
+      "decision": "auto_fix_candidate",
+      "evidence": [
+        "PC exe: 海盜 @0x24ce1c (name table), 海盜討伐戰 @0x24c2f8",
+        "PC BNS: 海盜 used 32 times as a unit/tag name",
+        "BNS patch: 76 final rows use 海盗; narrative (v4) uses 海盗 10 times; XEX job:geog 169984 uses 海盗讨伐战"
+      ],
+      "exceptions": [
+        {"scope": "PC BNS", "reason": "PC 正文 2110 的一条普通句子仍用 海賊（00我們的船，不會交給海賊的！）；名称/标签以 海盜 为准，正文原句不强改"}
+      ],
+      "notes": "XEX 173792 auto:army_horse uses 海贼 and conflicts with both PC name table and BNS/narrative."
+    },
+    {
+      "id": "army.fisher",
+      "category": "army_name",
+      "jp_forms": ["漁師"],
+      "project_forms": ["渔夫"],
+      "pc_forms": ["漁夫"],
+      "xex_short_forms": [],
+      "replacements": {"渔师": "渔夫"},
+      "tier": "B",
+      "decision": "review_pc_only",
+      "evidence": [
+        "PC exe: 漁夫 @0x24ce24",
+        "BNS patch: no source/final occurrence of 漁師/渔夫",
+        "XEX: 173800 auto:army_horse 漁師→渔师"
+      ],
+      "exceptions": [],
+      "notes": "No internal Xbox inconsistency found; PC-only difference. Under 宁缺毋滥, default is to leave unchanged unless a policy decision wants PC wording."
+    },
+    {
+      "id": "name.kosuke",
+      "category": "person_name",
+      "jp_forms": ["鹿之介"],
+      "project_forms": ["鹿介"],
+      "pc_forms": ["鹿介"],
+      "xex_short_forms": [],
+      "replacements": {"鹿之介": "鹿介"},
+      "tier": "B",
+      "decision": "review_pc_only",
+      "evidence": [
+        "PC exe: 鹿介 @0x24d8b0",
+        "BNS patch: no occurrence of 鹿之介/鹿介",
+        "XEX: 181440 auto:generic_names 鹿之介→鹿之介"
+      ],
+      "exceptions": [],
+      "notes": "No internal Xbox inconsistency found; PC name table has shorter 鹿介 and XEX slot 6B fits 鹿介 (4B). PC-only review item."
+    },
+    {
+      "id": "generic.shinobi",
+      "category": "generic_name",
+      "jp_forms": ["隠密"],
+      "project_forms": ["细作"],
+      "pc_forms": ["細作"],
+      "xex_short_forms": [],
+      "replacements": {"隐密": "细作"},
+      "tier": "A",
+      "decision": "auto_fix_candidate",
+      "evidence": [
+        "PC exe: 細作 @0x24d8f0 (generic name table), 細作頭目 @0x24d940",
+        "PC BNS: 細作 used in 18 Chinese rows",
+        "BNS patch: 细作 used in 26 final rows; PC-reused X02165/X02185/X15607 etc. use [01细作]"
+      ],
+      "exceptions": [],
+      "notes": "XEX 181580 auto:generic_names uses 隐密; the unrelated 隐密 in BNS X19080 (PC 隱密) is not this unit term."
+    },
+    {
+      "id": "generic.shinobi_chief",
+      "category": "generic_name",
+      "jp_forms": ["隠密頭"],
+      "project_forms": ["细作头目"],
+      "pc_forms": ["細作頭目"],
+      "xex_short_forms": [],
+      "proposed_short_forms": ["细作头"],
+      "replacements": {"隐密头": "细作头目"},
+      "tier": "C",
+      "decision": "review_short_form",
+      "evidence": [
+        "PC exe: 細作頭目 @0x24d940",
+        "PC BNS: 細作頭目 used; BNS patch X15465/X15467/X25565/X25573/X25574/X25625 use 细作头目",
+        "XEX: 181780 auto:generic_names 隠密頭→隐密头 (slot 6B); PC 细作头目 needs 8B"
+      ],
+      "exceptions": [],
+      "notes": "Slot-limited; current XEX root 隐密 is non-PC. Candidate short form 细作头 (6B) would align the root but is not an attested standalone PC form; needs approval."
+    },
+    {
+      "id": "generic.guard_chief",
+      "category": "generic_name",
+      "jp_forms": ["守備頭"],
+      "project_forms": ["守备头目"],
+      "pc_forms": ["守備頭目"],
+      "xex_short_forms": ["守备头"],
+      "tier": "C",
+      "decision": "slot_limited_accept_short",
+      "evidence": [
+        "PC exe: 守備頭目 @0x24d95c",
+        "PC BNS: 守備頭目 used 28 times; BNS patch 守备头目 43 rows",
+        "XEX: 181844 auto:generic_names 守備頭→守备头 (6B)"
+      ],
+      "exceptions": [],
+      "notes": "PC 守备头目 needs 8B but XEX slot is 6B. Current XEX short form 守备头 is accepted as a documented short form, not a missing translation."
+    },
+    {
+      "id": "generic.post_chief",
+      "category": "generic_name",
+      "jp_forms": ["詰所頭"],
+      "project_forms": ["诘所头目"],
+      "pc_forms": ["詰所頭目"],
+      "xex_short_forms": ["诘所头"],
+      "tier": "C",
+      "decision": "slot_limited_accept_short",
+      "evidence": [
+        "PC exe: 詰所頭目 @0x24d968",
+        "BNS patch: X01592 uses 诘所头目",
+        "XEX: 181868 auto:generic_names 詰所頭→诘所头 (6B)"
+      ],
+      "exceptions": [],
+      "notes": "PC 诘所头目 needs 8B but XEX slot is 6B. Current XEX short form 诘所头 is accepted as a documented short form; this is the screenshot case."
+    },
+    {
+      "id": "generic.lord",
+      "category": "glossary_term",
+      "jp_forms": ["お館様"],
+      "project_forms": ["主公大人"],
+      "pc_forms": ["主公大人"],
+      "xex_short_forms": [],
+      "proposed_short_forms": ["主公"],
+      "replacements": {"御馆样": "主公大人"},
+      "tier": "C",
+      "decision": "review_short_form",
+      "evidence": [
+        "PC exe: 主公大人 in 3 caption rows (0x29aaac, 0x29ac80, 0x29acd0)",
+        "PC BNS: 主公大人 used 11 times (entry 2075 etc.); BNS patch X07159/X07166/X07173/X07867/X07873 etc. use 主公大人",
+        "XEX: 150984 job:geog お館様→御馆样 (slot 6B); PC 主公大人 needs 8B"
+      ],
+      "exceptions": [],
+      "notes": "XEX job:geog contains glossary/linguistic headwords. Current 御馆样 is a literal gloss; PC/Bns use 主公大人. Slot-limited; candidate short form 主公 or keep 御馆样 as glossary gloss—needs decision."
+    },
+    {
+      "id": "generic.messenger",
+      "category": "generic_name",
+      "jp_forms": ["使番"],
+      "project_forms": ["传令兵"],
+      "pc_forms": ["傳令兵"],
+      "xex_short_forms": ["使番"],
+      "tier": "C",
+      "decision": "slot_limited_keep_short",
+      "evidence": [
+        "PC exe: 傳令兵 @0x24d908",
+        "PC BNS / BNS patch: no occurrence of 傳令兵/传令兵",
+        "XEX: 181640 auto:generic_names 使番→使番 (slot 4B)"
+      ],
+      "exceptions": [],
+      "notes": "PC wording 传令兵 needs 6B but XEX slot is 4B; current 使番 is a Japanese-style short form. PC-only, slot-limited; default keep."
+    },
+    {
+      "id": "generic.scout",
+      "category": "generic_name",
+      "jp_forms": ["物見"],
+      "project_forms": ["侦察兵"],
+      "pc_forms": ["偵察兵"],
+      "xex_short_forms": ["物见"],
+      "tier": "C",
+      "decision": "slot_limited_keep_short",
+      "evidence": [
+        "PC exe: 偵察兵 @0x24d910",
+        "PC BNS / BNS patch: no occurrence of 偵察兵/侦察兵",
+        "XEX: 181656 auto:generic_names 物見→物见 (slot 4B)"
+      ],
+      "exceptions": [],
+      "notes": "PC wording 侦察兵 needs 6B but XEX slot is 4B; PC-only, slot-limited; default keep."
+    },
+    {
+      "id": "generic.thief",
+      "category": "generic_name",
+      "jp_forms": ["賊"],
+      "project_forms": ["盗贼"],
+      "pc_forms": ["盜賊"],
+      "xex_short_forms": ["贼"],
+      "tier": "C",
+      "decision": "slot_limited_keep_short",
+      "evidence": [
+        "PC exe: 盜賊 @0x24d8e0",
+        "BNS patch: 贼 99 rows (often as part of 山贼/海贼/盗贼), 盗贼 24 rows",
+        "XEX: 181552 auto:generic_names 賊→贼 (slot 2B)"
+      ],
+      "exceptions": [],
+      "notes": "PC wording 盗贼 needs 4B but XEX slot is 2B; BNS also uses the short 贼 in compounds; default keep."
+    },
+    {
+      "id": "generic.ninja",
+      "category": "generic_name",
+      "jp_forms": ["忍"],
+      "project_forms": ["忍者"],
+      "pc_forms": ["忍者"],
+      "xex_short_forms": ["忍"],
+      "tier": "C",
+      "decision": "slot_limited_keep_short",
+      "evidence": [
+        "PC exe: 忍者 @0x24d8e8",
+        "BNS patch: 忍者 69 final rows; 忍 277 rows mostly as substring of 忍者",
+        "XEX: 181564 auto:generic_names 忍→忍 (slot 2B)"
+      ],
+      "exceptions": [],
+      "notes": "PC wording 忍者 needs 4B but XEX slot is 2B; default keep."
+    },
+    {
+      "id": "term.court",
+      "category": "glossary_term",
+      "jp_forms": ["公家"],
+      "project_forms": ["公家", "贵族"],
+      "pc_forms": [],
+      "xex_short_forms": [],
+      "tier": "D",
+      "decision": "review_context",
+      "evidence": [
+        "PC: no Chinese counterpart found for 公家 in exe or BNS Chinese text",
+        "BNS: 公家 (2 dictionary/event rows) and 贵族 (2 dictionary rows) both used",
+        "XEX: 164172 job:terms_a 公家→贵族"
+      ],
+      "exceptions": [],
+      "notes": "Context-dependent historical term; PC lacks a direct reference. Leave unchanged under 宁缺毋滥."
+    },
+    {
+      "id": "term.ninja",
+      "category": "glossary_term",
+      "jp_forms": ["乱破"],
+      "project_forms": ["乱破", "忍者"],
+      "pc_forms": ["忍者"],
+      "xex_short_forms": [],
+      "tier": "D",
+      "decision": "review_context",
+      "evidence": [
+        "PC BNS: aligned dialogue rows for 乱破 use 忍者 (e.g. X05139 reused_pc final 忍者)",
+        "BNS: dictionary X01323 and event X26663 deliberately use 乱破; BNS uses 忍者 in other rows",
+        "XEX: 150512 job:geog 乱破→乱破"
+      ],
+      "exceptions": [],
+      "notes": "Historical term vs plain-language usage; the BNS dictionary intentionally explains 乱破. Leave unchanged pending terminology decision."
+    },
+    {
+      "id": "term.alias",
+      "category": "glossary_term",
+      "jp_forms": ["異名"],
+      "project_forms": ["异名", "外号", "绰号"],
+      "pc_forms": ["異名", "外號"],
+      "xex_short_forms": [],
+      "tier": "D",
+      "decision": "review_context",
+      "evidence": [
+        "PC BNS: 異名 in one sysmes row (entry 71) and 外號 in one scenario row; no consistent PC canonical",
+        "BNS: X07187 uses 外号; other translated rows use 绰号; XEX uses 异名"
+      ],
+      "exceptions": [],
+      "notes": "Context-dependent common word; PC itself varies. Leave unchanged."
+    },
+    {
+      "id": "term.pincer",
+      "category": "glossary_term",
+      "jp_forms": ["挟撃"],
+      "project_forms": ["夹击", "挟击"],
+      "pc_forms": ["挾擊"],
+      "xex_short_forms": [],
+      "tier": "D",
+      "decision": "review_policy",
+      "evidence": [
+        "PC exe: 挾擊 (3 entries); PC BNS: 挾擊 (9 rows); PC simplified form is 挟击, not 夹击",
+        "BNS patch: 10 PC-reused rows keep 挟击; 8 translated rows use 夹击",
+        "XEX: 2 rows use 挟击 (126056, 127152), 1 uses 夹击 (128368)",
+        "v3 narrative OCR corrections changed 10 occurrences of 挟击 to 夹击"
+      ],
+      "exceptions": [],
+      "notes": "PC official uses 挟击 while the project's previous narrative normalization chose 夹击. This is a policy conflict, not a simple omission; decide one project standard before changing any."
+    }
+  ],
+  "orthography_checks": [
+    {
+      "id": "typo.yihan",
+      "wrong": "遗撼",
+      "right": "遗憾",
+      "pc_forms": ["遺憾"],
+      "tier": "O",
+      "decision": "typo_candidate",
+      "notes": "BNS final still has 遗撼 while PC uses 遺憾; XEX uses 遗憾. Orthographic, not a noun."
+    },
+    {
+      "id": "typo.anqian",
+      "wrong": "暗千代",
+      "right": "訚千代",
+      "pc_forms": ["誾千代"],
+      "tier": "O",
+      "decision": "typo_candidate",
+      "notes": "BNS final has one 暗千代 while PC uses 誾千代 and the patch normally uses 訚千代. Orthographic/name typo."
+    }
+  ]
+}

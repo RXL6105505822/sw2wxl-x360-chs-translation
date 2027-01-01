@@ -1,6 +1,8 @@
 # 批量实验：146 关关卡典故简体中文页（v4 候选）
 
-> **历史实验副本（已被取代）**：146 关成果已并入 v4 正式交付。最终 182 关版本见 `experiments/xbox_narrative_v4/`、`dist/xbox360_cn_patch/` 与 `baselines/v4_full_game/`；本目录仅保留作 146 关批量阶段的记录，请勿用于试玩。
+> **历史实验副本（已被取代）**：146 关成果已并入 v4 正式交付。最终 182 关版本见 `dist/xbox360_cn_patch/` 与 `baselines/v4_full_game/`；本目录仅保留作 146 关批量阶段的记录，请勿用于试玩。
+>
+> **2027-01-02 清理**：本目录的 `game/` 完整游戏副本已删除，仅保留本 README 作历史记录。当前 v4 唯一完整游戏目录为 `baselines/v4_full_game/game/`，Xenia 测试环境为 `build/xenia_test/`（指向该基线）。相关构建脚本与报告仍在 `analysis/prerender_probe/xbox_narrative/`；旧批量实验的中间输入不再保留。
 
 - **这是什么**：在 v3（`build/final_stage/game`）基础上，仅替换 146 个关卡包的文字页贴图（Xbox BNS 条目 2941–3086，对应 PC `IM00`–`IM28` 的 146 个关卡），正文改为简体中文。
 - **没有改什么**：`default.xex`、其余贴图、标题美术字、立绘、背景、音视频、猛将传新增 36 关（XB 3087–3122）均保持原样；v3 的 `build/final_stage/game`、`baselines/`、`dist/`、`sources/`、原 PC 目录未改。

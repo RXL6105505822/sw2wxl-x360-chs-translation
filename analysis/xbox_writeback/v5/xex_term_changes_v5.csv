@@ -1,0 +1,19 @@
+﻿offset,tier,concept_id,jp,source,v4_final_text,v5_final_text,slot_limit,bytes,short_form,full_project_form,evidence,reason
+150984,C,generic.lord,お館様,job:geog,御馆样,主公,6,4,True,主公大人,PC exe 3 条字幕与 PC BNS 11 行均作“主公大人”，BNS 汉化版亦用“主公大人”；XEX 槽位 6B，完整写法 8B 放不下。,Tier C 短名：采用“主公”（4B）替换非 PC 用法的“御馆样”，避免 8B 完整写法超槽；与 PC/BNS 词根“主公”对齐。
+173792,A,army.pirate,海賊,auto:army_horse,海贼,海盗,4,4,False,,PC exe 名称表 海盜 @0x24ce1c；PC BNS 名称/标签用“海盜”32 次；BNS 汉化版 76 行、v4 典故页 10 处均用“海盗”。,auto:army_horse 只做了日文汉字转简体，未采用 PC/BNS 的“海盗”词形。
+173832,A,army.ronin,牢人衆,auto:army_horse,牢人众,浪人众,6,6,False,,PC exe 浪人眾 @0x24ce50；PC BNS 与 BNS 汉化版通用“浪人/浪人众”；XEX 150500 牢人→浪人、169132 牢人の捕縛→捕获浪人已对齐。,同一概念在 XEX 其他两处及 PC/BNS 均为“浪人”，仅 auto:army_horse 把“牢人衆”欠转换；槽位 6B 可容纳“浪人众”。
+174024,A,army.coalition,反織田連合軍,auto:army_horse,反织田连合军,反织田联合军,12,12,False,,PC exe 反織田聯合軍 @0x24cf10；PC BNS 用“聯合軍”；BNS 汉化版用“联合军”。,auto:army_horse 将“連合”逐字转为“连合”，不符合 PC/BNS 的“联合军”。
+174040,A,army.coalition,反石田連合軍,auto:army_horse,反石田连合军,反石田联合军,12,12,False,,PC exe 反石田聯合軍 @0x24cf20；PC BNS 用“聯合軍”；BNS 汉化版用“联合军”。,auto:army_horse 将“連合”逐字转为“连合”，不符合 PC/BNS 的“联合军”。
+174056,A,army.coalition,織田連合軍,auto:army_horse,织田连合军,织田联合军,10,10,False,,PC exe 織田聯合軍 @0x24cf30；PC BNS 用“聯合軍”；BNS 汉化版用“联合军”。,auto:army_horse 将“連合”逐字转为“连合”，不符合 PC/BNS 的“联合军”。
+174068,A,army.coalition,上杉連合軍,auto:army_horse,上杉连合军,上杉联合军,10,10,False,,PC exe 上杉聯合軍 @0x24cf3c；PC BNS 用“聯合軍”；BNS 汉化版用“联合军”。,auto:army_horse 将“連合”逐字转为“连合”，不符合 PC/BNS 的“联合军”。
+174080,A,army.coalition,連合軍,auto:army_horse,连合军,联合军,6,6,False,,PC exe 聯合軍 @0x24cf48；PC BNS 用“聯合軍”；BNS 汉化版用“联合军”。,auto:army_horse 将“連合”逐字转为“连合”，不符合 PC/BNS 的“联合军”。
+181580,A,generic.shinobi,隠密,auto:generic_names,隐密,细作,4,4,False,,PC exe 細作 @0x24d8f0；PC BNS 用“細作”18 次；BNS 汉化版 26 行及 v4 复用句用“细作”。,auto:generic_names 的“隐密”与 PC/BNS 通用译名“细作”不一致；槽位 4B 可行。
+181780,C,generic.shinobi_chief,隠密頭,auto:generic_names,隐密头,细作头,6,6,True,细作头目,PC exe 細作頭目 @0x24d940，BNS 汉化版用“细作头目”；XEX 槽位 6B，完整写法 8B 放不下。,Tier C 短名：采用“细作头”（6B）与 PC/BNS 词根“细作”对齐；完整“细作头目”超槽。
+182012,A,char.実,親実,auto:generic_names,亲実,亲实,4,4,False,,BNS 汉化版 6 行使用“亲实”；“実”是日文新字体，非简体中文标准字形。,残留日文新字体 実→实；与 BNS 统一。
+183912,A,char.実,宗実,auto:generic_names,宗実,宗实,4,4,False,,PC exe 作“宗實”；“実”是日文新字体，简体标准字形为“实”。,残留日文新字体 実→实。
+185548,A,char.実,信実,auto:generic_names,信実,信实,4,4,False,,PC exe 作“信實”；BNS 汉化版使用“信实”；“実”为日文新字体。,残留日文新字体 実→实；与 PC/BNS 统一。
+185876,A,char.実,長実,auto:generic_names,长実,长实,4,4,False,,PC exe 与 PC BNS 均作“長實”；BNS 汉化版 2 行使用“长实”；“実”为日文新字体。,残留日文新字体 実→实；与 PC/BNS 统一。
+186276,A,char.歳,歳久,auto:generic_names,歳久,岁久,4,4,False,,PC exe 与 PC BNS 均作“歲久”；BNS 汉化版 17 行使用“岁久”；“歳”为日文新字体。,残留日文新字体 歳→岁；与 PC/BNS 统一。
+186556,A,char.団,団右衛門,auto:generic_names,団右卫门,团右卫门,8,8,False,,PC exe 作“團右衛門”；BNS 汉化版 2 行使用“团右卫门”；“団”为日文新字体。,残留日文新字体 団→团；与 PC/BNS 统一。
+187448,A,char.実,成実,auto:generic_names,成実,成实,4,4,False,,PC exe 与 PC BNS 均作“成實”；BNS 汉化版 4 行使用“成实”；“実”为日文新字体。,残留日文新字体 実→实；与 PC/BNS 统一。
+191876,A,char.曽,木曽,auto:generic_names,木曽,木曾,4,4,False,,PC exe 与 PC BNS 均作“木曾”；BNS 汉化版 12 行使用“木曾”；“曽”为日文新字体。,残留日文新字体 曽→曾；与 PC/BNS 统一。
